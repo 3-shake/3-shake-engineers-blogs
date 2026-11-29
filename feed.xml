@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Sat, 28 Nov 2026 22:30:57 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 11:35:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,30 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[Rustで決定木を書く]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/29/145309</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/29/145309</guid>
+            <pubDate>Sun, 29 Nov 2026 05:53:09 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに 2つのスイッチのうち、片方だけがオンならtrue。これがXORです。4通りすべてを調べると、「1個目はオンですか」という質問に「はい」と答えた2通りは、trueとfalseが1つずつです。「いいえ」と答えた2通りでも、正解は半々です。 それでも、この質問を省くと2個目の答えを生かせません。問い合わせを担当部署に振り分けるときにも、最初の質問だけでは行き先を絞れないことがあります。答えに応じて次の質問を選ぶ決定木をRustで書き、XORの全4通りで、1問目で止めた木と2問目まで聞く木を比べます。 「どの値以下か」という質問を重ねる 入力は各スイッチの値で、オフが0、オンが1です。こうし…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
+        <item>
+            <title><![CDATA[RKE2 + Rancher で Kubernetes を管理してみる]]></title>
+            <link>https://zenn.dev/r4ynode/articles/rke2-rancher-cluster-management</link>
+            <guid isPermaLink="false">https://zenn.dev/r4ynode/articles/rke2-rancher-cluster-management</guid>
+            <pubDate>Sun, 29 Nov 2026 03:00:05 GMT</pubDate>
+            <content:encoded><![CDATA[今回は、自前で Kubernetes のクラスタを構築して、Kubernetes の理解を深めてみます。 使うのは RKE2 と Rancher です。手元の Mac に VM を2台作成し、RKE2 で構築したクラスタに Rancher をインストールして、Rancher から別のクラスタを作成・管理します。そのうえで、両方のクラスタでアップグレードやバックアップ、リストアを実際に行い、運用の勘所を掴んでみたいと思います。 RKE2 は、SUSE が開発している Kubernetes のディストリビューションです。自前のサーバーや VM に Kubernetes のクラスタを構築するた...]]></content:encoded>
+            <author>Reito Koike</author>
+        </item>
+        <item>
+            <title><![CDATA[【ベランダ電波観測所 #5】衛星画像の欠損をAIで補完し、オントロジーで改善する]]></title>
+            <link>https://qiita.com/tozastation/items/e1bc653b67e620c9814e</link>
+            <guid isPermaLink="false">https://qiita.com/tozastation/items/e1bc653b67e620c9814e</guid>
+            <pubDate>Sun, 29 Nov 2026 01:06:26 GMT</pubDate>
+            <content:encoded><![CDATA[はじめにこんにちは、戸澤（@tozastation）です！宇宙が好きで、自宅のベランダから個人で電波天文学や人工衛星の観測を行う「ベランダ電波観測所」プロジェクトを進めています。本プロジェクトは AI アシスタントの Antigravity に相談しながら二人三脚で...]]></content:encoded>
+            <author>tozastation</author>
+        </item>
         <item>
             <title><![CDATA[Kubernetesをどれで動かすか - 選択肢を比べてみる]]></title>
             <link>https://zenn.dev/r4ynode/articles/kubernetes-distributions</link>
@@ -103,7 +127,7 @@
             <author>nwiizo</author>
         </item>
         <item>
-            <title><![CDATA[【ベランダ電波観測所 #4】Vダイポール×FMブロック導入で気象衛星の地球画像をデコード＆専用ビューアを作った話]]></title>
+            <title><![CDATA[【ベランダ電波観測所 #4】気象衛星の地球画像を復調し、専用ビューアを作る]]></title>
             <link>https://qiita.com/tozastation/items/ef6437db3365c3efcf02</link>
             <guid isPermaLink="false">https://qiita.com/tozastation/items/ef6437db3365c3efcf02</guid>
             <pubDate>Sat, 21 Nov 2026 03:41:53 GMT</pubDate>
@@ -245,30 +269,6 @@
             <pubDate>Tue, 10 Nov 2026 07:29:03 GMT</pubDate>
             <content:encoded><![CDATA[はじめに 同僚から NVIDIA SkillSpector を紹介してもらい、興味を持ったことが本稿のきっかけです。これまで、スキルやプラグインを導入する前のチェックは、目視だけで行っていました。具体的には、SKILL. […]The post Claude Code のスキル脆弱性スキャンを社内に導入する first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
             <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[GitHub Releaseの不正差し替えに備える検証 ~ SLSA Build Track ~]]></title>
-            <link>https://www.rowicy.com/blog/slsa-build-l2-to-l3/</link>
-            <guid isPermaLink="false">https://www.rowicy.com/blog/slsa-build-l2-to-l3/</guid>
-            <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[actions/attestのSLSA Build L2から再利用ワークフローでのL3強化と検証について]]></content:encoded>
-            <author>riiimparm</author>
-        </item>
-        <item>
-            <title><![CDATA[Herdrで、複数のエージェントを見守りたい]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/06/132239</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/06/132239</guid>
-            <pubDate>Fri, 06 Nov 2026 04:22:39 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 私たちエンジニアの仕事はここ1年で大きく変貌しました。大きく変貌しましたよね？ 自分でコードを書く時間より、エージェントに仕事を渡し、戻ってきた差分を読み、次に何を任せるかを決める時間のほうが長くなった人も多いはずです。仕事術の本を出したのですが、修正をしなければ嘘だなって思ったほどです。 おい、とりあえず終わらせろ: そうすれば「動けない自分」が変わるから作者:nwiizo（ぬうぃぞう）ダイヤモンド社Amazon コードを書き、動かし、直すところまでは、エージェントがかなりこなせるようになりました。では楽になったかというと、なっていません。手を動かす時間が減ったぶん、差分を読み、承…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[AI駆動文章作成において俺が意識しているテクニック集]]></title>
-            <link>https://zenn.dev/ntk221/articles/34ad88a9225364</link>
-            <guid isPermaLink="false">https://zenn.dev/ntk221/articles/34ad88a9225364</guid>
-            <pubDate>Thu, 05 Nov 2026 14:35:31 GMT</pubDate>
-            <content:encoded><![CDATA[私は基本的に、「誰もわたしが書いた文章なんて読みたくない」と思っています。 みんな忙しいんです。そんな中であなたが文章を書いて、誰かがそれを読むということは、双方に何かしらの目的があるんだと思います。 しかも今は AI のおかげで、文章は一瞬でいくらでも書けるようになりました。結果として、仕事の中でも外でも AI が生成した文章が溢れかえっています。AI に書かせた長文を「で、何が言いたいの？」と思いながらスクロールした経験ってありませんか。 わたしはあります。 だからこそ、みんな忙しい中でどうやって読んでもらうか？ を考えるテクニックが大事になると思います。この記事では、私が普段使って...]]></content:encoded>
-            <author>ntk</author>
         </item>
     </channel>
 </rss>
