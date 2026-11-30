@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Mon, 30 Nov 2026 11:35:03 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 22:31:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,22 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[なぜ私は参加レポートを「ファンレター」にしてしまうのか？]]></title>
+            <link>https://note.com/_mossann_t/n/nf002ad469f6f</link>
+            <guid isPermaLink="false">https://note.com/_mossann_t/n/nf002ad469f6f</guid>
+            <pubDate>Mon, 30 Nov 2026 16:00:04 GMT</pubDate>
+            <content:encoded><![CDATA[この記事はQiita 3-shake Advent Calendar 2026 (シリーズ2)1日目の記事です。おはこんばんちは。もっさん(@_mossann_t)です。続きをみる]]></content:encoded>
+            <author>もっさん</author>
+        </item>
+        <item>
+            <title><![CDATA[YAPC::Tokyo 2026に参加しました！]]></title>
+            <link>https://rin2yh.com/post/yapc-tokyo-2026/</link>
+            <guid isPermaLink="false">https://rin2yh.com/post/yapc-tokyo-2026/</guid>
+            <pubDate>Mon, 30 Nov 2026 15:10:36 GMT</pubDate>
+            <content:encoded><![CDATA[はじめにYAPC::Tokyo 2026に2日間参加しました！様々な技術的な背景を持つ方が集まるカンファレンスに初めて参加しました。福岡出身なので、YAPC::Fukuokaの話を聞くことが多々あって、何度も行きたいと思っていました。コロナでイベントそのものがなくなるのに加えて、ちょうど上京してからYAPC::Fukuoka 2025が開催されるなど、いい感じに参加できていませんでした。]]></content:encoded>
+            <author>Rinrin</author>
+        </item>
         <item>
             <title><![CDATA[Rustでk-meansを書く]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/11/30/165249</link>
@@ -253,22 +269,6 @@
             <pubDate>Sun, 15 Nov 2026 00:35:25 GMT</pubDate>
             <content:encoded><![CDATA[はじめに 前回の記事ではHerdrのサイドバーで、どのエージェントが自分を待っているかを探す方法を書きました。Herdrが表示するのは、エージェントの作業中や入力待ちといった状態です。渡した仕事が終わったかどうかは、画面と会話を読んで自分で判断するしかありません。 syu-m-5151.hatenablog.com Addy Osmani氏は2026年2月の記事で、AIが実装し、人がアーキテクチャと品質と正しさに責任を持つ働き方をagentic engineeringと呼びました。 addyosmani.com 同氏は7月の記事「Software Factories, Light and Da…]]></content:encoded>
             <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[cc-sdd v3 で何が変わったか ― 仕様駆動開発が「自律実装」までつながった]]></title>
-            <link>https://sreake.com/blog/what-has-changed-in-cc-sdd-v3/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/what-has-changed-in-cc-sdd-v3/</guid>
-            <pubDate>Thu, 12 Nov 2026 07:14:53 GMT</pubDate>
-            <content:encoded><![CDATA[AI に仕様を書かせ、人がレビューしてから実装に進む。前回の記事「仕様から書くAI駆動開発へ ― cc-sdd 入門」では、この流れを cc-sdd のコマンド方式（v2）で紹介しました。 それから cc-sdd は v […]The post cc-sdd v3 で何が変わったか ― 仕様駆動開発が「自律実装」までつながった first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[いわゆる『AI臭』がするとなぜ困るのか]]></title>
-            <link>https://speakerdeck.com/_mossann_t/ai-o-tsumugu-monotachi-4-mosan</link>
-            <guid isPermaLink="false">https://speakerdeck.com/_mossann_t/ai-o-tsumugu-monotachi-4-mosan</guid>
-            <pubDate>Thu, 12 Nov 2026 05:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[AIを紡ぐ者たち #4 ～AIに振り回された人間たちの慰労会〜(https://3-shake.connpass.com/event/410066/) の登壇資料です。「AIが大半を作成したように見える成果物が嫌厭されるのは、認知負荷が高いからである」という仮説のもと、人間の認知負荷が低い成果物をどのようにアウトプットすれば良いのかを話しています。]]></content:encoded>
-            <author>もっさん</author>
         </item>
     </channel>
 </rss>
