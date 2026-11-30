@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Mon, 30 Nov 2026 07:28:17 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 07:52:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[CloudNative Days Winter 2026 ブース出展レポート #CNDW2026]]></title>
+            <link>https://sreake.com/blog/cloudnative-days-winter-2026-report-2/</link>
+            <guid isPermaLink="false">https://sreake.com/blog/cloudnative-days-winter-2026-report-2/</guid>
+            <pubDate>Mon, 30 Nov 2026 07:52:21 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに おはこんばんちは。Sreake事業部の伊豫谷（@_mossann_t)です。 2026年11月18日（水）・19日（木）に有明セントラルタワーホール＆カンファレンスで開催された「CloudNative Days […]The post CloudNative Days Winter 2026 ブース出展レポート #CNDW2026 first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
+            <author>Sreake</author>
+        </item>
         <item>
             <title><![CDATA[Rustで決定木を書く]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/11/29/145309</link>
@@ -261,14 +269,6 @@
             <pubDate>Wed, 11 Nov 2026 05:00:00 GMT</pubDate>
             <content:encoded><![CDATA[[Tamachi.sre#7 - connpass](https://tamachi-sre.connpass.com/event/408227/) で話す内容TerraformでPolicy as Codeを入れてインフラの命を救った話。]]></content:encoded>
             <author>SUZUKI, Masashi</author>
-        </item>
-        <item>
-            <title><![CDATA[Claude Code のスキル脆弱性スキャンを社内に導入する]]></title>
-            <link>https://sreake.com/blog/implement-claude-code-skill-vulnerability-scan/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/implement-claude-code-skill-vulnerability-scan/</guid>
-            <pubDate>Tue, 10 Nov 2026 07:29:03 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 同僚から NVIDIA SkillSpector を紹介してもらい、興味を持ったことが本稿のきっかけです。これまで、スキルやプラグインを導入する前のチェックは、目視だけで行っていました。具体的には、SKILL. […]The post Claude Code のスキル脆弱性スキャンを社内に導入する first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
         </item>
     </channel>
 </rss>
