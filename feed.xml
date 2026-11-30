@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Mon, 30 Nov 2026 07:52:36 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 11:35:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[Rustでk-meansを書く]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/30/165249</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/30/165249</guid>
+            <pubDate>Mon, 30 Nov 2026 07:52:49 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに 昨日と同じ6件を分類し直したら、0だった3件はすべて1に、1だった3件はすべて0になりました。報告書の「分類が変わった件数」には、6と書けばよいのでしょうか。 応答時間の近いサービスをまとめて遅延を調べる場合を考えます。k-meansは各サービスを最も近い中心に割り当てます。ここで番号が指すのは、その中心が配列の何番目にあるかです。私は最初の中心の並べ方だけを逆にして、同じグループに入るサービスの組み合わせを比べます。 近い点を同じ集団にまとめる クラスタは似た点をまとめた集団です。kは作る集団の数です。正解ラベルは与えず、各点から所属先の中心までの距離を二乗して足した値を小さくしま…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[CloudNative Days Winter 2026 ブース出展レポート #CNDW2026]]></title>
             <link>https://sreake.com/blog/cloudnative-days-winter-2026-report-2/</link>
@@ -261,14 +269,6 @@
             <pubDate>Thu, 12 Nov 2026 05:00:00 GMT</pubDate>
             <content:encoded><![CDATA[AIを紡ぐ者たち #4 ～AIに振り回された人間たちの慰労会〜(https://3-shake.connpass.com/event/410066/) の登壇資料です。「AIが大半を作成したように見える成果物が嫌厭されるのは、認知負荷が高いからである」という仮説のもと、人間の認知負荷が低い成果物をどのようにアウトプットすれば良いのかを話しています。]]></content:encoded>
             <author>もっさん</author>
-        </item>
-        <item>
-            <title><![CDATA[2026-11-11 Tamachi.sre#7 PaCにインフラリソースの命を救われました。 / PaC saves the infra resource life]]></title>
-            <link>https://speakerdeck.com/masasuzu/2026-11-11-tamachi-sre-7-pac-ni-infura-risosu-no-inochi-o-sukuwaremashita-pac-saves-the-infra-resource-life</link>
-            <guid isPermaLink="false">https://speakerdeck.com/masasuzu/2026-11-11-tamachi-sre-7-pac-ni-infura-risosu-no-inochi-o-sukuwaremashita-pac-saves-the-infra-resource-life</guid>
-            <pubDate>Wed, 11 Nov 2026 05:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[[Tamachi.sre#7 - connpass](https://tamachi-sre.connpass.com/event/408227/) で話す内容TerraformでPolicy as Codeを入れてインフラの命を救った話。]]></content:encoded>
-            <author>SUZUKI, Masashi</author>
         </item>
     </channel>
 </rss>
