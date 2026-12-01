@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Mon, 30 Nov 2026 22:31:06 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 11:38:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,22 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[PTE・Tech Influencerダブル受賞とDevFestスタッフ参戦記 〜Keynote「決定論ハーネス」で答え合わせ〜]]></title>
+            <link>https://shu-kob.hateblo.jp/entry/pte2027-tech-influencer-devfest2026</link>
+            <guid isPermaLink="false">https://shu-kob.hateblo.jp/entry/pte2027-tech-influencer-devfest2026</guid>
+            <pubDate>Tue, 01 Dec 2026 10:17:55 GMT</pubDate>
+            <content:encoded><![CDATA[こんにちは！この記事は 3-shake Advent Calendar 2026 の2日目の記事です。2026年11月下旬、私にとって非常に濃い1週間がありました。Google Cloud Japanさんから2つの賞をいただいたこと、そして GDG DevFest Tokyo 2026 の当日スタッフを務めたことです。今回はそのハイライトをコンパクトに振り返ります。1. Google Cloudの2つの賞を受賞しました2. 受賞テーマ：「決定論 × 確率論」と18年前の卒論3. GDG DevFest Tokyo 2026 当日スタッフ参戦4. Keynoteでの「答え合わせ」：決定論でハーネスを作るおわりに1. Google Cloudの2つの賞を受賞しました11月末にかけて、立て続けに2つの嬉しいお知らせをいただきました。11月24日（火）：Google Cloud Partner Tech Influencer Challenge 2026 個人の部 特別賞「マルチメディア賞」パートナー企業所属のエンジニアによる技術ブログ、勉強会のアーカイブ動画、発表資料などの中から優れたアウトプットが選ばれる企画です。1人あたり複数件の応募が可能とはいえ、全体で2,000件以上の応募がある中で個人賞の11名に選んでいただけたのは本当に光栄でした。11月25日（水）：Google Cloud Partner Top Engineer 2027応募当時、Google Cloud認定資格を全冠していたこともあり、General部門に応募して無事選出いただきました。PTE（Partner Top Engineer）は本気で狙っていたので「通るだろう」と手応えがありましたが、Tech Influencer Challengeの方はまさか受賞できるとは思っておらず、嬉しい驚きでした。そして 11月26日（木）のGoogle Cloud Partner Forum 2026 では、PTE FellowやAll-Starの皆さんと一緒に集合写真を撮影。Tech Influencer Challengeも壁面に名前と内容を掲載していただいており、そちらの前でも記念撮影をすることができました。Google Cloud Partner Forum 2026に来ていますGoogle Cloud Partner Top Engineer 2027受賞に加え、Google Cloud Partner Tech Influencer Challenge 2026 個人の部 特別賞 マルチメディア賞を受賞させていただきました！#GoogleCloudPartner #GCJPF2026 pic.twitter.com/8e2PIEHSuM— こぶシュー DevFest TrackA スピーカー担当スタッフ (@shu_kob) 2026年11月26日   2. 受賞テーマ：「決定論 × 確率論」と18年前の卒論今回、Tech Influencer Challengeで評価いただいたアウトプットの一つが、「決定論と確率論を、法律などを含む法規の判定に適用する」というアプローチです。決定論（ルールベース）：同じ入力に対して、必ず同じ出力が返る世界確率論（生成AI）：同じ入力でも、出力が必ずしも同じにはならない非決定的な世界生成AIの「揺らぎ（ハルシネーション）」を抑えるために決定論を組み合わせる動きは最近のトレンドですが、「では、決定論として具体的に何を使えばいいのか？」と考えたとき、法規の領域に対して古典的な自然言語処理を適用してみました。法律の条文は外部参照が非常に多く、いわば「goto文が多用されたソースコード」のような構造をしています。これをそのまま生成AIに食わせるとハルシネーションが起きやすいため、古典的な自然言語処理で前さばきをしてから生成AIに渡すことで、「ある事象が適法か違法か」という誤判定を減らす試みです。実はこの手法、18年前の大学時代の卒業論文で取り組んでいた自然言語処理（ベクトル類似度判定など）の記憶を辿りながら実装したものでした。「まさか18年前の卒論がここで役に立つとは！」と、自分でも面白い縁を感じています。完璧とは言えないまでも、学術的に筋の良さがあった点を評価していただけたのかもしれません。3. GDG DevFest Tokyo 2026 当日スタッフ参戦表彰式の熱気も冷めやらぬ 11月29日（日）、年に一度の大型カンファレンス GDG DevFest Tokyo 2026 に当日スタッフとして参加しました。私の役割は、最大会場であるトラックAのスピーカー担当（控え室から会場の関係者席までお連れするアテンド役）です。GDG #DevFest Tokyo 2026 スタッフTシャツ装着！TrackA 及び Keynote のスピーカー担当です参加者の皆様、スピーカー担当、スタッフの皆様どうぞよろしくお願い致します！#gdgtokyo pic.twitter.com/uPmn6WkQhh— こぶシュー DevFest TrackA スピーカー担当スタッフ (@shu_kob) 2026年11月29日   普段、私はGoogle Cloudのエンタープライズ向けユーザーコミュニティである Jagu'e'r (Google Cloud Japan 公式ユーザー会：Japan Google Cloud Usergroup for Enterprise) に所属しており、そこでは「日本のビジネス応用」がメインテーマになります。それも非常に重要な領域ですが、GDGには外国籍のEnglish Speakerや学生の方々など、普段のビジネス現場ではなかなか接点の少ないグローバルな層がたくさん参加されていました。異なるカルチャーの仲間と一緒にカンファレンスを作れたのは、非常に大きな経験です。また、ボランティアでありながら運営スタッフの皆さんが自律的にガンガン動いている姿も本当に素敵でした（なぜボランティア組織であそこまで自律的に動けるのか、思わず社会科学の論文を読んでみたくなったほどです）。長時間かけて準備してくださったコアスタッフの皆さん、本当にありがとうございました！↓集合写真！みんなで作った素敵なカンファレンス！[ 📣GDG DevFest Tokyo 2026]🎊ご来場ありがとうございました！ 🎊本日はたくさんの皆さまにお会いでき、運営一同感激しております。 皆さまと素敵な学びと熱気を共有でき、最高のひとときとなりました！ご参加いただいた皆さま、  本当にありがとうございました！#gdgtokyo #DevFest pic.twitter.com/yWBwrp3boT— GDG Tokyo (@gdgtokyo) 2026年11月29日   4. Keynoteでの「答え合わせ」：決定論でハーネスを作る当日スタッフとしてトラックAを担当していた際、Google CloudのMatt Thompson氏（Director of Developer Adoption）によるkeynote「The Agentic Future of Workload Gravity」を聞く機会がありました。そこで語られていたのが、まさに「決定論によってハーネスを作り、ハルシネーションを抑制する」というアプローチです。これを聞いた瞬間、「やっぱり本家のGoogle Cloudも同じ方向を見ているんだ！」と鳥肌が立ちました。Tech Influencer Challengeで評価された自分のアプローチが、世界のトップ有識者たちの方向性と重なっていたのです。「自分の考えてきた方向性は決して間違っていなかった」という大きな答え合わせになり、大きな自信になりました。決定論と確率論の融合は私にとってのライフワークなので、これからも引き続き突き詰めていきたいと思います。おわりに振り返ってみれば、2026年11月下旬はまさに「Googleさんと歩む濃い1週間」でした。ちなみに私は 2023年12月1日 にスリーシェイクへ入社したので、2026年12月1日でちょうど入社丸3年を迎えました。3年目の締めくくりを、2つの賞の受賞とGDG DevFest Tokyo 2026のスタッフという素晴らしい経験で飾ることができ、本当に良い節目になりました。なお、今回触れた「決定論×確率論」の技術的な詳細については、また改めて別記事でじっくり書きたいと思います。また、Jagu'e'rの年次カンファレンスであるJagu'e'r Camp 2027が2027年1月15日(金)渋谷ストリームのGoogleオフィスにて行われます。Jagu'e'r自体は入会登録を経て会員になる必要がありますが、Jagu'e'r Campは非会員の方もご参加いただけます！私は実行委員も務めていますので、ぜひお越しくださると嬉しいです！（オンライン配信もあります）↓詳細はこちらからjaguer.connpass.com最後までお読みいただきありがとうございました！今後の3-shake Advent Calendarもお楽しみに！]]></content:encoded>
+            <author>Shu Kobuchi</author>
+        </item>
+        <item>
+            <title><![CDATA[Rustで逆モード自動微分を書く]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/01/121649</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/01/121649</guid>
+            <pubDate>Tue, 01 Dec 2026 03:16:49 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに 3 + 3 の左の3を少し増やしたら、右の3も増えるでしょうか。左右が別々の変数なら右はそのままです。同じ変数を2回使った式なら、左右が一緒に変わります。 若い人に基礎を勧めている私も、重みを少し変えると予測がどれだけ変わるか、手で追ってみます。Rustで計算するのは、入力を二乗してその結果を自分自身に足す式です。 入力を少し変えたときの増え方 xを3から3.001にすると、二乗の値は9から9.006001になります。入力が0.001増えたのに対し、出力の増加は約6倍。入力が3のときの微分が6というのは、この変化率のことです。 複数の入力について、それぞれを動かしたときの微分を並べた…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[なぜ私は参加レポートを「ファンレター」にしてしまうのか？]]></title>
             <link>https://note.com/_mossann_t/n/nf002ad469f6f</link>
@@ -35,7 +51,7 @@
             <link>https://syu-m-5151.hatenablog.com/entry/2026/11/30/165249</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/30/165249</guid>
             <pubDate>Mon, 30 Nov 2026 07:52:49 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 昨日と同じ6件を分類し直したら、0だった3件はすべて1に、1だった3件はすべて0になりました。報告書の「分類が変わった件数」には、6と書けばよいのでしょうか。 応答時間の近いサービスをまとめて遅延を調べる場合を考えます。k-meansは各サービスを最も近い中心に割り当てます。ここで番号が指すのは、その中心が配列の何番目にあるかです。私は最初の中心の並べ方だけを逆にして、同じグループに入るサービスの組み合わせを比べます。 近い点を同じ集団にまとめる クラスタは似た点をまとめた集団です。kは作る集団の数です。正解ラベルは与えず、各点から所属先の中心までの距離を二乗して足した値を小さくしま…]]></content:encoded>
+            <content:encoded><![CDATA[はじめに 昨日と同じ6件を分類したのに、0だった3件はすべて1に、1だった3件はすべて0になりました。「分類が変わった件数」には6と書いてよいでしょうか。 応答時間の近いサービスをまとめたいとき、知りたいのはどれとどれが同じ組かです。Rustでk-meansを書き、最初の中心を並べる順番だけ逆にして比べます。 点0.2はどちらの中心に近いか k-meansでは、正解ラベルを与えずに点を k 個の集団（クラスタ）に分けます。まず下の表の6点を、最も近い中心に割り当てます。 中心を0.0と5.0から始めると、点0.2までの距離はそれぞれ0.2と4.8です。近い方は先頭の中心なので、この点の所属番号…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -51,7 +67,7 @@
             <link>https://syu-m-5151.hatenablog.com/entry/2026/11/29/145309</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/29/145309</guid>
             <pubDate>Sun, 29 Nov 2026 05:53:09 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 2つのスイッチのうち、片方だけがオンならtrue。これがXORです。4通りすべてを調べると、「1個目はオンですか」という質問に「はい」と答えた2通りは、trueとfalseが1つずつです。「いいえ」と答えた2通りでも、正解は半々です。 それでも、この質問を省くと2個目の答えを生かせません。問い合わせを担当部署に振り分けるときにも、最初の質問だけでは行き先を絞れないことがあります。答えに応じて次の質問を選ぶ決定木をRustで書き、XORの全4通りで、1問目で止めた木と2問目まで聞く木を比べます。 「どの値以下か」という質問を重ねる 入力は各スイッチの値で、オフが0、オンが1です。こうし…]]></content:encoded>
+            <content:encoded><![CDATA[はじめに スイッチが2つあり、片方だけがオンなら正解はtrueです。これがXORです。「1個目はオンですか」と聞いても、はい・いいえのどちらの枝にもtrueとfalseが1件ずつ残ります。 その場で正解を絞れない質問を、木に残す意味はあるでしょうか。Rustで決定木を書き、1問で止めた場合と2問まで聞いた場合を比べます。 最初の質問で何が変わるか 木への入力は、オフを0、オンを1とした2個の値です。この入力項目を特徴量、予測したい答えをラベルと呼びます。「1個目の値は0以下か」で入力を左右に分け、最後の枝先（葉）に予測ラベルを置きます。 どの質問で分けるかは、分割後のラベルの混ざり具合で決めま…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -253,22 +269,6 @@
             <pubDate>Mon, 16 Nov 2026 05:00:00 GMT</pubDate>
             <content:encoded><![CDATA[[JAWS-UGコンテナ支部 #31 ゆるLT大会 - connpass](https://jawsug-container.connpass.com/event/400814/) で発表する内容。ゆるふわです]]></content:encoded>
             <author>SUZUKI, Masashi</author>
-        </item>
-        <item>
-            <title><![CDATA[Syftでコンテナの中身を把握する]]></title>
-            <link>https://www.rowicy.com/blog/tool-syft/</link>
-            <guid isPermaLink="false">https://www.rowicy.com/blog/tool-syft/</guid>
-            <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[DockerイメージをSyftでスキャンしてcyclonedx-jsonのSBOMを出し、Grypeにパイプして脆弱性まで確認する流れ]]></content:encoded>
-            <author>riiimparm</author>
-        </item>
-        <item>
-            <title><![CDATA[Herdrで、エージェントに渡した仕事を受け入れまで見守りたい]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/15/093525</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/15/093525</guid>
-            <pubDate>Sun, 15 Nov 2026 00:35:25 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 前回の記事ではHerdrのサイドバーで、どのエージェントが自分を待っているかを探す方法を書きました。Herdrが表示するのは、エージェントの作業中や入力待ちといった状態です。渡した仕事が終わったかどうかは、画面と会話を読んで自分で判断するしかありません。 syu-m-5151.hatenablog.com Addy Osmani氏は2026年2月の記事で、AIが実装し、人がアーキテクチャと品質と正しさに責任を持つ働き方をagentic engineeringと呼びました。 addyosmani.com 同氏は7月の記事「Software Factories, Light and Da…]]></content:encoded>
-            <author>nwiizo</author>
         </item>
     </channel>
 </rss>
