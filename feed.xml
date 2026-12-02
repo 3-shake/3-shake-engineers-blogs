@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Wed, 02 Dec 2026 11:39:19 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 22:33:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,30 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[コスト最適化で、AI時代にエンジニアとして必要なソフトスキルを痛感した話]]></title>
+            <link>https://qiita.com/gensan0223/items/c85b5535204942797bb0</link>
+            <guid isPermaLink="false">https://qiita.com/gensan0223/items/c85b5535204942797bb0</guid>
+            <pubDate>Wed, 02 Dec 2026 22:06:33 GMT</pubDate>
+            <content:encoded><![CDATA[この記事は、3-shake Advent Calendar 2026 シリーズ1 の3日目の記事です。この記事の対象読者顧客や社内に、AWS のコスト削減を提案する立場の方コスト削減の案を出したが、思うように決まらなかった方AI を使って、設計や見積もり...]]></content:encoded>
+            <author>Gemma Naoki</author>
+        </item>
+        <item>
+            <title><![CDATA[Argo Workflows で main コンテナから Istio の quitquitquit を呼ぶな]]></title>
+            <link>https://zenn.dev/ntk221/articles/14e8bef23549a9</link>
+            <guid isPermaLink="false">https://zenn.dev/ntk221/articles/14e8bef23549a9</guid>
+            <pubDate>Wed, 02 Dec 2026 22:00:05 GMT</pubDate>
+            <content:encoded><![CDATA[そう、Qiita 3-shake Advent Calendar 2026 (シリーズ2)3日目の記事を書く男それがおれ。 Istio のサイドカーが入った Job は、そのままでは終わりません。そこで main の最後に quitquitquit を呼んでサイドカーを止める、という対処がよく使われます。 これを Argo Workflows でやると、処理は成功しているのに Workflow が毎回 Error になります。 先に結論です。 Argo Workflows では main から quitquitquit を呼んではいけません。 quitquitquit は Envoy を...]]></content:encoded>
+            <author>ntk</author>
+        </item>
+        <item>
+            <title><![CDATA[テストカバレッジ100%でも防げない仕様漏れを「Lean 4」で見つけて直す — 自動販売機 TDD × 形式検証デモ]]></title>
+            <link>https://shu-kob.hateblo.jp/entry/tdd-lean4-vending-machine</link>
+            <guid isPermaLink="false">https://shu-kob.hateblo.jp/entry/tdd-lean4-vending-machine</guid>
+            <pubDate>Wed, 02 Dec 2026 12:59:06 GMT</pubDate>
+            <content:encoded><![CDATA[この記事は GDG Advent Calendar 2026 の [3日目] の記事です。はじめに：Lean や「形式検証」ってそもそも何？近年、Google DeepMind の AlphaProof が国際数学オリンピックレベルの難問を解いたことなどをきっかけに、「AI × Lean 4（形式検証）」 という組み合わせが大きな注目を集めています。ただ、普段 Web アプリや業務システムを書いている開発者からすると、こう思うのではないでしょうか。「数学の難問証明の話はすごいけれど、普段のアプリ開発（TDD や仕様漏れ検知）にも使えるの？」この記事では、その疑問に答えるために「テストカバレッジ 100% のアプリから、Lean 4 で仕様漏れを見つけ出して直す」までを実際に試した3幕構成のデモを紹介します。テストと形式検証の違い普段のアプリ開発では、「テストコードを書いて動かす（TDD：Test Driven Development テスト駆動開発 など）」ことでプログラムの正しさを確かめます。これは 「いくつかの具体例を試して、うまく動くことを確認する」 やり方です。一方、形式検証（Formal Verification） とは、プログラムのルールを数学の言葉で書き表し、「あり得るすべての入力や操作の組み合わせで、絶対に壊れないこと」を論理的に証明する 手法です。そして Lean（Lean 4） は、その数学的な証明をコンピュータにチェックさせるための言語・ツール（定理証明支援系）です。人間が「たぶん大丈夫だろう」と思い込んで書いた仕様の穴を、Lean のコンパイラが容赦なく指摘してくれます。キーワード：「決定論（Determinism）」テストやコードレビュー、あるいは生成 AI によるチェックは、どれだけ丁寧に行っても「テストケースを書き忘れた」「見落とした」という抜け漏れ（確率的・経験的な不確かさ）がゼロにはなりません。それに対して、Lean による形式検証は 決定論的（Deterministic） です。「指定したルールのもとで、この条件は絶対に破られないか？」という問いに対し、あいまいさや運に頼らず、論理のステップを厳密にたどって「証明できた（100% 正しい）」か「反例があり証明できない（穴がある）」かを一意に判定します。同じ仕様・同じ証明を与えれば、いつ誰が実行しても必ず同じ結論になります。なぜ今回「自動販売機」を例にしたのか？形式検証と聞くと、ロケットの制御や暗号アルゴリズムのような難解な世界を想像しがちです。そこで今回は、誰でも仕組みをイメージしやすく、かつ「お金」「在庫」「お釣り」という絶対に間違えてはいけないルールがある題材として、身近な 自動販売機 を例にしました。サンプルコード全体は以下のリポジトリで公開しています。手元でそのまま再現できるので、ぜひ動かしながら読んでみてください。- GitHub: https://github.com/shu-kob/vending-machine-lean-tdd検証環境と開発スタイル今回の3幕構成デモ（Python の TDD → Lean 4 での仕様漏れ検出 → 修正＆完全証明）は、Google Antigravity 上で AI エージェント（モデル：Gemini 4 Neon - Medium）と一緒に進めました。実際にやってみて一番面白かったのは、「AI（確率論）にコードと証明を書かせ、Lean 4（決定論）で厳密に検算する」 という開発体験です。AI が生成したコードや証明に少しでも甘い部分があると、Lean 4 のコンパイラが即座にエラーで弾き返してくれます。人間がいちいち目視で神経をすり減らさなくても、「コンパイルが通れば数学的に正しい」と安心して AI に任せられる感覚は、これまでの開発フローにはない新しさがありました。Python: 3.11.7（pytest 9.2.0 / pytest-cov 7.1.0）Lean 4: v4.36.0AI 開発環境: Google Antigravity（モデル：Gemini 4 Neon Medium）ズル禁止ルール：証明をスキップする sorry や、根拠なく正しいと仮定する axiom は一切使っていません。第1幕（Phase 1）：普通の TDD では「テスト全パス・カバレッジ 100%」になるまずは普段通りに Python + pytest で自動販売機を作ります。実装した操作は次の3つです。insert(amount)：お金を入れる（10円・50円・100円・500円）buy(item_price)：商品を買ってお釣りをもらうrefund()：返却レバーでお金を全額戻す正常系だけでなく、「残高不足」「売り切れ」「使えない硬貨」「不正な価格」などのエラーケースもテストしました。実行すると、16件すべてパス・テストカバレッジ 100% という一見完璧な結果になります。※ただしこの段階では、現実の開発でもうっかり忘れがちな 「自販機の中にお釣り用の小銭（change_pool）が足りているか？」 のチェックが仕様から抜けています。実行ログ（.venv/bin/pytest --cov=python）============================= test session starts ==============================platform darwin -- Python 3.11.7, pytest-9.2.0, pluggy-1.7.0 -- /path/to/vending-machine-lean-tdd/.venv/bin/python3cachedir: .pytest_cacherootdir: /path/to/vending-machine-lean-tddconfigfile: pyproject.tomltestpaths: pythonplugins: cov-7.1.0collecting ... collected 16 itemspython/test_vending_machine.py::test_insert_valid_coins PASSED           [  6%]python/test_vending_machine.py::test_insert_invalid_coin_raises[0] PASSED [ 12%]python/test_vending_machine.py::test_insert_invalid_coin_raises[-10] PASSED [ 18%]python/test_vending_machine.py::test_insert_invalid_coin_raises[1] PASSED [ 25%]python/test_vending_machine.py::test_insert_invalid_coin_raises[5] PASSED [ 31%]python/test_vending_machine.py::test_insert_invalid_coin_raises[200] PASSED [ 37%]python/test_vending_machine.py::test_insert_invalid_coin_raises[1000] PASSED [ 43%]python/test_vending_machine.py::test_buy_exact_amount PASSED             [ 50%]python/test_vending_machine.py::test_buy_with_change PASSED              [ 56%]python/test_vending_machine.py::test_buy_insufficient_balance_raises PASSED [ 62%]python/test_vending_machine.py::test_buy_out_of_stock_raises PASSED      [ 68%]python/test_vending_machine.py::test_buy_invalid_price_raises[0] PASSED  [ 75%]python/test_vending_machine.py::test_buy_invalid_price_raises[-100] PASSED [ 81%]python/test_vending_machine.py::test_refund_returns_full_balance PASSED  [ 87%]python/test_vending_machine.py::test_refund_with_zero_balance PASSED     [ 93%]python/test_vending_machine.py::test_multiple_operations_preserve_money PASSED [100%]================================ tests coverage ================================_______________ coverage: platform darwin, python 3.11.7-final-0 _______________Name                        Stmts   Miss  Cover   Missing---------------------------------------------------------python/__init__.py              2      0   100%python/vending_machine.py      39      0   100%---------------------------------------------------------TOTAL                          41      0   100%============================== 16 passed in 0.06s ==============================第2幕（Phase 2）：Lean 4 にチェックさせたら仕様漏れが一発でバレる（Red）次に、第1幕とまったく同じ自販機のルールを lean/VendingMachineV1.lean に書き出し、次の「絶対に守りたい3つの約束（不変条件）」を証明してみました。タダ飲み防止：お金が足りなければ絶対に買えない → 証明OKお金の保存則：どんな順番で何回操作しても、1円も消えたり増えたりしない → 証明OKお釣り払い出し可能性：買ったあとに自販機内の釣り銭在庫がマイナスにならない → コンパイルエラー（Red）！実行コマンドとエラー全文lean lean/VendingMachineV1.leanCommand exited with code 1.lean/VendingMachineV1.lean:146:4: error: omega could not prove the goal:a possible counterexample may satisfy the constraints  d ≥ 0  c ≥ 1  b ≥ 1  b - d ≤ 0  a ≥ 0  a - e ≤ -1where a := s.changePool b := ↑price c := ↑s.stock d := ↑s.balance e := Int.ofNat (s.balance - price)エラーの意味をやさしく言い換えると？Lean 4 は、次のようなケースが起きうるため「証明できない」とストップをかけました。釣り銭在庫（a）は 0 円以上あり、商品在庫（c）もある投入金額（d）も商品価格（b）以上あるそれなのに、釣り銭在庫（a）が必要なお釣り（e）より少ない（a - e ≤ -1）たとえば、釣り銭在庫が 200 円しかないのに、500 円を入れて 120 円の商品を買うと、お釣り 380 円を出せずに在庫が -180 円になってしまうという穴を、Lean が決定論的に見つけ出してくれたわけです。第3幕（Phase 3）：仕様を直して Lean 4 で完全証明 → Python にも反映（両方 Green）Lean の指摘をもとに、購入条件に 「釣り銭在庫が必要なお釣り以上あること（change_pool >= balance - price）」 を追加しました。1. Lean 4 での完全証明（lean/VendingMachineV2.lean）lean lean/VendingMachineV2.leanCommand exited with code 0.(エラー・警告なし)これで3つの約束すべて（さらに、任意の回数・順番で操作し続けても釣り銭在庫がマイナスにならないこと）が、例外ゼロで成り立つと数学的に証明されました。2. 修正前後のコード差分Lean 4 モデル（VendingMachineV1.lean → VendingMachineV2.lean） def buy (s : State) (price : Nat) : Option State :=-  if price > 0 && s.stock > 0 && s.balance >= price then+  if price > 0 && s.stock > 0 && s.balance >= price &&+      s.changePool >= Int.ofNat (s.balance - price) then     let change : Nat := s.balance - pricePython 実装（python/vending_machine.py）+class InsufficientChangeError(ValueError):+    """Raised when the machine lacks enough change in its change pool."""+...         change = self.balance - item_price+        if self.change_pool < change:+            raise InsufficientChangeError(+                f"Insufficient change pool: pool={self.change_pool}, required={change}"+            )         self.stock -= 1Python に追加したテスト（python/test_vending_machine.py）釣り銭不足のときは購入を拒否し、お金も在庫も壊れず返金できること釣り銭在庫が「ちょうどぴったり足りる」境界ケースでは購入できること釣り銭在庫が 0 円でも、お釣りが不要（ぴったり支払い）なら購入できること3. 修正後のテスト実行ログ（.venv/bin/pytest --cov=python）============================= test session starts ==============================platform darwin -- Python 3.11.7, pytest-9.2.0, pluggy-1.7.0 -- /path/to/vending-machine-lean-tdd/.venv/bin/python3cachedir: .pytest_cacherootdir: /path/to/vending-machine-lean-tddconfigfile: pyproject.tomltestpaths: pythonplugins: cov-7.1.0collecting ... collected 19 itemspython/test_vending_machine.py::test_insert_valid_coins PASSED           [  5%]python/test_vending_machine.py::test_insert_invalid_coin_raises[0] PASSED [ 10%]python/test_vending_machine.py::test_insert_invalid_coin_raises[-10] PASSED [ 15%]python/test_vending_machine.py::test_insert_invalid_coin_raises[1] PASSED [ 21%]python/test_vending_machine.py::test_insert_invalid_coin_raises[5] PASSED [ 26%]python/test_vending_machine.py::test_insert_invalid_coin_raises[200] PASSED [ 31%]python/test_vending_machine.py::test_insert_invalid_coin_raises[1000] PASSED [ 36%]python/test_vending_machine.py::test_buy_exact_amount PASSED             [ 42%]python/test_vending_machine.py::test_buy_with_change PASSED              [ 47%]python/test_vending_machine.py::test_buy_insufficient_balance_raises PASSED [ 52%]python/test_vending_machine.py::test_buy_out_of_stock_raises PASSED      [ 57%]python/test_vending_machine.py::test_buy_invalid_price_raises[0] PASSED  [ 63%]python/test_vending_machine.py::test_buy_invalid_price_raises[-100] PASSED [ 68%]python/test_vending_machine.py::test_refund_returns_full_balance PASSED  [ 73%]python/test_vending_machine.py::test_refund_with_zero_balance PASSED     [ 78%]python/test_vending_machine.py::test_multiple_operations_preserve_money PASSED [ 84%]python/test_vending_machine.py::test_buy_insufficient_change_pool_raises PASSED [ 89%]python/test_vending_machine.py::test_buy_exact_change_pool_boundary_succeeds PASSED [ 94%]python/test_vending_machine.py::test_buy_exact_amount_succeeds_even_when_change_pool_is_zero PASSED [100%]================================ tests coverage ================================_______________ coverage: platform darwin, python 3.11.7-final-0 _______________Name                        Stmts   Miss  Cover   Missing---------------------------------------------------------python/__init__.py              2      0   100%python/vending_machine.py      42      0   100%---------------------------------------------------------TOTAL                          44      0   100%============================== 19 passed in 0.08s ==============================補足：形式検証が「過剰」になるケースもある形式検証はとても強力ですが、あらゆる開発に毎回導入すべき銀の弾丸ではありません。形式検証が過剰になりやすい場面画面デザイン（UI/UX）や文言の調整：見た目の良さや使いやすさは数学の定理にしづらく、仕様も頻繁に変わる。素早く仮説検証したいプロトタイプや使い捨てスクリプト：証明を書くコストが、不具合が起きたときの損害を上回ってしまう。単純な CRUD アプリ：複雑な状態遷移や厳密な不変条件がなく、通常の自動テストや型チェックだけで十分に品質を保てる場合。形式検証が活きる場面（使いどころ）お金・決済・残高計算・在庫管理など、1円のズレやマイナス在庫が致命的な問題になるコアロジック権限管理・認証・状態遷移マシンなど、想定外の操作順がセキュリティ事故やデータ破損につながる部分AI にコードを書かせる時代に、「AI が書いた仕様やロジックに穴がないか」を決定論的なゲートとして自動検証したい部分つまり、「普段の開発はテスト（TDD）で軽快に進め、絶対に壊れてはいけない心臓部だけを Lean などの形式検証で固める」 という使い分けが現実的で効果的です。おわりに：Google Cloud × AI エージェントへの展開今回のデモは、誰でも git clone して手元でそのまま体験できるよう、ローカル完結の構成にしました。しかし、この仕組みをクラウドへ広げるとさらに面白いアーキテクチャが見えてきます。たとえば、Lean 4 の検証器を Cloud Run 上に軽量なマイクロサービスとしてデプロイし、Google ADK（Agent Development Kit） で構築した AI エージェントのツールとして組み込む構成です。これにより、エージェントが仕様やコードを生成するたびに Cloud Run 上の Lean 4 検証器へ投げ、エラー（反例）が返ったら自律的に仕様と証明を修正し続ける 「Compiler-Gated AI エージェント」 へと発展させることができます。確率的に動く AI の創造性と、決定論的に正しさを保証する形式検証を組み合わせることで、これからのソフトウェア開発はさらに信頼性の高いものになっていくはずです。最後までお読みいただきありがとうございました！GDG Advent Calendar 2026 の次の記事もお楽しみに！]]></content:encoded>
+            <author>Shu Kobuchi</author>
+        </item>
         <item>
             <title><![CDATA[おい、組織]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/02/180639</link>
@@ -85,6 +109,14 @@
             <pubDate>Mon, 30 Nov 2026 15:10:36 GMT</pubDate>
             <content:encoded><![CDATA[はじめにYAPC::Tokyo 2026に2日間参加しました！様々な技術的な背景を持つ方が集まるカンファレンスに初めて参加しました。福岡出身なので、YAPC::Fukuokaの話を聞くことが多々あって、何度も行きたいと思っていました。コロナでイベントそのものがなくなるのに加えて、ちょうど上京してからYAPC::Fukuoka 2025が開催されるなど、いい感じに参加できていませんでした。]]></content:encoded>
             <author>Rinrin</author>
+        </item>
+        <item>
+            <title><![CDATA[gcloud run deployコマンドの課題とclrndの対応]]></title>
+            <link>https://masasuzu.hatenablog.jp/entry/2026/12/01/000000</link>
+            <guid isPermaLink="false">https://masasuzu.hatenablog.jp/entry/2026/12/01/000000</guid>
+            <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[この記事は3-shake Advent Calendar 2026の記事です。gcloud run deployの課題Cloud Run へのデプロイ手段は様々ありますが、よく使われるのは gcloud run deploy かと思います。Deploy container images to Cloud Run servicesただ、gcloud run deploy は指定したオプションだけを今のサービスに上書きし、指定しなかったものは今の値をそのまま残します。環境が 1 つならほとんど気になりませんが、環境を増やしたり移したりすると、ある環境で手で変えた設定が別の環境に入らないということが起きます。環境を移したときに手で変えた設定が漏れた案件で、旧環境から新環境へCloud Runサービスを移行したことがありました。旧環境では、CI が gcloud run deploy のオプションでデプロイしていました。初期構築で試行錯誤していたころにコンソールから手で設定がありました。手で変えた値はその後のデプロイでもサービス側には残り旧環境はそれで動いていました。新環境のデプロイの定義は、旧環境のデプロイコマンドのオプションをもとに組み立てました。 gcloud run deploy で出したときのコマンドは、だいたい次の形です。gcloud run deploy app \  --image "${IMAGE}" \  --region asia-northeast1 \  --project "${PROJECT_ID}" \  --service-account "${RUNTIME_SA}" \  --env-vars-file env.yaml \  --port 8080 \  --timeout 3600 \  --min-instances 1 --max-instances 1 \  --memory 1Gi手で変えた設定は、旧環境のコマンドのどこにもありませんでした。そのため新環境の定義にも入らず、新環境ではうまく動きませんでした。どうしたらいいのかgcloud run deploy  では省略されたオプションは現在の状態を引き継ぐので冪等にデプロイをすることができません。どうしたら冪等にデプロイができるのでしょうか。さて、Cloud Runには gcloud run services describe というコマンドがあります。これは今のサービスの定義の全体をファイルに書き出します。gcloud run services describe app --region asia-northeast1 --format export > service.yaml出てくるのは Knative 形式のYAMLです。一部を抜き出すと次のようになります。apiVersion: serving.knative.dev/v1kind: Servicemetadata:  name: appspec:  template:    metadata:      annotations:        autoscaling.knative.dev/maxScale: "1"        run.googleapis.com/cpu-throttling: "false"    spec:      timeoutSeconds: 3600      containers:      - image: asia-northeast1-docker.pkg.dev/my-project/app/app:abc1234        resources:          limits:            memory: 1Giオプションに指定していない値も、ここではちゃんと確認できます。 gcloud run deploy を使い続ける場合でも、ときどきこの YAML を書き出して、コマンドにない値が入っていないかを見ておくと、別の環境を作るときに慌てずに済みます。さて、このYAMLを指定してデプロイできると良いと思いませんか? そんなときに gcloud run services replace がつかえます。gcloud run services replace service.yaml --region asia-northeast1このように同じ YAML を渡せば、どの環境でも、今の状態に関係なく同じ定義になります。環境ごとの違いは YAML の差としてレビューでき、履歴もgitすることができます。手で変えた設定が別の環境に入らないという問題は解決できそうです。その代わり、別の困りごとが出てきます。YAML にない設定は黙って消えます。緊急対応で誰かが gcloud run services update で足した環境変数も、次の replace で消えます。公式も、YAML で管理するならコンソールや gcloud での設定変更は避けるよう書いています (Deploying container images)何が変わるかは、適用するまで分かりません。--dry-run は YAML が受け付けられるかを確かめるだけで、今のサービスとの差分は出ません環境ごと、デプロイごとに違う値を入れる仕組みがありません。プロジェクト ID やイメージのタグは、CI で sed や envsubst を使って書き換えることになります(Cloud Deployがこのあたりをいい感じにできるはずですが、自分は使っていないので言及できないです)おまけ: clrndこの残りの困りごとを埋めるために、筆者は clrnd という CLI を作っています。clrnd diff で、YAML と今のサービスの差分を適用前に表示します。Cloud Run に既定値を埋めさせてから比べるので、既定値の分は差分に出ませんYAML の中に {{ tfstate "..." }} や {{ must_env "..." }} を書いて、Terraform の state や環境変数から環境ごとの値を差し込めます。今回の事例でも、新環境向けに組み立てた YAML と旧環境のサービスの差分を取っていれば、落とした設定が差分の 1 行として出ていたはずです。clrnd diff app service.yaml --project my-old-project --region asia-northeast1clrndについては別途別の場所で解説したいと思います。まとめgcloud run deploy は現在のサービスの設定に依存します。そのためオプションに書かれていないサービスの定義は管理できていない状態になります。環境が 1 つなら困ることが少ないですが、複数環境を作ってるときやCI/CDの外側でサービスを変更したときに問題が起きるうります。環境が複数あるなら、describe --format export で今の定義をファイルに書き出し、replace でその YAML を正にするのが良さそうです。少なくとも、新しい環境を作るときの元は、手元のコマンドより動いているサービスの定義にすることをおすすめします。]]></content:encoded>
+            <author>SUZUKI, Masashi</author>
         </item>
         <item>
             <title><![CDATA[Rustでk-meansを書く]]></title>
@@ -215,7 +247,7 @@
             <author>nwiizo</author>
         </item>
         <item>
-            <title><![CDATA[【ベランダ電波観測所 #4】気象衛星の地球画像を復調し、専用ビューアを作る]]></title>
+            <title><![CDATA[【ベランダ電波観測所 #4】気象衛星の地球画像を復調し、観測ダッシュボードを作る]]></title>
             <link>https://qiita.com/tozastation/items/ef6437db3365c3efcf02</link>
             <guid isPermaLink="false">https://qiita.com/tozastation/items/ef6437db3365c3efcf02</guid>
             <pubDate>Sat, 21 Nov 2026 03:41:53 GMT</pubDate>
@@ -237,38 +269,6 @@
             <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[bpftraceからシステムコールを観測し、Linuxカーネルのイベントをどこまで取得できるのかを確認する]]></content:encoded>
             <author>riiimparm</author>
-        </item>
-        <item>
-            <title><![CDATA[dbt Projects on Snowflake を試して考える、GitHub Actions との使い分け]]></title>
-            <link>https://sreake.com/blog/dbt-snowflake-vs-github-actions-compariso/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/dbt-snowflake-vs-github-actions-compariso/</guid>
-            <pubDate>Wed, 18 Nov 2026 09:08:54 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに Snowflake で dbt の開発・運用を検討する中で、dbt Projects on Snowflake と GitHub Actions（以下、GHA）をどう使い分けるべきか気になり、実際に dbt P […]The post dbt Projects on Snowflake を試して考える、GitHub Actions との使い分け first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[dbt World Tour 2026参加レポート]]></title>
-            <link>https://sreake.com/blog/dbt-world-tour-2026-report/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/dbt-world-tour-2026-report/</guid>
-            <pubDate>Wed, 18 Nov 2026 05:10:52 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 3-shake 高杉です。 今回2026年10月20日に開催された「dbt World Tour 2026 東京」に参加してきました。dbt World Tourとは、dbtの最新の動向やdbtを実際に業務に使 […]The post dbt World Tour 2026参加レポート first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA["技術勉強会"をやめる前に、世界観をつくろう]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/18/113034</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/18/113034</guid>
-            <pubDate>Wed, 18 Nov 2026 02:30:34 GMT</pubDate>
-            <content:encoded><![CDATA[kotowazamanさんのQiitaの記事を読みました。 qiita.com 調べれば分かる一般的な知識を、誰かがまとめて発表するだけの社内勉強会は、AIに聞けば済む時代にはやめてしまおう。そういう主張の記事です。書かれている内容には、一部賛成です。冒頭の会議室では、発表を聞く9人が手元のSlackで返信し、質疑に入って5秒ほどたつと、ふだんからよく話す1人が当たり障りのない質問をします。残業続きの人たちにこうして1時間集まってもらうなら、何を頼みたくて呼ぶのかは、私も確かめたいところです。ああいう会は減ったほうがいいと考えていますし、開催回数が評価されるせいで会が続いてしまう、という指摘に…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[Rustのデプロイ環境で、いま動いているバイナリを答えられるようにする]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/17/134612</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/17/134612</guid>
-            <pubDate>Tue, 17 Nov 2026 04:46:12 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに Rustのアプリを手元のMacで書き、Linuxのサーバーへ配る。一人でたまに配るだけなら、手元でクロスビルドしてscpで送り、systemdで再起動すれば足ります。1日に何度も配り、配る主体も人やAIエージェントなど複数になると、この手順のままでは「いま動いているのは、どのソースから作ったバイナリか」に答えにくくなります。 この記事では、複数台のLinuxサーバーへRustのアプリを繰り返し配る環境で、最終的に採用した構成を、個別の設定を外してまとめます。中心になるのは次の3つです。 成果物に、どのソースとどの条件から作ったかを記録した名札を添える。 配る前に、名札と配りたいソース…]]></content:encoded>
-            <author>nwiizo</author>
         </item>
     </channel>
 </rss>
