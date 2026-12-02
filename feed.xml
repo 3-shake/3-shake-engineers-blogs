@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Tue, 01 Dec 2026 22:32:58 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 11:39:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,38 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[おい、組織]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/02/180639</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/02/180639</guid>
+            <pubDate>Wed, 02 Dec 2026 09:06:39 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに 「これは組織として進めていることだから」。職場でそう言われると、この件はもう決まったのだとわかります。「どなたが決めたんですか」と聞くと、今度は私のほうが角を立てたことになる。先にこちらを黙らせておいて、いざ「おい、組織」と呼んでも返事はありません。 誰かが言い出し、誰かが賛成し、誰かが止めなかったはずです。それが「組織として」の一言で、誰のところへ聞きに行けばいいのかわからなくなります。 いま、多くの職場で生成AIの導入が進んでいます。そこでも同じことが起きています。目的が並んだままの企画書。誰も止めない試行。「多くの知見が得られた」で閉じる報告書。そこへ「AIがそう出したので」と…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
+        <item>
+            <title><![CDATA[AI 時代になぜカンファレンスに行くのか。そして登壇をするのか]]></title>
+            <link>https://nnaka2992.hatenablog.com/entry/2026/12/02/00001</link>
+            <guid isPermaLink="false">https://nnaka2992.hatenablog.com/entry/2026/12/02/00001</guid>
+            <pubDate>Wed, 02 Dec 2026 03:32:45 GMT</pubDate>
+            <content:encoded><![CDATA[AI 時代になって発信や登壇の意義が薄れているから書きました。カンファレンスになぜ行くのか？ベストプラクティスなんてないから。ベストプラクティスとして一般にやっておくといいことはあっても、組織は生ものなのですべての組織に合うベストプラクティスなんてないです。Google に合うプラクティスが従業員 2 桁のスタートアップに合うわけないですし、日本の大企業に合うはずもないです。AI が出してくる方式は正論であってもベストではないですし、正解でもありません。ベースラインはあっても、それに合わせてよりよいプラクティスを探すのがソフトウェアエンジニアリングです。あなたらしくSRESRE のプラクティスを自分たちなりに解釈して組織やサービスと向き合い続けて、仲間を集めた先に、あなた(の組織)らしいSREが生まれるのです。ベストプラクティスと組織とIaCIaCのベストプラクティスそんなもんねえよソフトウェア工学をコンピュータサイエンスとよぶのはおかしい変えられない事実を解き明かすことが科学者の仕事だとするなら，ケースバイケースで設計を調整しながら現実の問題を解決することがエンジニアの本分です．どの組織にでも当てはまるベストプラクティスがない以上、様々な人の血の通った意見こそ重要になります。だからカンファレンスに行きましょう。自分だけでは触れることのない知識に触れるため。私はデータベースと SRE / クラウドネイティブの人なので、気を抜くと知識がその方面にばかり知識が偏ってしまいます。カンファレンスではメインとなるトピックを共通言語として、自分ではたどり着かない知識に触れることができます。最近も自宅サーバのイベントに行ったら自宅に NAS ぐらい買ってみようとなりますし、クラウドネイティブのイベントで Kubernetes の話を聞くと Kubernetes の興味とは外れたツールが身につきます。AI が提案してくるものはある程度定式化された知識しか出てきません。突拍子のない意見や、まったく関係ない前提と結びつけるようなものはなかなか得られません。カンファレンスでは自分が普段触れない知識への交差点です。だからカンファレンスに行きましょう。新しい発想を得るため。カンファレンスの登壇を聞くと、自分とは違うアプローチや自分とは違う制約から新しい発想につながります。「ｘｘと考えてｘｘをした」と聞くと「ｙｙのときでもｘｘできるよな」となりますし、「ｘｘを解くならｚｚでもできるはず」と新しい発想につながります。自分の近くにいる人からでも新しい発想を得られますが、距離が遠い人ほど異なる視点を持っているはずです。AI は能力を増幅してくれますが、何をするか？　何を作るか？　はまだ人間の手にあります。カンファレンスに行くと様々な人から新しい発想を得られるはずです。だからカンファレンスに行きましょう。スポンサーブースの生の声を聴くため。大きなカンファレンスになるほどスポンサーブースがあります。そのイベントにスポンサーしているということは、その領域の技術を使っていたり、何かしらの課題を抱えています。スポンサーブースの人と話すことで、何をどういう風にどういう課題の元使っているのかという生の声を聴けます。これまでにも書いてきた通り、異なる組織の異なるバックグラウンドを持つ人から話を聞くことで、自分の中で新しい価値を内面化できます。AI は事例は教えてくれても経験は教えてくれません。だからカンファレンスに行きましょう。自分の好きな技術により多くの人に好くになってほしいから。私はデータベースが好きですし、SRE やクラウドネイティブが好きです。それに興味はあってもまだどういうものかわからない、少し距離が遠いという人もたくさんいます。そういう人たちも参加するのがカンファレンスです。カンファレンスでこういうところが好きなんです。こういうところが難しくてこの領域を頑張っている。そういったことを話すことでもしかすると一人新しくその技術のファンが増えるかもしれません。AI はあなたの好きを誰かに伝えてくれません。だからカンファレンスに行きましょう。なぜ登壇するのかその他いろいろカンファレンスに行く理由は書けますが、切りがないので登壇する理由に移ります。なぜ登壇するのかは極めてシンプルです。カンファレンスに行く理由の発信者になるためです。私や私の組織の経験が誰かの道標になるかもしれないし、私の発信で誰かがデータベースに興味を持ってくれるかもしれないし、誰かの新しい発想になるかもしれないです。自分が巨人の肩の1ミリになって、それがコミュニティを、技術をよりよくしていると信じているからです。自分にしかできない視点で自分にしかできない味付けの登壇があるはずです。だから登壇しましょう。まとめ明日もカンファレンスに行って、明後日も登壇しよう。]]></content:encoded>
+            <author>NAKADATE Naoki</author>
+        </item>
+        <item>
+            <title><![CDATA[RustでXORを学習する]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/02/105048</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/02/105048</guid>
+            <pubDate>Wed, 02 Dec 2026 01:50:48 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに 紙に正方形を描いて、左上と右下に1、残りの角に0と書きます。1の点と0の点を、直線1本で分けられるでしょうか。 横と縦の軸はそれぞれ1個のスイッチです。片方だけがオンなら1を返すXORでは、答えが1の2点が対角に並びます。この4点を直線1本で分けることはできません。 Rustで作るモデルは、2つの入力からまず4つの値を作り、それを使って答えを出します。私が追いたいのは、答えを外したあとです。出力に正解を教えたとき、途中の計算に使った重みまでどう直せるのでしょうか。 1と0を入れたときの最初の予測 中間値を作る部分が隠れ層です。4個の計算単位（ノード）がそれぞれ、入力に重みを掛けて足し…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
+        <item>
+            <title><![CDATA[OCI WireGuardのiptables設定つまづきメモ]]></title>
+            <link>https://www.rowicy.com/blog/note-wireguard-iptables/</link>
+            <guid isPermaLink="false">https://www.rowicy.com/blog/note-wireguard-iptables/</guid>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[OCI WireGuard構築で発生した問題の解決をメモ]]></content:encoded>
+            <author>riiimparm</author>
+        </item>
         <item>
             <title><![CDATA[東京 vs 大阪リージョンで Cloud Run × Gemini のレイテンシを測ろうとしたら大阪Geminiがまだ無かったので、測れるものを測っておいた話]]></title>
             <link>https://shu-kob.hateblo.jp/entry/cloudrun-gemini-tokyo-osaka-latency</link>
@@ -237,38 +269,6 @@
             <pubDate>Tue, 17 Nov 2026 04:46:12 GMT</pubDate>
             <content:encoded><![CDATA[はじめに Rustのアプリを手元のMacで書き、Linuxのサーバーへ配る。一人でたまに配るだけなら、手元でクロスビルドしてscpで送り、systemdで再起動すれば足ります。1日に何度も配り、配る主体も人やAIエージェントなど複数になると、この手順のままでは「いま動いているのは、どのソースから作ったバイナリか」に答えにくくなります。 この記事では、複数台のLinuxサーバーへRustのアプリを繰り返し配る環境で、最終的に採用した構成を、個別の設定を外してまとめます。中心になるのは次の3つです。 成果物に、どのソースとどの条件から作ったかを記録した名札を添える。 配る前に、名札と配りたいソース…]]></content:encoded>
             <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[NVIDIA OpenShellのinference.local経由で、OpenClaw TUIからローカルLLMと会話する]]></title>
-            <link>https://sreake.com/blog/converse-local-llm-from-openclaw-tui-via-nvidia-openshell-inference-local/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/converse-local-llm-from-openclaw-tui-via-nvidia-openshell-inference-local/</guid>
-            <pubDate>Mon, 16 Nov 2026 10:58:17 GMT</pubDate>
-            <content:encoded><![CDATA[NVIDIA OpenShellのinference.local経由で、OpenClaw TUIからローカルLLMと会話する 今回は、NVIDIA NemoClaw（以下「NemoClaw」）をLambda Cloud上 […]The post NVIDIA OpenShellのinference.local経由で、OpenClaw TUIからローカルLLMと会話する first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[JAWS FESTA 2026 in AKITA ブース出展レポート]]></title>
-            <link>https://sreake.com/blog/jawsfesta-2026-report/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/jawsfesta-2026-report/</guid>
-            <pubDate>Mon, 16 Nov 2026 07:48:51 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに Sreake事業部Tech Brandingチームの太田です。 2026年11月7日（土）あきた芸術劇場ミルハスにて「JAWS FESTA 2026 in AKITA」が開催されました。スリーシェイクは今回初め […]The post JAWS FESTA 2026 in AKITA ブース出展レポート first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[Rustのビルド待ちを減らす設定と、そのトレードオフ]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/16/164307</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/16/164307</guid>
-            <pubDate>Mon, 16 Nov 2026 07:43:07 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 「Rustはコンパイルが遅いから」。半年前のホットリロードの記事は、技術選定の場で何度か聞いたこの一言から始めました。 Rustのビルドを速くする定番の手段は、Cargo Bookの手引きをはじめ、いくつもあります。リンカの変更・debuginfoの削減・devでの最適化・コンパイル結果のキャッシュなどです。ただ、どの手段がどの待ちに効くのかは、並べて測らないと分かりません。 2026年11月には、MakepadがRelaxを公開しました。rustc・LLVM・リンカを使わずに、Cargoのパッケージをソースから直接動かすJITです。公式ページには、大きな3Dゲームをcleanな状態…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[自動計装なしでECSサービスをApplication Signalsに載せるまで]]></title>
-            <link>https://speakerdeck.com/ota1022/jawsug-container31</link>
-            <guid isPermaLink="false">https://speakerdeck.com/ota1022/jawsug-container31</guid>
-            <pubDate>Mon, 16 Nov 2026 05:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[JAWS-UGコンテナ支部 #31 ゆるLT大会のLT登壇資料です。https://jawsug-container.connpass.com/event/400814/]]></content:encoded>
-            <author>Itaru Ota</author>
         </item>
     </channel>
 </rss>
