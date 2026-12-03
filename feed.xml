@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Wed, 02 Dec 2026 22:33:02 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 11:38:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[Rustでt-SNEの勾配を確かめる]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/03/135312</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/03/135312</guid>
+            <pubDate>Thu, 03 Dec 2026 04:53:12 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに 障害の記録を点にした図で、2件が隣り合っています。応答時間やエラー率の似た記録を探しているなら、この2件から開きたくなります。でも、点をもっと近づけたら、元の記録どうしの近さも今よりよく表せるでしょうか。 t-SNEは、元のデータで近い組が図でも近くなるように点を動かします。Rustで3点だけの例を作ると、どちらへ動かすべきかを図から予想し、その予想を座標と損失の計算で試せます。 どの点を近くに置きたいか 比較に使うのは、点どうしの結びつきの強さを確率で表した2つの表です。p は元のデータでの近さで、点を動かしても変わりません。q はいまの配置での近さで、点を動かすたびに変わります。…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[コスト最適化で、AI時代にエンジニアとして必要なソフトスキルを痛感した話]]></title>
             <link>https://qiita.com/gensan0223/items/c85b5535204942797bb0</link>
@@ -155,7 +163,7 @@
             <link>https://qiita.com/tozastation/items/e1bc653b67e620c9814e</link>
             <guid isPermaLink="false">https://qiita.com/tozastation/items/e1bc653b67e620c9814e</guid>
             <pubDate>Sun, 29 Nov 2026 01:06:26 GMT</pubDate>
-            <content:encoded><![CDATA[はじめにこんにちは、戸澤（@tozastation）です！宇宙が好きで、自宅のベランダから個人で電波天文学や人工衛星の観測を行う「ベランダ電波観測所」プロジェクトを進めています。本プロジェクトは AI アシスタントの Antigravity に相談しながら二人三脚で...]]></content:encoded>
+            <content:encoded><![CDATA[はじめにこんにちは、戸澤（@tozastation）です！宇宙が好きで、自宅のベランダから個人で電波天文学や人工衛星の観測を行う「ベランダ電波観測所」プロジェクトを進めています。本プロジェクトの開発には AI エージェントの Antigravity（Orchestr...]]></content:encoded>
             <author>tozastation</author>
         </item>
         <item>
@@ -251,7 +259,7 @@
             <link>https://qiita.com/tozastation/items/ef6437db3365c3efcf02</link>
             <guid isPermaLink="false">https://qiita.com/tozastation/items/ef6437db3365c3efcf02</guid>
             <pubDate>Sat, 21 Nov 2026 03:41:53 GMT</pubDate>
-            <content:encoded><![CDATA[はじめにこんにちは、戸澤（@tozastation）です！宇宙が好きで、自宅のベランダから個人で電波天文学や人工衛星の観測を行う「ベランダ電波観測所」プロジェクトを進めています。本プロジェクトは AI アシスタントの Antigravity に相談しながら二人三脚で...]]></content:encoded>
+            <content:encoded><![CDATA[はじめにこんにちは、戸澤（@tozastation）です！宇宙が好きで、自宅のベランダから個人で電波天文学や人工衛星の観測を行う「ベランダ電波観測所」プロジェクトを進めています。本プロジェクトの開発には AI エージェントの Antigravity（Orchestr...]]></content:encoded>
             <author>tozastation</author>
         </item>
         <item>
@@ -261,14 +269,6 @@
             <pubDate>Sat, 21 Nov 2026 03:37:01 GMT</pubDate>
             <content:encoded><![CDATA[はじめに スコアの計算式が x + 2 だとします。「2を3に変えたい」という依頼なら、設定画面に数値の入力欄が1つあれば足ります。では、次の依頼が「2のところに x * x を入れたい」だったらどうでしょう。利用者が指定したいのは、入力した値を2乗する計算です。 私が「後で変更しやすくして」とAIに頼むとき、この2つの依頼を区別できているでしょうか。式を文字列として扱うと、「足し算の右側」がどこまでかは括弧や演算の優先順位を読んで判断することになります。演算とその引数を木にすれば、右側を1つの枝として指定できます。 数式を演算と引数に分ける x + 2 の x は、計算するときに値を入れる変…]]></content:encoded>
             <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[さわって理解するeBPF観測 ~bpftrace~]]></title>
-            <link>https://www.rowicy.com/blog/ebpf-beginner/</link>
-            <guid isPermaLink="false">https://www.rowicy.com/blog/ebpf-beginner/</guid>
-            <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[bpftraceからシステムコールを観測し、Linuxカーネルのイベントをどこまで取得できるのかを確認する]]></content:encoded>
-            <author>riiimparm</author>
         </item>
     </channel>
 </rss>
