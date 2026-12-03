@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Thu, 03 Dec 2026 11:38:30 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 22:33:49 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,22 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[【Linux ブロック層】SSD なのに I/O スケジューラが mq-deadline になる -- Docker と EC2 で検証してみた]]></title>
+            <link>https://qiita.com/gensan0223/items/8c446556221872d15e43</link>
+            <guid isPermaLink="false">https://qiita.com/gensan0223/items/8c446556221872d15e43</guid>
+            <pubDate>Thu, 03 Dec 2026 22:09:40 GMT</pubDate>
+            <content:encoded><![CDATA[この記事の対象読者Linux の I/O スケジューラ（mq-deadline と none）が、どのような基準で選ばれているのか知りたい方VM やコンテナ環境でディスク性能を測定したり、設定を調整したりしている方『[試して理解]Linuxのしくみ』第9章の内容を...]]></content:encoded>
+            <author>Gemma Naoki</author>
+        </item>
+        <item>
+            <title><![CDATA[Pod のメモリについては requests = limits にしろって偉い人が言ってました]]></title>
+            <link>https://zenn.dev/ntk221/articles/7ee645d6176432</link>
+            <guid isPermaLink="false">https://zenn.dev/ntk221/articles/7ee645d6176432</guid>
+            <pubDate>Thu, 03 Dec 2026 22:00:07 GMT</pubDate>
+            <content:encoded><![CDATA[Qiita 3-shake Advent Calendar 2026 (シリーズ2) 4日目どす。 Natan Yellin さんが What Everyone Should Know About Kubernetes Memory Limits というブログで書いています。しかもその中で、Kubernetes のメンテナである Tim Hockin さんの「Always set memory limit == request」という発言まで引いています。偉い人が偉い人を引用しています。 この記事では絵を付け加えて自分なりに噛み砕いてみます。 噛み砕かせてください。 Kubernetes...]]></content:encoded>
+            <author>ntk</author>
+        </item>
         <item>
             <title><![CDATA[Rustでt-SNEの勾配を確かめる]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/03/135312</link>
@@ -123,7 +139,7 @@
             <link>https://masasuzu.hatenablog.jp/entry/2026/12/01/000000</link>
             <guid isPermaLink="false">https://masasuzu.hatenablog.jp/entry/2026/12/01/000000</guid>
             <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は3-shake Advent Calendar 2026の記事です。gcloud run deployの課題Cloud Run へのデプロイ手段は様々ありますが、よく使われるのは gcloud run deploy かと思います。Deploy container images to Cloud Run servicesただ、gcloud run deploy は指定したオプションだけを今のサービスに上書きし、指定しなかったものは今の値をそのまま残します。環境が 1 つならほとんど気になりませんが、環境を増やしたり移したりすると、ある環境で手で変えた設定が別の環境に入らないということが起きます。環境を移したときに手で変えた設定が漏れた案件で、旧環境から新環境へCloud Runサービスを移行したことがありました。旧環境では、CI が gcloud run deploy のオプションでデプロイしていました。初期構築で試行錯誤していたころにコンソールから手で設定がありました。手で変えた値はその後のデプロイでもサービス側には残り旧環境はそれで動いていました。新環境のデプロイの定義は、旧環境のデプロイコマンドのオプションをもとに組み立てました。 gcloud run deploy で出したときのコマンドは、だいたい次の形です。gcloud run deploy app \  --image "${IMAGE}" \  --region asia-northeast1 \  --project "${PROJECT_ID}" \  --service-account "${RUNTIME_SA}" \  --env-vars-file env.yaml \  --port 8080 \  --timeout 3600 \  --min-instances 1 --max-instances 1 \  --memory 1Gi手で変えた設定は、旧環境のコマンドのどこにもありませんでした。そのため新環境の定義にも入らず、新環境ではうまく動きませんでした。どうしたらいいのかgcloud run deploy  では省略されたオプションは現在の状態を引き継ぐので冪等にデプロイをすることができません。どうしたら冪等にデプロイができるのでしょうか。さて、Cloud Runには gcloud run services describe というコマンドがあります。これは今のサービスの定義の全体をファイルに書き出します。gcloud run services describe app --region asia-northeast1 --format export > service.yaml出てくるのは Knative 形式のYAMLです。一部を抜き出すと次のようになります。apiVersion: serving.knative.dev/v1kind: Servicemetadata:  name: appspec:  template:    metadata:      annotations:        autoscaling.knative.dev/maxScale: "1"        run.googleapis.com/cpu-throttling: "false"    spec:      timeoutSeconds: 3600      containers:      - image: asia-northeast1-docker.pkg.dev/my-project/app/app:abc1234        resources:          limits:            memory: 1Giオプションに指定していない値も、ここではちゃんと確認できます。 gcloud run deploy を使い続ける場合でも、ときどきこの YAML を書き出して、コマンドにない値が入っていないかを見ておくと、別の環境を作るときに慌てずに済みます。さて、このYAMLを指定してデプロイできると良いと思いませんか? そんなときに gcloud run services replace がつかえます。gcloud run services replace service.yaml --region asia-northeast1このように同じ YAML を渡せば、どの環境でも、今の状態に関係なく同じ定義になります。環境ごとの違いは YAML の差としてレビューでき、履歴もgitすることができます。手で変えた設定が別の環境に入らないという問題は解決できそうです。その代わり、別の困りごとが出てきます。YAML にない設定は黙って消えます。緊急対応で誰かが gcloud run services update で足した環境変数も、次の replace で消えます。公式も、YAML で管理するならコンソールや gcloud での設定変更は避けるよう書いています (Deploying container images)何が変わるかは、適用するまで分かりません。--dry-run は YAML が受け付けられるかを確かめるだけで、今のサービスとの差分は出ません環境ごと、デプロイごとに違う値を入れる仕組みがありません。プロジェクト ID やイメージのタグは、CI で sed や envsubst を使って書き換えることになります(Cloud Deployがこのあたりをいい感じにできるはずですが、自分は使っていないので言及できないです)おまけ: clrndこの残りの困りごとを埋めるために、筆者は clrnd という CLI を作っています。clrnd diff で、YAML と今のサービスの差分を適用前に表示します。Cloud Run に既定値を埋めさせてから比べるので、既定値の分は差分に出ませんYAML の中に {{ tfstate "..." }} や {{ must_env "..." }} を書いて、Terraform の state や環境変数から環境ごとの値を差し込めます。今回の事例でも、新環境向けに組み立てた YAML と旧環境のサービスの差分を取っていれば、落とした設定が差分の 1 行として出ていたはずです。clrnd diff app service.yaml --project my-old-project --region asia-northeast1clrndについては別途別の場所で解説したいと思います。まとめgcloud run deploy は現在のサービスの設定に依存します。そのためオプションに書かれていないサービスの定義は管理できていない状態になります。環境が 1 つなら困ることが少ないですが、複数環境を作ってるときやCI/CDの外側でサービスを変更したときに問題が起きるうります。環境が複数あるなら、describe --format export で今の定義をファイルに書き出し、replace でその YAML を正にするのが良さそうです。少なくとも、新しい環境を作るときの元は、手元のコマンドより動いているサービスの定義にすることをおすすめします。]]></content:encoded>
+            <content:encoded><![CDATA[この記事は3-shake Advent Calendar 2026の記事です。2026-12 時点の情報で、Google Cloud SDK 593.0.0 で確かめています。gcloud run deployの課題Cloud Run へのデプロイ手段は様々ありますが、よく使われるのは gcloud run deploy かと思います。Deploy container images to Cloud Run servicesただ、gcloud run deploy は指定したオプションだけを今のサービスに上書きし、指定しなかったものは今の値をそのまま残します。公式ドキュメントにも「Subsequent revisions will also automatically get this configuration setting unless you make explicit updates to change it.」とあります (Configure environment variables)。環境が 1 つならほとんど気になりませんが、環境を増やしたり移したりすると、ある環境で手で変えた設定が別の環境に入らないということが起きます。環境を移したときに手で変えた設定が漏れた案件で、旧環境から新環境へCloud Runサービスを移行したことがありました。旧環境では、CI が gcloud run deploy のオプションでデプロイしていました。初期構築で試行錯誤していたころにコンソールから手で変えた設定がありました。手で変えた値はその後のデプロイでもサービス側には残り、旧環境はそれで動いていました。新環境のデプロイの定義は、旧環境のデプロイコマンドのオプションをもとに組み立てました。新環境に gcloud run deploy で出したときのコマンドは、だいたい次の形です。gcloud run deploy app \  --image "${IMAGE}" \  --region asia-northeast1 \  --project "${PROJECT_ID}" \  --service-account "${RUNTIME_SA}" \  --env-vars-file env.yaml \  --port 8080 \  --timeout 3600 \  --min-instances 1 --max-instances 1 \  --memory 1Gi手で変えた設定は、旧環境のコマンドのどこにもありませんでした。そのため新環境の定義にも入らず、新環境ではうまく動きませんでした。旧環境のサービスの定義は「コマンドのオプション + 手作業」で、コマンドはその一部しか表していなかったことが原因です。どうしたらいいのかgcloud run deploy では省略されたオプションは現在の状態を引き継ぐので、同じコマンドでも、打つ先のサービスの状態によってできあがる定義が変わります。どうしたら状態に左右されずにデプロイできるのでしょうか。さて、Cloud Runには gcloud run services describe というコマンドがあります。--format export を付けると、今のサービスの定義の全体を YAML で出力できます。gcloud run services describe app --region asia-northeast1 --format export > service.yaml出てくるのは Knative 形式のYAMLです。一部を抜き出すと次のようになります。apiVersion: serving.knative.dev/v1kind: Servicemetadata:  name: appspec:  template:    metadata:      annotations:        autoscaling.knative.dev/maxScale: "1"        run.googleapis.com/cpu-throttling: "false"    spec:      timeoutSeconds: 3600      containers:      - image: asia-northeast1-docker.pkg.dev/my-project/app/app:abc1234        resources:          limits:            memory: 1Giオプションに指定していない値も、ここではちゃんと確認できます。例えば上の run.googleapis.com/cpu-throttling: "false" (インスタンスベースの課金) は、先のコマンドにはない設定です。 gcloud run deploy を使い続ける場合でも、ときどきこの YAML を書き出して、コマンドにない値が入っていないかを見ておくと、別の環境を作るときに慌てずに済みます。さて、このYAMLを指定してデプロイできると良いと思いませんか? そんなときに gcloud run services replace が使えます。gcloud run services replace service.yaml --region asia-northeast1replace は今の定義に重ねず、YAML の内容で定義を丸ごと置き換えます。このように同じ YAML を渡せば、どの環境でも、今の状態に関係なく同じ定義になります。環境ごとの違いは YAML の差としてレビューでき、履歴も git で管理できます。手で変えた設定が別の環境に入らないという問題は解決できそうです。その代わり、別の困りごとが出てきます。YAML にない設定は黙って消えます。緊急対応で誰かが gcloud run services update で足した環境変数も、次の replace で消えます。公式も、YAML で管理するならコンソールや gcloud での設定変更は避けるよう書いています (Deploying container images)何が変わるかは、適用するまで分かりません。--dry-run は YAML が受け付けられるかを確かめるだけで、今のサービスとの差分は出ません環境ごと、デプロイごとに違う値を入れる仕組みがありません。プロジェクト ID やイメージのタグは、CI で sed や envsubst を使って書き換えることになります(環境ごとの値の差し込みは Cloud Deploy でもできるはずですが、自分は使っていないので言及できないです)おまけ: clrndこの困りごとのうち、差分の確認と環境ごとの値を埋めるために、筆者は clrnd という CLI を作っています。clrnd diff で、YAML と今のサービスの差分を適用前に表示します。Cloud Run に既定値を埋めさせてから比べるので、既定値の分は差分に出ませんYAML の中に {{ tfstate "..." }} や {{ must_env "..." }} を書いて、Terraform の state や環境変数から環境ごとの値を差し込めます。今回の事例でも、新環境向けに組み立てた YAML と旧環境のサービスの差分を取っていれば、漏れた設定が差分の 1 行として出ていたはずです。clrnd diff app service.yaml --project my-old-project --region asia-northeast1clrndについては別の記事で解説したいと思います。まとめgcloud run deploy は現在のサービスの設定に依存します。そのためオプションに書かれていないサービスの定義は管理できていない状態になります。環境が 1 つなら困ることが少ないですが、複数環境を作ってるときやCI/CDの外側でサービスを変更したときに問題が起こりえます。環境が複数あるなら、describe --format export で今の定義をファイルに書き出し、replace でその YAML を正にするのが良さそうです。少なくとも、新しい環境を作るときの元は、手元のコマンドより動いているサービスの定義にすることをおすすめします。]]></content:encoded>
             <author>SUZUKI, Masashi</author>
         </item>
         <item>
@@ -252,22 +268,6 @@
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/22/153730</guid>
             <pubDate>Sun, 22 Nov 2026 06:37:30 GMT</pubDate>
             <content:encoded><![CDATA[199円の10%引きが179円にも180円にもなるのは、なぜでしょうか。RustのKaniで割引計算・棚卸し・ライブ予約を検証し、テストで確かめたことと、仕様を決めて初めて確かめられることをたどります。]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[【ベランダ電波観測所 #4】気象衛星の地球画像を復調し、観測ダッシュボードを作る]]></title>
-            <link>https://qiita.com/tozastation/items/ef6437db3365c3efcf02</link>
-            <guid isPermaLink="false">https://qiita.com/tozastation/items/ef6437db3365c3efcf02</guid>
-            <pubDate>Sat, 21 Nov 2026 03:41:53 GMT</pubDate>
-            <content:encoded><![CDATA[はじめにこんにちは、戸澤（@tozastation）です！宇宙が好きで、自宅のベランダから個人で電波天文学や人工衛星の観測を行う「ベランダ電波観測所」プロジェクトを進めています。本プロジェクトの開発には AI エージェントの Antigravity（Orchestr...]]></content:encoded>
-            <author>tozastation</author>
-        </item>
-        <item>
-            <title><![CDATA[Rustのenumで式木を作り、x + 2 の右側だけを書き換える]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/21/123701</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/21/123701</guid>
-            <pubDate>Sat, 21 Nov 2026 03:37:01 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに スコアの計算式が x + 2 だとします。「2を3に変えたい」という依頼なら、設定画面に数値の入力欄が1つあれば足ります。では、次の依頼が「2のところに x * x を入れたい」だったらどうでしょう。利用者が指定したいのは、入力した値を2乗する計算です。 私が「後で変更しやすくして」とAIに頼むとき、この2つの依頼を区別できているでしょうか。式を文字列として扱うと、「足し算の右側」がどこまでかは括弧や演算の優先順位を読んで判断することになります。演算とその引数を木にすれば、右側を1つの枝として指定できます。 数式を演算と引数に分ける x + 2 の x は、計算するときに値を入れる変…]]></content:encoded>
             <author>nwiizo</author>
         </item>
     </channel>
