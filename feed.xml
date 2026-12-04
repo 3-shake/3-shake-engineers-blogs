@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Thu, 03 Dec 2026 22:33:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 11:34:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[RustでRNNを書く]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/04/153631</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/04/153631</guid>
+            <pubDate>Fri, 04 Dec 2026 06:36:31 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに 監視画面に同じ応答時間が2つ並んでいます。1回前の記録と比べると、片方の応答時間は短くなり、もう片方は長くなりました。最新の値だけを比べたら、この違いは見えません。 Rustで作るRNN（Recurrent Neural Network）に、[1, 0]と[−1, 0]を与えます。どちらも最後に読む数は0です。出力から最初の違いを見分けられるでしょうか。 次の入力へ引き継ぐ値 RNNは入力を1個読むたびに計算結果を残し、次の入力と一緒に使います。この値が隠れ状態です。式h_t = tanh(w x_t + u h_{t-1})の添字は、何個目の入力かを表します。 今回の入力には重みw…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[【Linux ブロック層】SSD なのに I/O スケジューラが mq-deadline になる -- Docker と EC2 で検証してみた]]></title>
             <link>https://qiita.com/gensan0223/items/8c446556221872d15e43</link>
@@ -51,7 +59,7 @@
             <link>https://zenn.dev/ntk221/articles/14e8bef23549a9</link>
             <guid isPermaLink="false">https://zenn.dev/ntk221/articles/14e8bef23549a9</guid>
             <pubDate>Wed, 02 Dec 2026 22:00:05 GMT</pubDate>
-            <content:encoded><![CDATA[そう、Qiita 3-shake Advent Calendar 2026 (シリーズ2)3日目の記事を書く男それがおれ。 Istio のサイドカーが入った Job は、そのままでは終わりません。そこで main の最後に quitquitquit を呼んでサイドカーを止める、という対処がよく使われます。 これを Argo Workflows でやると、処理は成功しているのに Workflow が毎回 Error になります。 先に結論です。 Argo Workflows では main から quitquitquit を呼んではいけません。 quitquitquit は Envoy を...]]></content:encoded>
+            <content:encoded><![CDATA[そう、Qiita 3-shake Advent Calendar 2026 (シリーズ2)3日目の記事を書く男。それがおれ。 Istio のサイドカーが入った Job は、そのままでは終わりません。そこで main の最後に quitquitquit を呼んでサイドカーを止める、という対処がよく使われます。 これを Argo Workflows でやると、処理は成功しているのに Workflow が毎回 Error になります。 先に結論です。 Argo Workflows では main から quitquitquit を呼んではいけません。 quitquitquit は Envoy ...]]></content:encoded>
             <author>ntk</author>
         </item>
         <item>
@@ -261,14 +269,6 @@
             <pubDate>Tue, 24 Nov 2026 00:10:58 GMT</pubDate>
             <content:encoded><![CDATA[Jev は文章を生成せず、答えの形式（はい・いいえ、選択肢、段階など）を決めた質問に確率で答える判定モデルです。lev は、その API を個人が再現した小さなモデルで、LiquidAI の LFM2.5-350M を元にしています。M3 の Mac（MPS）では 1 件 80〜100 ms で答えます。 この lev を Cloud Run の GPU（NVIDIA L4）に置き、2 つの速さを測りました。インスタンスが 0 台の状態から最初の応答までの時間（コールドスタート）と、並行してリクエストを送ったときのスループットと待ち時間です。 重みはコンテナイメージに入れず、Cloud ...]]></content:encoded>
             <author>SatohJohn</author>
-        </item>
-        <item>
-            <title><![CDATA[テストが通ったコードは、どこまで正しいのか。Rustで考えるAI時代の形式検証]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/22/153730</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/22/153730</guid>
-            <pubDate>Sun, 22 Nov 2026 06:37:30 GMT</pubDate>
-            <content:encoded><![CDATA[199円の10%引きが179円にも180円にもなるのは、なぜでしょうか。RustのKaniで割引計算・棚卸し・ライブ予約を検証し、テストで確かめたことと、仕様を決めて初めて確かめられることをたどります。]]></content:encoded>
-            <author>nwiizo</author>
         </item>
     </channel>
 </rss>
