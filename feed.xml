@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Sat, 05 Dec 2026 11:34:42 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 22:31:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,22 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[taintから学ぶノードのメンテナンス]]></title>
+            <link>https://zenn.dev/ntk221/articles/825d274c33ef80</link>
+            <guid isPermaLink="false">https://zenn.dev/ntk221/articles/825d274c33ef80</guid>
+            <pubDate>Sat, 05 Dec 2026 22:00:06 GMT</pubDate>
+            <content:encoded><![CDATA[この記事は、3-shake Advent Calendar 2026 シリーズ 2 の 6 日目の記事です。 Kubernetesの本を読んでいると、drain、cordon、eviction、PDBといった概念が次々に出てきて、それぞれの関係がつかみにくいのではないでしょうか。 これらは、taintという仕組みを起点にすると見通しよく理解できます。この記事では、taintから始めて、ノードのメンテナンスに関わる仕組みを順番に説明します。 ノードは、ときどき止める必要があります。OSのアップデート、Kubernetes自体のバージョンアップ、ハードウェアの交換などです。 しかし、ノードの...]]></content:encoded>
+            <author>ntk</author>
+        </item>
+        <item>
+            <title><![CDATA[おい、ポートが開いていることは処理できるってことじゃないぞ]]></title>
+            <link>https://zenn.dev/ntk221/articles/12d89445ebd13d</link>
+            <guid isPermaLink="false">https://zenn.dev/ntk221/articles/12d89445ebd13d</guid>
+            <pubDate>Sat, 05 Dec 2026 22:00:06 GMT</pubDate>
+            <content:encoded><![CDATA[この記事は、3-shake Advent Calendar 2026 シリーズ 1 の 6 日目の記事です。 今日は、Cloud Run の probe について調べたことを書きます。対象読者は次のとおりです。 Cloud Run でアプリを動かしていて、probe は特に設定していない人 プロキシを前段に置いた構成や Puma での挙動に興味がある人 『Kubernetes パターン』の 4 章「Health Probe」をペラペラっと読んでいたので、Kubernetes にはアプリの状態を外から確かめる仕組み(probe)があり、liveness、readiness、startup ...]]></content:encoded>
+            <author>ntk</author>
+        </item>
         <item>
             <title><![CDATA[設計図1つで「壊れないコード」を AI に作らせる — MDE × Lean 4 × Antigravity 入門]]></title>
             <link>https://shu-kob.hateblo.jp/entry/mde-lean4-vibe-coding</link>
@@ -253,22 +269,6 @@
             <pubDate>Thu, 26 Nov 2026 04:38:41 GMT</pubDate>
             <content:encoded><![CDATA[はじめに こんにちは、Sreake事業部の三雲(mi_queue)です。 2026年11月18・19日に有明セントラルタワーホール＆カンファレンスで開催された CloudNative Days Winter 2026 ( […]The post CloudNative Days Winter 2026参加レポート first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
             <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[Cloud Run の static24 を検証する：Nginx の挙動、Cloud Storage のマウント、IAP]]></title>
-            <link>https://zenn.dev/satohjohn/articles/cloudrun-static24-verify</link>
-            <guid isPermaLink="false">https://zenn.dev/satohjohn/articles/cloudrun-static24-verify</guid>
-            <pubDate>Thu, 26 Nov 2026 00:00:10 GMT</pubDate>
-            <content:encoded><![CDATA[Cloud Run に、静的サイトを配信するためのランタイム static24 が加わりました（Preview）。index.html のあるディレクトリを渡すと、Google が用意した Nginx のイメージに載せて配信します。Dockerfile も Nginx の設定も書きません。 ドキュメントに書かれた機能と、書かれていない挙動を、デプロイして確かめました。Cloud Storage をマウントした構成と、IAP をかけた構成も試しています。リージョンは asia-northeast1（東京）、検証日は 2026 年 11 月 25 日です。使い方の例として、Claude が作...]]></content:encoded>
-            <author>SatohJohn</author>
-        </item>
-        <item>
-            <title><![CDATA[GKE Gateway で SSE が300秒で切れる原因とその調査]]></title>
-            <link>https://qiita.com/gensan0223/items/cef0998687d7be622f51</link>
-            <guid isPermaLink="false">https://qiita.com/gensan0223/items/cef0998687d7be622f51</guid>
-            <pubDate>Wed, 25 Nov 2026 10:13:55 GMT</pubDate>
-            <content:encoded><![CDATA[この記事の対象読者GKE Gateway（Google Cloud の外部アプリケーションロードバランサ）の後ろで、SSE やストリーミング応答を返している方oauth2-proxy と Keycloak で、API やツールの前段に認証を置いている方「5分で切れ...]]></content:encoded>
-            <author>Gemma Naoki</author>
         </item>
     </channel>
 </rss>
