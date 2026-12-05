@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Fri, 04 Dec 2026 22:30:52 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 11:34:42 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -27,7 +27,7 @@
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/04/220721</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/04/220721</guid>
             <pubDate>Fri, 04 Dec 2026 13:07:21 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は3-shake Advent Calendar 2026 4日目のエントリ記事です。 はじめに PDE（Personal Development Environment）とは、自分の働き方に合わせて、自分で手を入れていく開発環境のことです。私がこの言葉を知ったのは、2022年当時NeovimのコアチームにいたTJ DeVriesからです。 www.youtube.com PDEはテキストエディタとIDEのあいだにあります。コードの構造まで読み取れる既存の道具を共通の仕様でつなぎ、その上に、使う人が自分で書き足す部分を置く。この書き足す部分が環境の中心にあるので、ある程度は自分で組み立…]]></content:encoded>
+            <content:encoded><![CDATA[この記事は3-shake Advent Calendar 2026 4日目のエントリ記事です。 はじめに PDE（Personal Development Environment）とは、自分の働き方に合わせて、自分で手を入れていく開発環境のことです。私がこの言葉を知ったのは、2022年当時NeovimのコアチームにいたTJ DeVriesからです。 www.youtube.com PDEはテキストエディタとIDEのあいだにあります。コードの構造まで読み取れる既存の道具を共通の仕様でつなぎ、その中心に、使う人が自分で書き足したものを置く。だから、ある程度は自分で組み立てることになります。組み立て…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -207,7 +207,7 @@
             <author>Reito Koike</author>
         </item>
         <item>
-            <title><![CDATA[【ベランダ電波観測所 #5】衛星画像の欠損をAIで補完し、オントロジーで改善する]]></title>
+            <title><![CDATA[【ベランダ電波観測所 #5】衛星画像の欠損をAIで補完し、Text-to-SQLで日次改善する]]></title>
             <link>https://qiita.com/tozastation/items/e1bc653b67e620c9814e</link>
             <guid isPermaLink="false">https://qiita.com/tozastation/items/e1bc653b67e620c9814e</guid>
             <pubDate>Sun, 29 Nov 2026 01:06:26 GMT</pubDate>
