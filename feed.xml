@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Sun, 06 Dec 2026 11:34:32 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 22:31:09 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[AI が出力したコードは「どの層で何を弾くか」を先に決める — MDE × Lean 4 の4層防御ゲート検証]]></title>
+            <link>https://shu-kob.hateblo.jp/entry/mde-lean4-four-defense-gates</link>
+            <guid isPermaLink="false">https://shu-kob.hateblo.jp/entry/mde-lean4-four-defense-gates</guid>
+            <pubDate>Sun, 06 Dec 2026 12:52:34 GMT</pubDate>
+            <content:encoded><![CDATA[この記事は GDG Advent Calendar 2026 の 5日目 の記事です。前提知識（あわせて読みたい記事）本記事は、単一の設計図（MDE）から Lean 4 と Python を同時生成する以下の記事の補足・実践編です。- テストカバレッジ100%でも防げない仕様漏れを「Lean 4」で見つけて直す — 自動販売機 TDD × 形式検証デモ- 設計図1つで「壊れないコード」を AI に作らせる — MDE × Lean 4 × Antigravity 入門- ソースコード：shu-kob/mde-lean4-vibe-codingはじめに：設計図1つで通すなら「どの層で何を弾くか」が要になる前回の記事では、model/*.json という たった1つの設計図（Single Source of Truth） から Lean 4 の検証コードと Python 実装を同時生成し、Lean 4 が Green になるまで AI に自動修正させる「閉ループ開発」を紹介しました。ただ、実際に AI エージェントにこのループを自律的に回させてみると、すぐに大事な問いにぶつかります。「AI がおかしな出力をしたとき、どの層で・何を弾くべきか？」というのも、AI がやらかすミスは「仕様漏れ（論理バグ）」だけではないからです。実運用では次のような「ありがちな事故」が起きます。設計図（JSON）の項目名をうっかりタイプミスしたり、状態更新を書き忘れるエラーを早く消したくて、生成された Python ファイルをこっそり直接編集（手パッチ） してしまうLean 4 の証明に詰まって、sorry（証明スキップ）を混ぜて無理やり通そうとする構文もスキーマもテストも通るのに、想定外の操作順（エッジケース）で破綻する仕様 を書いてしまう抽象モデルの外側にある、実行時の振る舞いや回帰シナリオ で壊れるこれを全部「Lean 4 だけ」や「テストだけ」で防ごうとするのは無理があります。そこで今回は、既存リポジトリ（mde-lean4-vibe-coding）に 4層の防御ゲート（mde/verify_gates.py） を実装し、わざと AI がやりがちなミスを仕込んで「どの層でどう弾かれるか」を検証してみました。4層防御ゲートの全体像「安くて速いチェックを上流に置き、重くて厳密なチェックを中流〜下流に置く」のが基本設計です。flowchart TD    AI["AI エージェントの出力 (model/*.json / 生成コード)"] --> L1{"Layer 1: Schema Gate\n設計図の構造・更新漏れチェック"}    L1 -- "NG (タイプミス・更新漏れ)" --> REJ1["生成前に即ブロック"]    L1 -- "OK" --> L2{"Layer 2: Integrity Gate\n生成物の手編集・sorry/axiom 検知"}    L2 -- "NG (Drift / ズル検知)" --> REJ2["ルール違反として即ブロック"]    L2 -- "OK" --> L3{"Layer 3: Formal Gate (Lean 4)\n全操作順の不変条件を数学的に証明"}    L3 -- "NG (仕様漏れ・反例あり)" --> REJ3["反例を返して設計図を修正させる"]    L3 -- "OK" --> L4{"Layer 4: Runtime Gate (pytest)\n実行時挙動・境界値・回帰テスト"}    L4 -- "NG (実行時バグ)" --> REJ4["テスト失敗でブロック"]    L4 -- "OK" --> PASS["4層すべて通過 (マージ・出荷 OK)"]それぞれの層で「弾くもの」を明確に分担させています。 層  ツール / 仕組み  ここで弾く AI のミス  コスト / 速度  Layer 1: Schema Gate  verify_gates.py（JSON 構造検証）  設計図のキー欠落、存在しない状態変数へのタイプミス、更新漏れ  一瞬（ミリ秒）  Layer 2: Integrity Gate  verify_gates.py（再生成差分比較 + 正規表現）  生成コードへのこっそり手編集（Drift）、Lean 4 の sorry / axiom によるズル  一瞬（ミリ秒）  Layer 3: Formal Gate  lean コンパイラ  テスト 100% でも見逃す論理的な仕様漏れ（複線衝突・一部出荷後キャンセル等）  数秒  Layer 4: Runtime Gate  pytest  抽象モデル外の実行時挙動・I/O・具体的な回帰シナリオ  ミリ秒〜数秒 実際に4つのミスを仕込んで検証してみた今回追加した mde/verify_gates.py を使い、AI がやりがちなミスをわざと起こして、狙い通りの層で弾けるか確認しました。実験 1（Layer 1 で弾く）：設計図のタイプミス＆更新漏れ踏切モデル crossing_v2.json の train_leave イベントで、AI がうっかり gate_closed を gate_clozed とタイプミスしたケースを再現します。python3 mde/verify_gates.py --check-model /tmp/bad_crossing.jsonCommand exited with code 1.[FAIL] Layer 1 (Schema Gate):  - /tmp/bad_crossing.json: event 'train_leave' missing state updates for ['gate_closed']  - /tmp/bad_crossing.json: event 'train_leave' updates unknown state fields ['gate_clozed']コード生成や Lean 4 を起動する ずっと手前（ミリ秒） で、「gate_closed の更新が抜けている」「gate_clozed は未知のフィールドだ」と一発で弾けました。実験 2（Layer 2 で弾く）：AI が「こっそり手編集」または「sorry でズル」をした場合Vibe Coding でよくあるのが、「ルールに『生成ファイルは直接いじるな』と書いたのに、AI が焦って python/generated_crossing.py に直接ホットフィックスを入れてしまう」 事故です。Layer 2 では、model/*.json からメモリ上で再生成した結果とディスク上のファイルをバイト単位で比較し、さらに Lean 4 ファイル内の sorry / axiom をスキャンします。パターン A：python/generated_crossing.py を1行だけ手編集した場合Drift detected (manual edit without codegen): python/generated_crossing.pyパターン B：lean/GeneratedCrossingV2.lean の証明を sorry に差し替えた場合Drift detected (manual edit without codegen): lean/GeneratedCrossingV2.leanForbidden Lean keyword 'sorry' found in lean/GeneratedCrossingV2.lean:100プロンプトやルール文書（.agents/rules/）に「やるな」と書くだけでは AI はたまに破りますが、プログラムによる機械的なゲート（Layer 2） を置いておけば 100% 確実に弾けます。実験 3（Layer 3 で弾く）：スキーマも整合性もテストも通る「論理的な仕様漏れ」Layer 1 も Layer 2 も通過したうえで、「一部出荷したあとの注文キャンセルで、残っている引当枠をチェックし忘れた在庫モデル（inventory_v1.json）」 を Lean 4 にかけます。lean lean/GeneratedInventoryV1.leanCommand exited with code 1.lean/GeneratedInventoryV1.lean:142:6: error: unsolved goalscase cancel.isTrue.refine_3s : Stateh1 : s.physical_stock + s.shipped = s.total_receivedqty : Nath2 : s.allocated ≤ ↑s.physical_stockh3 : 0 ≤ s.allocatedh✝ : 0 < qty⊢ ↑qty ≤ s.allocatedJSON としては完璧に正しく、生成コードのズレも sorry も無いのに、「cancel のときに qty <= allocated が保証できない」 という論理の穴を Layer 3（Lean 4）が決定論的に突き止めて弾いてくれます。実験 4（全層 Green 確認）：すべて修正した状態で4層ゲートを一括実行踏切（V2）と在庫引当（V2）の両方について、python3 mde/verify_gates.py で Layer 1 〜 Layer 4 を一気に通した結果です。python3 mde/verify_gates.py== Layer 1: Schema Gate (model/*.json) ==  [PASS] All model schemas are valid.== Layer 2: Integrity Gate (No Drift / No sorry|axiom) ==  [PASS] Zero drift and zero sorry/axiom detected.== Layer 3: Formal Verification Gate (Lean 4) ==  [PASS] All Lean 4 proofs succeeded with exit code 0.== Layer 4: Runtime & Regression Gate (pytest) ==  [PASS] All pytest tests passed.ALL 4 GATES PASSED!CI（GitHub Actions 等）や AI エージェントの完了条件にこの 1コマンド（python3 mde/verify_gates.py） だけを登録しておけば、4層すべての防御が自動で機能します。まとめ：「プロンプトでお願いする」から「層で機械的に弾く」へMDE × Lean 4 のような単一モデル駆動を AI と組み合わせるとき、最初に決めておくべきなのは 「どの失敗をどの層で弾くか」の役割分担 だと改めて実感しました。スキーマのミス は Layer 1 で一瞬で弾く（Lean まで待たない）AI のズル（手編集・sorry） はルール文書任せにせず Layer 2 で機械的に弾く論理の抜け漏れ はテスト任せにせず Layer 3（Lean 4）で数学的に弾く実行時の現実シナリオ は Layer 4（pytest）で押さえる「AI にお願いして気をつけてもらう」のではなく、「どの層で何を通さないかを先に仕組みで決めておく」——これが、安心して AI にコードを書かせるための現実的なガードレール設計だと思います。最後までお読みいただきありがとうございました！GDG Advent Calendar 2026 の今後の記事もお楽しみに！]]></content:encoded>
+            <author>Shu Kobuchi</author>
+        </item>
         <item>
             <title><![CDATA[RustでQ-learningを動かす]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/06/140503</link>
@@ -261,14 +269,6 @@
             <pubDate>Thu, 26 Nov 2026 09:51:55 GMT</pubDate>
             <content:encoded><![CDATA[24個の候補をすべて同じ座標に置き、初速を0にします。移動のたびに乱数を使うのに、候補はどれも最初の場所から一歩も動きません。出発点をばらばらにすると、何が変わるのでしょうか。 粒子群最適化（Particle Swarm Optimization、PSO）では、試したい設定の組み合わせを座標で表し、候補を「粒子」と呼びます。各粒子が覚えているのは、自分がこれまでに試した中でいちばん成績のよかった座標です。群れの中でいちばんよかった座標は、ほかの粒子も使えます。この2つの記録が次の一歩にどう効くか、1個の粒子を追ってみます。 答えが分かっている問題で試す 今回は2つの数 x と y を動かし、B…]]></content:encoded>
             <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[macOS で go test を流すと、開発者のログイン状態が黙って消える]]></title>
-            <link>https://qiita.com/gensan0223/items/d02c3e777f4d87051f8c</link>
-            <guid isPermaLink="false">https://qiita.com/gensan0223/items/d02c3e777f4d87051f8c</guid>
-            <pubDate>Thu, 26 Nov 2026 09:18:44 GMT</pubDate>
-            <content:encoded><![CDATA[この記事の対象読者Go で CLI やデスクトップアプリを作っていて、設定やトークンを os.UserConfigDir の下に保存している方テストで t.Setenv を使い、XDG_CONFIG_HOME を一時フォルダに向けて設定の置き場を隔離している方開発...]]></content:encoded>
-            <author>Gemma Naoki</author>
         </item>
     </channel>
 </rss>
