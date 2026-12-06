@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Sat, 05 Dec 2026 22:31:02 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 11:34:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[RustでQ-learningを動かす]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/06/140503</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/06/140503</guid>
+            <pubDate>Sun, 06 Dec 2026 05:05:03 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに 2歩でゴールに着く道で、1歩目は0点、2歩目は1点です。1歩目で試行を打ち切ると、今回受け取った報酬は0です。では、その1歩の価値も0として覚えればよいでしょうか。 Q-learningでは、行動の直後の報酬と、その先で見込める報酬を合わせて行動の価値を見積もります。同じ場所で前進しても、ゴールを経験する前と後では、表に書き込む値が変わります。 点数が入るまでの2歩 状態は現在地、行動は前進か後退です。状態0から出発し、1を経て2に着くとゴールです。後退を選ぶと出発点に戻ります。 現在地と行動 移動先 直後の報酬 状態0で前進 状態1 0 状態1で前進 状態2（ゴール） 1 状態0ま…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[taintから学ぶノードのメンテナンス]]></title>
             <link>https://zenn.dev/ntk221/articles/825d274c33ef80</link>
@@ -261,14 +269,6 @@
             <pubDate>Thu, 26 Nov 2026 09:18:44 GMT</pubDate>
             <content:encoded><![CDATA[この記事の対象読者Go で CLI やデスクトップアプリを作っていて、設定やトークンを os.UserConfigDir の下に保存している方テストで t.Setenv を使い、XDG_CONFIG_HOME を一時フォルダに向けて設定の置き場を隔離している方開発...]]></content:encoded>
             <author>Gemma Naoki</author>
-        </item>
-        <item>
-            <title><![CDATA[CloudNative Days Winter 2026参加レポート]]></title>
-            <link>https://sreake.com/blog/cloudnative-days-winter-2026-report/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/cloudnative-days-winter-2026-report/</guid>
-            <pubDate>Thu, 26 Nov 2026 04:38:41 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに こんにちは、Sreake事業部の三雲(mi_queue)です。 2026年11月18・19日に有明セントラルタワーホール＆カンファレンスで開催された CloudNative Days Winter 2026 ( […]The post CloudNative Days Winter 2026参加レポート first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
         </item>
     </channel>
 </rss>
