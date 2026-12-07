@@ -29,7 +29,13 @@ const PostLink: React.FC<PostLinkProps> = (props) => {
   return (
     <article className="post-link">
       <Link href={getMemberPath(member.id)} className="post-link__author">
-        <img src={member.avatarSrc} alt="" className="post-link__author-img" />
+        <img
+          src={member.avatarSrc}
+          alt=""
+          width={35}
+          height={35}
+          className="post-link__author-img"
+        />
         <div className="post-link__author-name">
           <div className="post-link__author-name">{member.name}</div>
           <time dateTime={isoDate} className="post-link__date">
