@@ -14,6 +14,8 @@ const MemberCard: React.FC<{ member: Member }> = ({ member }) => {
         <img
           src={member.avatarSrc}
           alt={member.name}
+          width={200}
+          height={200}
           className="member-card__avatar-img"
         />
       </div>

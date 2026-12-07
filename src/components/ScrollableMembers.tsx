@@ -24,6 +24,8 @@ export const ScrollableMembers: React.FC = () => {
             <img
               src={member.avatarSrc}
               alt={member.name}
+              width={80}
+              height={80}
               className="scrollable-member__img"
             />
           </span>

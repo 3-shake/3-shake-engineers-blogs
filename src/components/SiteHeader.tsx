@@ -10,6 +10,8 @@ export const SiteHeader: React.FC = () => (
           <img
             src="/logo.svg"
             alt={config.siteMeta.title}
+            width={35}
+            height={35}
             className="site-header__logo-img"
           />
           <span className="site-header__logo-text">
