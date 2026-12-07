@@ -9,7 +9,7 @@ export const SiteHeader: React.FC = () => (
         <Link href="/" className="site-header__logo-link">
           <img
             src="/logo.svg"
-            alt={config.siteMeta.title}
+            alt=""
             width={35}
             height={35}
             className="site-header__logo-img"
