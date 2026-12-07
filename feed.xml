@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Mon, 07 Dec 2026 04:06:28 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 05:10:30 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[Rustでバイト単位のBPEを書く]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/07/131230</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/07/131230</guid>
+            <pubDate>Mon, 07 Dec 2026 04:12:30 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに banana banana bananaだけで学習したプログラムに未知の文🦀を渡します。カニは初めて見る文字です。それでも、番号に変えてから元の文に戻せます。カニを表す番号はいつ覚えたのでしょうか。 バイト単位のBPE（Byte Pair Encoding）が学習するのは、よく隣り合う2つの番号を1つにまとめる規則です。まずbananaで、番号を新しく作る瞬間を追います。 bananaの隣り合う組を数える Rustの文字列を .bytes() で読むと、文字をUTF-8で表したバイトが順に取り出せます。1バイトの値は0〜255です。まずはその値をそのまま番号に使います。番号を1つ割り…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[AI が出力したコードは「どの層で何を弾くか」を先に決める — MDE × Lean 4 の4層防御ゲート検証]]></title>
             <link>https://shu-kob.hateblo.jp/entry/mde-lean4-four-defense-gates</link>
@@ -59,7 +67,7 @@
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/04/220721</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/04/220721</guid>
             <pubDate>Fri, 04 Dec 2026 13:07:21 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は3-shake Advent Calendar 2026 4日目のエントリ記事です。 はじめに PDE（Personal Development Environment）とは、自分の働き方に合わせて、自分で手を入れていく開発環境のことです。私がこの言葉を知ったのは、2022年当時NeovimのコアチームにいたTJ DeVriesからです。 www.youtube.com PDEはテキストエディタとIDEのあいだにあります。コードの構造まで読み取れる既存の道具を共通の仕様でつなぎ、その中心に、使う人が自分で書き足したものを置く。だから、ある程度は自分で組み立てることになります。組み立て…]]></content:encoded>
+            <content:encoded><![CDATA[この記事は3-shake Advent Calendar 2026 4日目のエントリ記事です。 はじめに PDE（Personal Development Environment）とは、自分の働き方に合わせて、自分で手を入れていく開発環境のことです。この言葉を知ったのは、2022年当時NeovimのコアチームにいたTJ DeVriesからです。 www.youtube.com PDEはテキストエディタとIDEのあいだにあります。コードの構造まで読み取れる既存の道具を共通の仕様でつなぎ、その中心に、使う人が自分で書き足したものを置く。ある程度は自分で組み立てることになります。組み立てるより先にプ…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -260,14 +268,6 @@
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/28/114153</guid>
             <pubDate>Sat, 28 Nov 2026 02:41:53 GMT</pubDate>
             <content:encoded><![CDATA[はじめに 夜間処理は2件で5分。何晩測っても2件の日しかなかったら、今夜の3件を何分と見積もるでしょうか。6分という予測も、7分という予測も、これまでの記録に合う直線から出せます。 若い人に基礎を勧めている私も、この見積もりを題材にRustで単回帰を復習します。件数をx、所要時間をyとして、記録にy = ax + bという直線を当てます。傾きaは1件増えると所要時間が何分延びるか、切片bは件数を0としたときに何分かかると見積もるかを表します。 平均からのずれで傾きを求める 入力は観測した(x, y)の組、出力は傾きaと切片bです。誤差をy − (ax + b)とし、その二乗を全点で足した値を最…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[Rustで粒子群最適化を書く]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/26/185155</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/26/185155</guid>
-            <pubDate>Thu, 26 Nov 2026 09:51:55 GMT</pubDate>
-            <content:encoded><![CDATA[24個の候補をすべて同じ座標に置き、初速を0にします。移動のたびに乱数を使うのに、候補はどれも最初の場所から一歩も動きません。出発点をばらばらにすると、何が変わるのでしょうか。 粒子群最適化（Particle Swarm Optimization、PSO）では、試したい設定の組み合わせを座標で表し、候補を「粒子」と呼びます。各粒子が覚えているのは、自分がこれまでに試した中でいちばん成績のよかった座標です。群れの中でいちばんよかった座標は、ほかの粒子も使えます。この2つの記録が次の一歩にどう効くか、1個の粒子を追ってみます。 答えが分かっている問題で試す 今回は2つの数 x と y を動かし、B…]]></content:encoded>
             <author>nwiizo</author>
         </item>
     </channel>
