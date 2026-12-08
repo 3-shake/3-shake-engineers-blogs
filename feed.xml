@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Mon, 07 Dec 2026 22:30:56 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 11:34:51 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[2026年 俺が愛した本たち 技術書編]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/08/113103</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/08/113103</guid>
+            <pubDate>Tue, 08 Dec 2026 02:31:03 GMT</pubDate>
+            <content:encoded><![CDATA[この記事は3-shake Advent Calendar 2026 8日目のエントリ記事です。 はじめに Stack Overflowには、2014年3月の1か月で、20万件を超える質問が投稿されていました。2026年7月は1,400件ほどです。 人は、突然賢くなったのでしょうか。それとも、本もWebも読まなくなったのでしょうか。 自分や周りを見るかぎり、そこまで賢くはなっていません。単純に、読まなくなったように見えます。Googleの検索からメディアのサイトへ流れるアクセスは、2025年11月までの1年で、世界全体で3分の1減ったという調査があります。日本では、紙の出版物の販売額が2025年…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[Rustでバイト単位のBPEを書く]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/07/131230</link>
@@ -261,14 +269,6 @@
             <pubDate>Sat, 28 Nov 2026 03:00:05 GMT</pubDate>
             <content:encoded><![CDATA[皆さんは普段、Kubernetes をどこで使っているでしょうか。 私は EKS を使うことが多く、次点で GKE です。最近はオンプレの Kubernetes も触り始めて、クラウドで使っていたときには気にしなかったことを、考える場面が増えてきました。 オンプレで Kubernetes を立てる方法を調べると、名前が一気に増えます。kubeadm、Kubespray、RKE2、k3s、k0s、Talos、OpenShift。どれも Kubernetes で、どれも本番で使われています。 同じ Kubernetes なのに、何が違うのか。 この記事では、Kubernetes ディストリビ...]]></content:encoded>
             <author>Reito Koike</author>
-        </item>
-        <item>
-            <title><![CDATA[Rustで単回帰を書く]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/28/114153</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/28/114153</guid>
-            <pubDate>Sat, 28 Nov 2026 02:41:53 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 夜間処理は2件で5分。何晩測っても2件の日しかなかったら、今夜の3件を何分と見積もるでしょうか。6分という予測も、7分という予測も、これまでの記録に合う直線から出せます。 若い人に基礎を勧めている私も、この見積もりを題材にRustで単回帰を復習します。件数をx、所要時間をyとして、記録にy = ax + bという直線を当てます。傾きaは1件増えると所要時間が何分延びるか、切片bは件数を0としたときに何分かかると見積もるかを表します。 平均からのずれで傾きを求める 入力は観測した(x, y)の組、出力は傾きaと切片bです。誤差をy − (ax + b)とし、その二乗を全点で足した値を最…]]></content:encoded>
-            <author>nwiizo</author>
         </item>
     </channel>
 </rss>
