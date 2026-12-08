@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Tue, 08 Dec 2026 11:34:51 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 22:31:01 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,22 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[AI活用のベストプラクティスは半年で死ぬ]]></title>
+            <link>https://zenn.dev/kamos/articles/ai_best_practices_die_in_six_months</link>
+            <guid isPermaLink="false">https://zenn.dev/kamos/articles/ai_best_practices_die_in_six_months</guid>
+            <pubDate>Tue, 08 Dec 2026 15:00:07 GMT</pubDate>
+            <content:encoded><![CDATA[積み上げたAI活用のやり方がモデルの進化であっさり足枷になることがある。 この記事は 3-shake Advent Calendar 2026 シリーズ2 の9日目の記事です。 12/4 にセーフィー・ハコベル・3-shake 共催のイベントで「AI活用のベストプラクティスは半年で死ぬ」というタイトルで登壇しました。この記事ではそのとき話した内容を文章にしています。 2022年ごろ、我々はtabキーを押してプログラミングをしていた。灰色の候補が良ければtab、違えば打ち続ける。補完が見ているのはカーソルの周りと開いているファイルくらいなので、人間が材料を置いてやる必要があった。 当時のベ...]]></content:encoded>
+            <author>Makoto Kamono</author>
+        </item>
+        <item>
+            <title><![CDATA[会議中の「あの資料どこだっけ？」を解消するAmiVoiceリアルタイム社内Wikiコパイロットを作った]]></title>
+            <link>https://zenn.dev/hyeonjae/articles/amivoice-meeting-wiki-copilot-ja</link>
+            <guid isPermaLink="false">https://zenn.dev/hyeonjae/articles/amivoice-meeting-wiki-copilot-ja</guid>
+            <pubDate>Tue, 08 Dec 2026 12:41:12 GMT</pubDate>
+            <content:encoded><![CDATA[この記事は Zennfes Autumn 2026「音声認識AmiVoice APIで仕事も暮らしもアップデート！つくってみた選手権」の応募記事です。 PoC実装としての前提 本アプリはPoC（概念実証）レベルの実装です。実運用ではセキュリティ面からバックエンド構成、RAGの構築、各種の認証・認可が必要になりますが、今回のプロジェクトでは音声認識APIの利用アイデアに焦点を当てているため、これらの多くを省略しています。 社内での打ち合わせ中、「リスト価格から20%値引きする場合って営業マネージャー決裁でいけるんだっけ？」「9月の決済遅延ポストモーテムでタイムアウトを何秒に変えたっけ？」と...]]></content:encoded>
+            <author>lee</author>
+        </item>
         <item>
             <title><![CDATA[2026年 俺が愛した本たち 技術書編]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/08/113103</link>
@@ -61,6 +77,22 @@
             <pubDate>Sat, 05 Dec 2026 22:00:06 GMT</pubDate>
             <content:encoded><![CDATA[この記事は、3-shake Advent Calendar 2026 シリーズ 1 の 6 日目の記事です。 今日は、Cloud Run の probe について調べたことを書きます。対象読者は次のとおりです。 Cloud Run でアプリを動かしていて、probe は特に設定していない人 プロキシを前段に置いた構成や Puma での挙動に興味がある人 『Kubernetes パターン』の 4 章「Health Probe」をペラペラっと読んでいたので、Kubernetes にはアプリの状態を外から確かめる仕組み(probe)があり、liveness、readiness、startup ...]]></content:encoded>
             <author>ntk</author>
+        </item>
+        <item>
+            <title><![CDATA[AWS 週間アップデートまとめ (2026-11-29〜12-05): re:Invent 週、EBS Adaptive Volumes や IAM for agents ほか]]></title>
+            <link>https://blog.1q77.com/2026/12/aws-weekly-2026-12-05/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/aws-weekly-2026-12-05/</guid>
+            <pubDate>Sat, 05 Dec 2026 14:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[対象期間: 2026-11-29 〜 2026-12-05（日本時間）AWS の What’s New に掲載された発表をもとにまとめています。今週のアップデートの特徴今週はラスベガスで re:Invent 2026（11/30〜12/4）が開催され、発表の大半が 11/29〜12/2 に集中しました。全体の傾向は次のとおりです。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[Google Cloud 週間アップデートまとめ (2026-11-29〜12-05): Spark 4.0 の TTL 短縮、Compute Engine HA コントローラほか]]></title>
+            <link>https://blog.1q77.com/2026/12/gcp-weekly-2026-12-05/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/gcp-weekly-2026-12-05/</guid>
+            <pubDate>Sat, 05 Dec 2026 14:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[対象期間: 2026-11-29 〜 2026-12-05（日本時間。リリースノート上の日付では 11/30〜12/4）Google Cloud のリリースノートをもとにまとめています。今週のアップデートの特徴AWS が re:Invent で盛り上がった週でしたが、Google Cloud 側は大型の新サービス発表はなく、地道な更新が中心でした。]]></content:encoded>
+            <author>yteraoka</author>
         </item>
         <item>
             <title><![CDATA[設計図1つで「壊れないコード」を AI に作らせる — MDE × Lean 4 × Antigravity 入門]]></title>
@@ -237,38 +269,6 @@
             <pubDate>Mon, 30 Nov 2026 07:52:21 GMT</pubDate>
             <content:encoded><![CDATA[はじめに おはこんばんちは。Sreake事業部の伊豫谷（@_mossann_t)です。 2026年11月18日（水）・19日（木）に有明セントラルタワーホール＆カンファレンスで開催された「CloudNative Days […]The post CloudNative Days Winter 2026 ブース出展レポート #CNDW2026 first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
             <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[Rustで決定木を書く]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/29/145309</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/29/145309</guid>
-            <pubDate>Sun, 29 Nov 2026 05:53:09 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに スイッチが2つあり、片方だけがオンなら正解はtrueです。これがXORです。「1個目はオンですか」と聞いても、はい・いいえのどちらの枝にもtrueとfalseが1件ずつ残ります。 その場で正解を絞れない質問を、木に残す意味はあるでしょうか。Rustで決定木を書き、1問で止めた場合と2問まで聞いた場合を比べます。 最初の質問で何が変わるか 木への入力は、オフを0、オンを1とした2個の値です。この入力項目を特徴量、予測したい答えをラベルと呼びます。「1個目の値は0以下か」で入力を左右に分け、最後の枝先（葉）に予測ラベルを置きます。 どの質問で分けるかは、分割後のラベルの混ざり具合で決めま…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[RKE2 + Rancher で Kubernetes を管理してみる]]></title>
-            <link>https://zenn.dev/r4ynode/articles/rke2-rancher-cluster-management</link>
-            <guid isPermaLink="false">https://zenn.dev/r4ynode/articles/rke2-rancher-cluster-management</guid>
-            <pubDate>Sun, 29 Nov 2026 03:00:05 GMT</pubDate>
-            <content:encoded><![CDATA[今回は、自前で Kubernetes のクラスタを構築して、Kubernetes の理解を深めてみます。 使うのは RKE2 と Rancher です。手元の Mac に VM を2台作成し、RKE2 で構築したクラスタに Rancher をインストールして、Rancher から別のクラスタを作成・管理します。そのうえで、両方のクラスタでアップグレードやバックアップ、リストアを実際に行い、運用の勘所を掴んでみたいと思います。 RKE2 は、SUSE が開発している Kubernetes のディストリビューションです。自前のサーバーや VM に Kubernetes のクラスタを構築するた...]]></content:encoded>
-            <author>Reito Koike</author>
-        </item>
-        <item>
-            <title><![CDATA[【ベランダ電波観測所 #5】衛星画像の欠損をAIで補完し、Text-to-SQLで日次改善する]]></title>
-            <link>https://qiita.com/tozastation/items/e1bc653b67e620c9814e</link>
-            <guid isPermaLink="false">https://qiita.com/tozastation/items/e1bc653b67e620c9814e</guid>
-            <pubDate>Sun, 29 Nov 2026 01:06:26 GMT</pubDate>
-            <content:encoded><![CDATA[はじめにこんにちは、戸澤（@tozastation）です！宇宙が好きで、自宅のベランダから個人で電波天文学や人工衛星の観測を行う「ベランダ電波観測所」プロジェクトを進めています。本プロジェクトの開発には AI エージェントの Antigravity（Orchestr...]]></content:encoded>
-            <author>tozastation</author>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetesをどれで動かすか - 選択肢を比べてみる]]></title>
-            <link>https://zenn.dev/r4ynode/articles/kubernetes-distributions</link>
-            <guid isPermaLink="false">https://zenn.dev/r4ynode/articles/kubernetes-distributions</guid>
-            <pubDate>Sat, 28 Nov 2026 03:00:05 GMT</pubDate>
-            <content:encoded><![CDATA[皆さんは普段、Kubernetes をどこで使っているでしょうか。 私は EKS を使うことが多く、次点で GKE です。最近はオンプレの Kubernetes も触り始めて、クラウドで使っていたときには気にしなかったことを、考える場面が増えてきました。 オンプレで Kubernetes を立てる方法を調べると、名前が一気に増えます。kubeadm、Kubespray、RKE2、k3s、k0s、Talos、OpenShift。どれも Kubernetes で、どれも本番で使われています。 同じ Kubernetes なのに、何が違うのか。 この記事では、Kubernetes ディストリビ...]]></content:encoded>
-            <author>Reito Koike</author>
         </item>
     </channel>
 </rss>
