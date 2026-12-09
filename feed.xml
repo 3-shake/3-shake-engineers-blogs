@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Tue, 08 Dec 2026 22:31:01 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 11:35:52 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,37 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[スリーシェイクと歩んだ4年間]]></title>
+            <link>https://speakerdeck.com/bells17/suri-sheiku-to-ayunda-4-nenkan</link>
+            <guid isPermaLink="false">https://speakerdeck.com/bells17/suri-sheiku-to-ayunda-4-nenkan</guid>
+            <pubDate>Wed, 09 Dec 2026 05:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[Developers Boost 2026 前夜祭LT会 〜わたしの価値のブースター〜 のLT資料ですhttps://replus.connpass.com/event/411617/]]></content:encoded>
+            <author>bells17</author>
+        </item>
+        <item>
+            <title><![CDATA[初回商談の準備を、生成AIで営業チームの「型」に]]></title>
+            <link>https://sreake.com/blog/generative-ai-sales-playbook/</link>
+            <guid isPermaLink="false">https://sreake.com/blog/generative-ai-sales-playbook/</guid>
+            <pubDate>Wed, 09 Dec 2026 04:02:49 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに Sreake事業部の営業を担当している坪井です。前回は、商談後のエグゼクティブサマリー作成にClaudeを使っている話をご紹介しました。その記事の最後で、初回商談前の仮説づくりにも同じやり方を流用していると触れ […]The post 初回商談の準備を、生成AIで営業チームの「型」に first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
+            <author>Sreake</author>
+        </item>
+        <item>
+            <title><![CDATA[GoだけでIME切り替えCLIを再発明した]]></title>
+            <link>https://rin2yh.com/post/im-alter-purego-k7m4q2v9x6n3rt/</link>
+            <guid isPermaLink="false">https://rin2yh.com/post/im-alter-purego-k7m4q2v9x6n3rt/</guid>
+            <pubDate>Wed, 09 Dec 2026 01:33:00 GMT</pubDate>
+            <author>Rinrin</author>
+        </item>
+        <item>
+            <title><![CDATA[RustでCausal Attentionを実装する]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/09/093506</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/09/093506</guid>
+            <pubDate>Wed, 09 Dec 2026 00:35:06 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに 「よく眠る」を「よく」と「眠る」に分け、次の語を当てるモデルを学習させるとします。「よく」を読んだ時点で予測したいのは「眠る」です。学習用の文には、その答えも書いてあります。先頭の出力を計算するとき、答えを先に読んでいないと、どう確かめられるでしょうか。 Rustの例では、Attentionが情報を集める計算だけを2つの位置で試します。後ろの入力を書き換えても、先頭で集めた情報は変わらないはずです。 各位置からどれだけ情報を集めるか モデルが文章を処理する単位がトークンです。Attentionは各トークンの値を、位置ごとに異なる割合で混ぜます。Causal Attentionでは、自…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[AI活用のベストプラクティスは半年で死ぬ]]></title>
             <link>https://zenn.dev/kamos/articles/ai_best_practices_die_in_six_months</link>
@@ -237,38 +268,6 @@
             <pubDate>Mon, 30 Nov 2026 16:00:04 GMT</pubDate>
             <content:encoded><![CDATA[この記事はQiita 3-shake Advent Calendar 2026 (シリーズ2)1日目の記事です。おはこんばんちは。もっさん(@_mossann_t)です。続きをみる]]></content:encoded>
             <author>もっさん</author>
-        </item>
-        <item>
-            <title><![CDATA[YAPC::Tokyo 2026に参加しました！]]></title>
-            <link>https://rin2yh.com/post/yapc-tokyo-2026/</link>
-            <guid isPermaLink="false">https://rin2yh.com/post/yapc-tokyo-2026/</guid>
-            <pubDate>Mon, 30 Nov 2026 15:10:36 GMT</pubDate>
-            <content:encoded><![CDATA[はじめにYAPC::Tokyo 2026に2日間参加しました！様々な技術的な背景を持つ方が集まるカンファレンスに初めて参加しました。福岡出身なので、YAPC::Fukuokaの話を聞くことが多々あって、何度も行きたいと思っていました。コロナでイベントそのものがなくなるのに加えて、ちょうど上京してからYAPC::Fukuoka 2025が開催されるなど、いい感じに参加できていませんでした。]]></content:encoded>
-            <author>Rinrin</author>
-        </item>
-        <item>
-            <title><![CDATA[gcloud run deployコマンドの課題とclrndの対応]]></title>
-            <link>https://masasuzu.hatenablog.jp/entry/2026/12/01/000000</link>
-            <guid isPermaLink="false">https://masasuzu.hatenablog.jp/entry/2026/12/01/000000</guid>
-            <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は3-shake Advent Calendar 2026の記事です。2026-12 時点の情報で、Google Cloud SDK 593.0.0 で確かめています。gcloud run deployの課題Cloud Run へのデプロイ手段は様々ありますが、よく使われるのは gcloud run deploy かと思います。Deploy container images to Cloud Run servicesただ、gcloud run deploy は指定したオプションだけを今のサービスに上書きし、指定しなかったものは今の値をそのまま残します。Configure environment variables既存のサービスの設定を変えるコマンドには、gcloud run services update もあります。--image を指定すれば、新しいイメージのデプロイにも使えます。gcloud run services update動きは gcloud run deploy と同じで、今のサービスの定義を読み、指定したフラグの分だけ書き換えて書き戻します。指定しなかった設定が今の値のまま残る点も同じです。環境が 1 つならほとんど気になりませんが、環境を増やしたり移したりすると、ある環境で手で変えた設定が別の環境に入らないということが起きます。環境を移したときに手で変えた設定が漏れたプロジェクトで、旧環境から新環境へCloud Runサービスを移行したことがありました。その際、旧環境にて初期構築のときに試行錯誤してコンソールから手で変えた設定がありました。先述の通り、既存のサービスに対して gcloud run deploy は明示的にオプション指定しない限り既存の設定を引き継ぎます。そのため同じデプロイオプションを使用したところ、手動で入れた設定が新環境で漏れたというできごとがありました。新環境へのデプロイコマンドは以下のような形で行いました。gcloud run deploy app \  --image "${IMAGE}" \  --region asia-northeast1 \  --project "${PROJECT_ID}" \  --service-account "${RUNTIME_SA}" \  --env-vars-file env.yaml \  --port 8080 \  --timeout 3600 \  --min-instances 1 --max-instances 1 \  --memory 1Gi手で変えていたのは、CPU を常に割り当てる設定 (run.googleapis.com/cpu-throttling: "false") でした。このサービスは WebSocket の接続が閉じた後にも裏で処理を続けるので、CPU をリクエスト中だけに割り当てる既定の設定では、その処理がほとんど進みません。この設定は旧環境のコマンドのどこにもなかったので、新環境の定義にも入らず、新環境ではうまく動きませんでした。旧環境のサービスの定義は「コマンドのオプション + 手作業」で、コマンドはその一部しか表していなかったことが原因です。どうしたらいいのかgcloud run deploy では省略されたオプションは現在の状態を引き継ぐので、同じコマンドでも、打つ先のサービスの状態によってできあがる定義が変わります。どうしたら状態に左右されずにデプロイできるのでしょうか。さて、Cloud Runには gcloud run services describe というコマンドがあります。--format export を付けると、今のサービスの定義の全体を YAML で出力できます。gcloud run services describe app --region asia-northeast1 --format export > service.yaml出てくるのは Knative 形式のYAMLです。一部を抜き出すと次のようになります。apiVersion: serving.knative.dev/v1kind: Servicemetadata:  name: appspec:  template:    metadata:      annotations:        autoscaling.knative.dev/maxScale: "1"        run.googleapis.com/cpu-throttling: "false"    spec:      timeoutSeconds: 3600      containers:      - image: asia-northeast1-docker.pkg.dev/my-project/app/app:abc1234        resources:          limits:            memory: 1Giオプションに指定していない値も、ここではちゃんと確認できます。例えば上の run.googleapis.com/cpu-throttling: "false" は、先のコマンドにはない設定で、今回漏れていたのもこの値です。 gcloud run deploy を使い続ける場合でも、ときどきこの YAML を書き出して、コマンドにない値が入っていないかを見ておくと、別の環境を作るときに慌てずに済みます。さて、このYAMLを指定してデプロイできると良いと思いませんか? そんなときに gcloud run services replace が使えます。gcloud run services replace service.yaml --region asia-northeast1replace は今の定義に重ねず、YAML の内容で定義を丸ごと置き換えます。このように同じ YAML を渡せば、どの環境でも、今の状態に関係なく同じ定義になります。環境ごとの違いは YAML の差としてレビューでき、履歴も git で管理できます。手で変えた設定が別の環境に入らないという問題は解決できそうです。ただし、--format export の出力をそのままコミットするのはおすすめしません。不要な値が出力されるのでこれらを取り除いてからリポジトリに置くのが良さそうです。また、replace 自体にも別の困りごとがあります。YAML にない設定は黙って消えます。緊急対応で誰かが gcloud run services update で足した環境変数も、次の replace で消えます。公式も、YAML で管理するならコンソールや gcloud での設定変更は避けるよう書いています (Deploying container images)何が変わるかは、適用するまで分かりません。--dry-run は YAML が受け付けられるかを確かめるだけで、今のサービスとの差分は出ません環境ごと、デプロイごとに違う値を入れる仕組みがありません。プロジェクト ID やイメージのタグは、CI で sed や envsubst を使って書き換えることになります(環境ごとの値の差し込みは Cloud Deploy でもできるはずですが、自分は使っていないので言及できないです)おまけ: clrndこの困りごとのうち、差分の確認と環境ごとの値を埋めるという箇所に対応するデプロイツール(clrnd)を開発しています。以下のように対応しています。clrnd diff で、YAML と今のサービスの差分を適用前に表示します。Cloud Run に既定値を埋めさせてから比べるので、既定値の分は差分に出ませんYAML の中に {{ tfstate "..." }} や {{ must_env "..." }} を書いて、Terraform の state や環境変数から環境ごとの値を差し込めます。今回の事例でも、新環境向けに組み立てた YAML と旧環境のサービスの差分を取っていれば、漏れた設定が差分の 1 行として出ていたはずです。clrnd diff app service.yaml --project my-old-project --region asia-northeast1clrndについては別の記事で解説したいと思います。まとめgcloud run deploy は現在のサービスの設定に依存します。そのためオプションに書かれていないサービスの定義は管理できていない状態になります。環境が 1 つなら困ることが少ないですが、複数環境を作ってるときやCI/CDの外側でサービスを変更したときに問題が起こりえます。環境が複数あるなら、describe --format export で今の定義をファイルに書き出し、replace でその YAML を正にするのが良さそうです。少なくとも、新しい環境を作るときの元は、手元のコマンドより動いているサービスの定義にすることをおすすめします。]]></content:encoded>
-            <author>SUZUKI, Masashi</author>
-        </item>
-        <item>
-            <title><![CDATA[Rustでk-meansを書く]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/11/30/165249</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/11/30/165249</guid>
-            <pubDate>Mon, 30 Nov 2026 07:52:49 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 昨日と同じ6件を分類したのに、0だった3件はすべて1に、1だった3件はすべて0になりました。「分類が変わった件数」には6と書いてよいでしょうか。 応答時間の近いサービスをまとめたいとき、知りたいのはどれとどれが同じ組かです。Rustでk-meansを書き、最初の中心を並べる順番だけ逆にして比べます。 点0.2はどちらの中心に近いか k-meansでは、正解ラベルを与えずに点を k 個の集団（クラスタ）に分けます。まず下の表の6点を、最も近い中心に割り当てます。 中心を0.0と5.0から始めると、点0.2までの距離はそれぞれ0.2と4.8です。近い方は先頭の中心なので、この点の所属番号…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[CloudNative Days Winter 2026 ブース出展レポート #CNDW2026]]></title>
-            <link>https://sreake.com/blog/cloudnative-days-winter-2026-report-2/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/cloudnative-days-winter-2026-report-2/</guid>
-            <pubDate>Mon, 30 Nov 2026 07:52:21 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに おはこんばんちは。Sreake事業部の伊豫谷（@_mossann_t)です。 2026年11月18日（水）・19日（木）に有明セントラルタワーホール＆カンファレンスで開催された「CloudNative Days […]The post CloudNative Days Winter 2026 ブース出展レポート #CNDW2026 first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
         </item>
     </channel>
 </rss>
