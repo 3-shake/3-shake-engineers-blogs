@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Thu, 10 Dec 2026 22:31:36 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 11 Dec 2026 11:35:04 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -15,6 +15,14 @@
         </image>
         <copyright>3-shake Inc.</copyright>
         <item>
+            <title><![CDATA[Rustで選好を学習する]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/11/105655</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/11/105655</guid>
+            <pubDate>Fri, 11 Dec 2026 01:56:55 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに 初めての作業で説明を2つ渡され、手順だけの短い回答より、準備まで書いた回答を選んだとします。読み比べた人は1人です。ところが、この記録を使ったプログラムからは約98%という数字が出てきます。 どちらを好むかという判断を「選好」と呼びます。Rustの例では短い回答が候補0、準備つきの回答が候補1です。同じ1件の記録をもとに、候補に点を付ける計算と、回答の選び方を変える計算を100回ずつ繰り返します。それぞれ何の確率が変わるのでしょうか。 選ばれた回答に点を付ける 最初のループは、人の選択を説明できるように2つの候補に点を付けます。この点が報酬です。最初はどちらも0点なので、候補1が好ま…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
+        <item>
             <title><![CDATA[Pomerium (OSS 版) でできること - OAuth2 Proxy との比較]]></title>
             <link>https://blog.1q77.com/2026/12/pomerium-oss-introduction/</link>
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/pomerium-oss-introduction/</guid>
@@ -23,11 +31,11 @@
             <author>yteraoka</author>
         </item>
         <item>
-            <title><![CDATA[Rex でも、複数のエージェントを見守りたい]]></title>
+            <title><![CDATA[Rexで複数のエージェントを見守りながら、自分の作業も止めない]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/10/220134</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/10/220134</guid>
             <pubDate>Thu, 10 Dec 2026 13:01:34 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに Ghostty + Herdr TUIからRexに移る前、いちばん心配だったのは、使い慣れた端末から遠ざかることでした。 Rexは、複数の端末をタブや分割画面にまとめ、アプリを閉じてもサーバー上で作業が続くターミナルです。 www.superlogical.com これだけ聞くと「それならHerdrでいいじゃないか」と言いたくなります。私がRexで気に入っているのは、エージェントに返事をしたあと、読みかけの差分にすぐ戻れるところです。「この端末の隣にNeovimを開く」という、自分が毎日使いたい操作も足せます。 いまはすっかりRexに移って、エージェントが書いたコードの差分を、これま…]]></content:encoded>
+            <content:encoded><![CDATA[はじめに Ghostty + Herdr TUIからRexへ移る前、いちばん心配だったのは、使い慣れた端末から遠ざかることでした。 複数の端末をタブや分割画面にまとめ、アプリを閉じてもサーバー上で作業が続く。そう聞くだけなら「それならHerdrでいいじゃないか」と言いたくなります。 www.superlogical.com ところが、いまはすっかりRexに移りました。別の端末へ返事をしに行っても、さっき読んでいた差分のタブ名を覚えなくて済む。「この端末の隣にNeovimを開く」という、自分が毎日使いたい操作も足せる。設定や橋渡しツールは、必要になればまた作り直せます。 実際に移ってみると、これ…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -260,14 +268,6 @@
             <pubDate>Wed, 02 Dec 2026 01:50:48 GMT</pubDate>
             <content:encoded><![CDATA[はじめに 紙に正方形を描いて、左上と右下に1、残りの角に0と書きます。1の点と0の点を、直線1本で分けられるでしょうか。 横と縦の軸はそれぞれ1個のスイッチです。片方だけがオンなら1を返すXORでは、答えが1の2点が対角に並びます。この4点を直線1本で分けることはできません。 Rustで作るモデルは、2つの入力からまず4つの値を作り、それを使って答えを出します。私が追いたいのは、答えを外したあとです。出力に正解を教えたとき、途中の計算に使った重みまでどう直せるのでしょうか。 1と0を入れたときの最初の予測 中間値を作る部分が隠れ層です。4個の計算単位（ノード）がそれぞれ、入力に重みを掛けて足し…]]></content:encoded>
             <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[OCI WireGuardのiptables設定つまづきメモ]]></title>
-            <link>https://www.rowicy.com/blog/note-wireguard-iptables/</link>
-            <guid isPermaLink="false">https://www.rowicy.com/blog/note-wireguard-iptables/</guid>
-            <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[OCI WireGuard構築で発生した問題の解決をメモ]]></content:encoded>
-            <author>riiimparm</author>
         </item>
     </channel>
 </rss>
