@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Sun, 13 Dec 2026 11:34:54 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 22:30:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,22 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[セキュリティ週間まとめ (2026-12-07〜12-13): Exchange・.NET・IIS のゼロデイ、HashiCorp の侵害、SECOM 証明書の一斉失効ほか]]></title>
+            <link>https://blog.1q77.com/2026/12/security-weekly-2026-12-13/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/security-weekly-2026-12-13/</guid>
+            <pubDate>Sun, 13 Dec 2026 21:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[対象期間: 2026-12-07（月）〜 2026-12-13（日）（日本時間）掲載の基準は次のとおりです。ベンダーや公的機関（JPCERT/CC、IPA、CISA、NIST など）の一次情報、被害を受けた組織自身の公表を基本にしています。報道記事は、一次情報で裏付けが取れるものか、信頼できる媒体が独自に確認したものだけを使っています。噂や未確認の主張は載せません（触れる場合は未確認と明記します）。日付は日本時間に換算した公表日です。米国時間の発表は、日本では翌日扱いになることが多いです。今週のポイントMicrosoft のサーバー製品が集中して狙われた週。 修正プログラムの無い Exchange OWA のゼロデイ（CVE-2026-145693）で始まり、月例更新で直った .NET Framework の「NemesIIS」（CVE-2026-142748）は公開の翌日から大規模に悪用されました。その調査中に見つかった IIS のゼロデイ（CVE-2026-105519）には定例外の更新が出ています。更新するだけでは済まず、盗まれた machineKey の入れ替えまで必要になる点が厄介です（下の「Microsoft のサーバー製品への攻撃」の節を参照）。ネットワーク機器の悪用も止まらない。 FortiManager / FortiAnalyzer、F5 BIG-IP APM、Cisco Secure Email Gateway、PAN-OS で悪用が確認され、CISA は米国時間 12/7〜12/11 の毎日、KEV に追加しました。ランサムウェアの作業サーバーからは、侵害された FortiGate 238 台の情報も見つかっています。開発基盤とサプライチェーン。 HashiCorp の CI と HCP Terraform の侵害、GitHub の 5 月の侵害の続報、PyPI の pyxcp と zotero-mcp-server、WordPress の ExtendThemes、Vite の開発サーバーと、開発者が使う仕組みを狙った事案が相次ぎました。署名や provenance が付いていても、リリース経路ごと乗っ取られれば防げない例も出ています。国内の TLS 証明書に期限付きの差し替え。 SECOM のシリアル番号生成の不備で、JPRS・SECOM Passport・大学の UPKI などで発行された有効な証明書約 14.3 万件が 12/19 までに失効 する予定です。鍵の漏えいではありませんが、差し替えないとサイトに接続できなくなります。国内は SaaS 経由の漏えいと大規模な停止。 applog、eventos、チャットボット、メール配信の MMDS（DKIM の秘密鍵も漏えいのおそれ）など、1 つのサービスへの侵入が多数の利用企業に波及しました。週の後半には、サントリーの出荷停止や ANA の会員サービス停止など、事業に直接響く影響も出ています。⚠️ 対応を確認したいもの⚠️ SECOM が発行した TLS / S/MIME 証明書（JPRS、SECOM Passport for Web OV / SR3.0、NII UPKI など）: 2026-11-05 19:57（JST）より前に発行されたものは 12/19（土）までに失効 する予定です。それまでに再発行して入れ替えます。ACME で自動更新している場合も、強制的に更新しないと入れ替わりません。UPKI で期限までに難しい場合は 12/15 12:00 までに NII へ連絡します。⚠️ Exchange Server（オンプレミス）: OWA のゼロデイ CVE-2026-145693 にはまだ修正プログラムがありません。EM サービスによる緩和策が入っているか（MitigationsBlocked に M2.1.0 が入っていないか）を すぐに 確認し、入っていなければ EOMT を実行します。12 月のセキュリティ更新（Exchange の RCE 2 件を修正）も適用します。⚠️ Windows Server / IIS / .NET Framework: 12 月の月例更新に加えて、12/11 の定例外の累積更新（IIS の CVE-2026-105519 と NemesIIS を修正）を すぐに 適用して再起動します。インターネットに公開している IIS は侵害の痕跡を調べ、否定できなければ machineKey と設定ファイル内のシークレットを入れ替えます。修正の無い Windows Server 2012 / 2012 R2 はインターネットから切り離します。⚠️ FortiManager / FortiAnalyzer / FortiGate: FortiManager / FortiAnalyzer は 7.6.9 / 8.0.3 へ更新し、管理画面へのアクセスを制限します。FortiGate は、管理者アカウント「forticloud-sync」や不審な Automation Stitch が無いか点検します。⚠️ F5 BIG-IP APM、Cisco Secure Email Gateway、PAN-OS（SAML 認証）、Citrix NetScaler: いずれも更新を急ぎます。前の 3 つは悪用が確認されています。Cisco は侵害されていた場合、アプライアンスの再構築が必要です。⚠️ Vite: 開発サーバーをネットワークに公開している場合は、修正版へ更新し、公開をやめます。公開していた環境では認証情報のローテーションを検討します。⚠️ HashiCorp 製品 / HCP Terraform: lockfile で依存を固定し、自動アップグレードを当面止めます。HCP Terraform の利用者は、HashiCorp からの通知の有無と監査ログを確認し、ワークスペースに置いた認証情報をすぐローテーションできるよう棚卸ししておきます。⚠️ GitHub: Nx Console 18.95.0 を入れたことがある端末は 18.100.0 以上に更新し、認証情報をローテーションします。GHES は 5 月に案内された署名鍵の差し替えが済んでいるか確認します。⚠️ Python パッケージ: pyxcp 0.31.1、zotero-mcp-server 0.18.1 が入っていないか確認し、入っていた環境は作り直して認証情報をローテーションします。⚠️ WordPress: ExtendThemes のプラグイン（Kubio、Colibri など）を使っている場合は、不審な管理者アカウントと mu-plugins を確認し、Kubio を 2.9.5.1 以上に更新します。⚠️ Apereo CAS: CVE の付いていない SpEL インジェクションが悪用されています。7.3.8.3 以上になっているかバージョンを直接確認します。⚠️ Mixpanel: API の認証情報を再発行し、連携先を更新します。⚠️ Ledger: Bitcoin アプリ 2.6.0 より前で Taproot（bc1p）から送金したことがあるアカウントは、更新してから資金を移します。⚠️ 国内 SaaS の利用企業: applog に連携用の認証情報を登録していた場合は、連携先で無効化・再発行します。MMDS で DKIM を設定していた場合は、案内に従って DKIM のレコードを削除・再設定します。Ivanti IT Service Management: 最高深刻度の CVE-2026-126124 を直す 2026.3.1.3 などへ更新します。悪用が確認された脆弱性日付（JST）					製品					CVE					概要			12/7					Exchange Server（OWA）					CVE-2026-145693					OWA の XSS。修正プログラムは無く緩和策のみ			12/10					.NET Framework（ASP.NET）					CVE-2026-142748					「NemesIIS」。認証なしのリモートコード実行			12/10					FortiManager / FortiAnalyzer					CVE-2026-147577					管理 GUI の認証バイパス			12/10					F5 BIG-IP APM					CVE-2026-145717					VDI プロファイル構成時の認証なしコード実行			12/10					F5 AI Guardrails / Red Team					CVE-2026-144435					SSRF（管理者権限と既定外の設定が必要）			12/10					Cisco Secure Email Gateway					CVE-2026-131530					Anti-Spam エンジンのコードインジェクション			12/10					Linux カーネル					CVE-2026-52910					BPF reuseport の use-after-free			12/10					WhatsApp for Android					CVE-2026-23871					IP アドレスの漏えい			12/11					Windows IIS					CVE-2026-105519					アクセス制限の回避。定例外の更新で修正			12/11					PAN-OS					CVE-2026-0342					SAML 応答の処理による DoS など			12/11					JetBrains TeamCity On-Premises					CVE-2026-136858					ビルドエージェントの認可バイパス			12/12					Vite					CVE-2026-140097					公開した開発サーバーでのファイル読み取り・コード実行			KEV の追加日は米国時間で、Exchange が 12/7、.NET Framework・F5 の 2 件・Cisco・Linux カーネル・WhatsApp が 12/9、IIS・FortiManager・PAN-OS・TeamCity が 12/10、Vite が 12/11 です。表のほかに、CVE の付いていない Apereo CAS の SpEL インジェクション（12/8 公表）も悪用されています。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[Cloud SQL for PostgreSQL と自宅の CloudNativePG でクラスタリングする]]></title>
+            <link>https://zenn.dev/nnaka2992/articles/cloud-sql-cnpg-clustering</link>
+            <guid isPermaLink="false">https://zenn.dev/nnaka2992/articles/cloud-sql-cnpg-clustering</guid>
+            <pubDate>Sun, 13 Dec 2026 17:28:01 GMT</pubDate>
+            <content:encoded><![CDATA[Cloud SQLでは[外部レプリカの作成方法]( /postgres/replication/configure-external-replica)が紹介されていますが、なかなか利用する機会がありません。 ところで私は自宅でKubernetesクラスタを飼っており、そこでCloudNativePG(CPNG)というPostgreSQL DBaaSツールをホストしています。 なのでこの記事ではCloud SQL for PostgreSQLの外部レプリカを自宅のCNPGを宛先にした構成をためします。 概要としてアーキテクチャとデータの流れの概要を紹介します。 今回はCloud SQLをp...]]></content:encoded>
+            <author>NAKADATE Naoki</author>
+        </item>
         <item>
             <title><![CDATA[Lookerの署名付き埋め込み機能について知り隊!]]></title>
             <link>https://zenn.dev/nedoko_dok0dko/articles/adaf63a93f7fc8</link>
@@ -252,22 +268,6 @@
             <pubDate>Thu, 03 Dec 2026 22:09:40 GMT</pubDate>
             <content:encoded><![CDATA[この記事の対象読者Linux の I/O スケジューラ（mq-deadline と none）が、どのような基準で選ばれているのか知りたい方VM やコンテナ環境でディスク性能を測定したり、設定を調整したりしている方『[試して理解]Linuxのしくみ』第9章の内容を...]]></content:encoded>
             <author>Gemma Naoki</author>
-        </item>
-        <item>
-            <title><![CDATA[Pod のメモリについては requests = limits にしろって偉い人が言ってました]]></title>
-            <link>https://zenn.dev/ntk221/articles/7ee645d6176432</link>
-            <guid isPermaLink="false">https://zenn.dev/ntk221/articles/7ee645d6176432</guid>
-            <pubDate>Thu, 03 Dec 2026 22:00:07 GMT</pubDate>
-            <content:encoded><![CDATA[Qiita 3-shake Advent Calendar 2026 (シリーズ2) 4日目どす。 Natan Yellin さんが What Everyone Should Know About Kubernetes Memory Limits というブログで書いています。しかもその中で、Kubernetes のメンテナである Tim Hockin さんの「Always set memory limit == request」という発言まで引いています。偉い人が偉い人を引用しています。 この記事では絵を付け加えて自分なりに噛み砕いてみます。 噛み砕かせてください。 Kubernetes...]]></content:encoded>
-            <author>ntk</author>
-        </item>
-        <item>
-            <title><![CDATA[Rustでt-SNEの勾配を確かめる]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/03/135312</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/03/135312</guid>
-            <pubDate>Thu, 03 Dec 2026 04:53:12 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 障害の記録を点にした図で、2件が隣り合っています。応答時間やエラー率の似た記録を探しているなら、この2件から開きたくなります。でも、点をもっと近づけたら、元の記録どうしの近さも今よりよく表せるでしょうか。 t-SNEは、元のデータで近い組が図でも近くなるように点を動かします。Rustで3点だけの例を作ると、どちらへ動かすべきかを図から予想し、その予想を座標と損失の計算で試せます。 どの点を近くに置きたいか 比較に使うのは、点どうしの結びつきの強さを確率で表した2つの表です。p は元のデータでの近さで、点を動かしても変わりません。q はいまの配置での近さで、点を動かすたびに変わります。…]]></content:encoded>
-            <author>nwiizo</author>
         </item>
     </channel>
 </rss>
