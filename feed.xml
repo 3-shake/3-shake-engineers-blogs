@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Sun, 13 Dec 2026 22:30:50 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 03:55:37 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,30 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[NVIDIA NeMo FrameworkでLLMをSFTする：小さなFAQデータセットで回答スタイルを調整する]]></title>
+            <link>https://sreake.com/blog/supervised-fine-tuning-llm-using-nvidia-nemo-framework/</link>
+            <guid isPermaLink="false">https://sreake.com/blog/supervised-fine-tuning-llm-using-nvidia-nemo-framework/</guid>
+            <pubDate>Mon, 14 Dec 2026 01:22:44 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに NVIDIA NeMo Frameworkは、LLM、Speech AI、Multimodal AIなど、生成AIモデルの学習・カスタマイズ・評価・デプロイを扱うためのフレームワークです。 この記事では、その中 […]The post NVIDIA NeMo FrameworkでLLMをSFTする：小さなFAQデータセットで回答スタイルを調整する first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
+            <author>Sreake</author>
+        </item>
+        <item>
+            <title><![CDATA[Mac mini M4でNVIDIA NemoClawをローカル導入する（OpenClawからNVIDIA Nemotron 3 Ultra 550Bを使ってみる）]]></title>
+            <link>https://sreake.com/blog/introduce-nvidia-nemoclaw-on-mac-mini-m4/</link>
+            <guid isPermaLink="false">https://sreake.com/blog/introduce-nvidia-nemoclaw-on-mac-mini-m4/</guid>
+            <pubDate>Mon, 14 Dec 2026 01:22:33 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに 今回は、Mac mini M4のローカル環境にNVIDIA NemoClaw（以下「NemoClaw」）を導入し、NVIDIA OpenShell sandbox上でOpenClawを動かすところまで試します。 […]The post Mac mini M4でNVIDIA NemoClawをローカル導入する（OpenClawからNVIDIA Nemotron 3 Ultra 550Bを使ってみる） first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
+            <author>Sreake</author>
+        </item>
+        <item>
+            <title><![CDATA[Rustで拡散モデルの逆計算を確かめる]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/14/100012</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/14/100012</guid>
+            <pubDate>Mon, 14 Dec 2026 01:00:12 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに ノイズを取り除く関数の最後に、わざわざ新しいノイズを足す行があります。 mean + variance.sqrt() * z この行の z を−1から1に変えても、返ってきた画素の値はどちらも0.3でした。試しに足し算の部分を削っても、元の画素に戻るテストは通ります。 では、どんなテストを書けば、この1行の違いが分かるでしょうか。 拡散モデルの1つ、DDPM（Denoising Diffusion Probabilistic Models）で画像を生成するときは、ノイズから出発して少しずつ画像を作ります。今回は答え合わせができるように、値が0.3の画素を1つ用意し、自分でノイズを混ぜ…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[セキュリティ週間まとめ (2026-12-07〜12-13): Exchange・.NET・IIS のゼロデイ、HashiCorp の侵害、SECOM 証明書の一斉失効ほか]]></title>
             <link>https://blog.1q77.com/2026/12/security-weekly-2026-12-13/</link>
@@ -244,30 +268,6 @@
             <pubDate>Fri, 04 Dec 2026 13:07:21 GMT</pubDate>
             <content:encoded><![CDATA[この記事は3-shake Advent Calendar 2026 4日目のエントリ記事です。 はじめに PDE（Personal Development Environment）とは、自分の働き方に合わせて、自分で手を入れていく開発環境のことです。この言葉を知ったのは、2022年当時NeovimのコアチームにいたTJ DeVriesからです。 www.youtube.com PDEはテキストエディタとIDEのあいだにあります。コードの構造まで読み取れる既存の道具を共通の仕様でつなぎ、その中心に、使う人が自分で書き足したものを置く。ある程度は自分で組み立てることになります。組み立てるより先にプ…]]></content:encoded>
             <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[RustでRNNを書く]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/04/153631</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/04/153631</guid>
-            <pubDate>Fri, 04 Dec 2026 06:36:31 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 監視画面に同じ応答時間が2つ並んでいます。1回前の記録と比べると、片方の応答時間は短くなり、もう片方は長くなりました。最新の値だけを比べたら、この違いは見えません。 Rustで作るRNN（Recurrent Neural Network）に、[1, 0]と[−1, 0]を与えます。どちらも最後に読む数は0です。出力から最初の違いを見分けられるでしょうか。 次の入力へ引き継ぐ値 RNNは入力を1個読むたびに計算結果を残し、次の入力と一緒に使います。この値が隠れ状態です。式h_t = tanh(w x_t + u h_{t-1})の添字は、何個目の入力かを表します。 今回の入力には重みw…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes祭り #3 OP/ED]]></title>
-            <link>https://speakerdeck.com/bells17/kubernetes-matsuri-3-op-ed</link>
-            <guid isPermaLink="false">https://speakerdeck.com/bells17/kubernetes-matsuri-3-op-ed</guid>
-            <pubDate>Fri, 04 Dec 2026 05:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[Kubernetes祭り #3 の OP/ED スライドですhttps://3-shake.connpass.com/event/412316/]]></content:encoded>
-            <author>bells17</author>
-        </item>
-        <item>
-            <title><![CDATA[【Linux ブロック層】SSD なのに I/O スケジューラが mq-deadline になる -- Docker と EC2 で検証してみた]]></title>
-            <link>https://qiita.com/gensan0223/items/8c446556221872d15e43</link>
-            <guid isPermaLink="false">https://qiita.com/gensan0223/items/8c446556221872d15e43</guid>
-            <pubDate>Thu, 03 Dec 2026 22:09:40 GMT</pubDate>
-            <content:encoded><![CDATA[この記事の対象読者Linux の I/O スケジューラ（mq-deadline と none）が、どのような基準で選ばれているのか知りたい方VM やコンテナ環境でディスク性能を測定したり、設定を調整したりしている方『[試して理解]Linuxのしくみ』第9章の内容を...]]></content:encoded>
-            <author>Gemma Naoki</author>
         </item>
     </channel>
 </rss>
