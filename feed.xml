@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Tue, 15 Dec 2026 22:32:26 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 11:34:36 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,30 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[Kargo で段階的なリリースを組む 前編：Kargo の基本と組み方の考え方]]></title>
+            <link>https://sreake.com/blog/kargo-progressive-release-concepts-part1/</link>
+            <guid isPermaLink="false">https://sreake.com/blog/kargo-progressive-release-concepts-part1/</guid>
+            <pubDate>Wed, 16 Dec 2026 03:45:10 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに こんにちは、Sreake事業部ソリューション1部の深澤です。 Argo CD で GitOps をしていると、「Git に書いたものがクラスタに入る」ことは保証されます。一方で、「stg で確かめたものを、その […]The post Kargo で段階的なリリースを組む 前編：Kargo の基本と組み方の考え方 first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
+            <author>Sreake</author>
+        </item>
+        <item>
+            <title><![CDATA[S3にアップロードされたデータをFeature Storeに自動で反映してみる]]></title>
+            <link>https://sreake.com/blog/automate-feature-store-sync-from-s3/</link>
+            <guid isPermaLink="false">https://sreake.com/blog/automate-feature-store-sync-from-s3/</guid>
+            <pubDate>Wed, 16 Dec 2026 02:20:58 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに 今回はSageMakerを利用してMLOpsを組むことを想定し、S3にアップロードされたデータがFeature Storeに登録されるまでの流れを自動化してみました。MLOpsにてCT（Continuous T […]The post S3にアップロードされたデータをFeature Storeに自動で反映してみる first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
+            <author>Sreake</author>
+        </item>
+        <item>
+            <title><![CDATA[スリーシェイク Sreake事業部 学生ワークショップ アプリケーションエンジニア編]]></title>
+            <link>https://sreake.com/blog/sreake-workshop-application-engineering/</link>
+            <guid isPermaLink="false">https://sreake.com/blog/sreake-workshop-application-engineering/</guid>
+            <pubDate>Wed, 16 Dec 2026 02:17:36 GMT</pubDate>
+            <content:encoded><![CDATA[学生向けの活動 株式会社スリーシェイクでは、エンジニアを志望する学生向けワークショップと1ヶ月のインターンシップを開催しています。 それぞれ年4回の開催です。 SREコースと、アプリケーションエンジニアコース（以下、AP […]The post スリーシェイク Sreake事業部 学生ワークショップ アプリケーションエンジニア編 first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
+            <author>Sreake</author>
+        </item>
         <item>
             <title><![CDATA[セキュリティ週間まとめ (2026-12-14〜12-20)]]></title>
             <link>https://blog.1q77.com/2026/12/security-weekly-2026-12-20/</link>
@@ -244,30 +268,6 @@
             <pubDate>Sun, 06 Dec 2026 21:00:00 GMT</pubDate>
             <content:encoded><![CDATA[対象期間: 2026-11-30（月）〜 2026-12-06（日）（日本時間）掲載の基準は次のとおりです。ベンダーや公的機関（JPCERT/CC、IPA、CISA、NIST など）の一次情報、被害を受けた組織自身の公表を基本にしています。報道記事は、一次情報で裏付けが取れるものか、信頼できる媒体が独自に確認したものだけを使っています。噂や未確認の主張は載せません（触れる場合は未確認と明記します）。日付は日本時間に換算した公表日です。米国時間の発表は、日本では翌日扱いになることが多いです。今週のポイント暗号の「引っ越し」が一気に前倒しに。 AI を使った暗号解析の進展を受けて、米国政府（ONCD・NSA・CISA）、NIST、主要 IT 企業が耐量子暗号 (PQC) への移行を急ぐよう相次いで表明しました。Chrome は 2027-03-15 から ECDSA P-256 の CA 鍵を信頼しない 方針を出しており、証明書の差し替えが必要なサイトが出てきます。悪用中の脆弱性が多い週。 国内では Movable Type（CVE-2026-125615）が、海外では Azure API Management Classic、PingIDM、Rejetto HFS、TYPO3、Acronis Backup プラグインが、攻撃に使われていることが確認されました。AI エージェントを使った攻撃への備え。 CISA などが「エージェント型の攻撃フレームワーク」への対策を公表しました。Perplexity は自律 AI エージェントによる攻撃を防いだ経緯を詳しく公開しています。国内は委託先・SaaS 経由の情報漏えいの公表が続いた。 アクル、KARTE、クレアンスメアード、メディカルノートなど、1 社への侵入が複数の利用企業の公表につながる例が目立ちました。⚠️ 対応を確認したいもの⚠️ Movable Type を使っている場合: 9.3.2 / 9.0.12 / 8.8.8（Premium は 9.3.2 / 9.0.12 / 2.20）へ更新します。すぐに更新できない場合は mt-wizard.cgi を ファイルごと削除 します（実行権限を外すだけでは不十分な場合があります）。アクセスログで mt-wizard.cgi への不審なリクエストも確認しましょう。サポート終了版（3.3 以降）も影響を受けます。⚠️ Azure API Management の Classic 系ティア（Developer / Basic / Standard / Premium）を使っている場合: Microsoft 側の対策は済んでいますが、悪用で抜かれた可能性のある シークレットのローテーション が必要です。対象は APIM に保存した Named Values、IdP や OpenID Connect のクライアントシークレット、サブスクリプションキー、管理 API のトークン、APIM が参照する Key Vault のシークレットです。v2 系と Consumption ティアは対象外です。⚠️ TLS 証明書のチェーンに ECDSA P-256 の CA 鍵が含まれる場合: 2027-03-15 以降、Chrome で全画面の警告が出るようになります。CA やホスティング事業者と相談して、それまでに証明書を差し替えます。Google Trust Services は P-256 の中間証明書を同日までに失効させる予定です。⚠️ PingIDM を使っている場合: 8.1.2 / 8.0.3 / 7.5.4 へ更新します。CVE-2026-80325 は、既存環境では アップグレードだけでは直らず設定の更新が必要 です。TeamCity On-Premises: 2026.1.7 / 2026.2.3 / 2026.3 へ更新するか、セキュリティパッチプラグインを適用します。Rejetto HFS / TYPO3 / Acronis Backup（cPanel & WHM、Plesk 向け）: いずれも悪用が確認されたので、更新を急ぎます。Microsoft Entra ID: デバイスコードフローを使ったフィッシングで、攻撃者のデバイスが登録される被害が広がっています。条件付きアクセスでデバイスコード認証をブロックすること、デバイス登録の制限、不審なデバイスの棚卸しを検討します。ジョーシス（Josys）の利用企業: API 連携用に登録したアクセスキーが盗まれた可能性があります。連携先サービスのキーを無効化して再発行し、連携先のアクセスログを確認します。悪用が確認された脆弱性日付（JST）					製品					CVE					概要			12/1					Movable Type					CVE-2026-125615					mt-wizard.cgi 経由の OS コマンドインジェクション。開発元が攻撃を観測			12/1					Rejetto HTTP File Server					CVE-2026-61500					弱い乱数による管理者セッションの偽造。CISA が KEV に追加			12/1					TYPO3 CMS					CVE-2026-125160					Form Framework の情報漏えい。CISA が KEV に追加			12/4					Acronis Backup プラグイン					CVE-2026-87887					認可不備による機微情報の漏えい。CISA が KEV に追加			12/5					Azure API Management（Classic）					CVE-2026-139934					認可不備による管理操作・シークレット窃取。CISA が KEV に追加			12/5					Ping Identity PingIDM					CVE-2026-80325 / CVE-2026-80326					任意スクリプト実行と権限昇格。CISA が KEV に追加			KEV の追加日は米国時間で、Rejetto HFS と TYPO3 が 11/30、Acronis が 12/3、Azure APIM と PingIDM が 12/4 です。]]></content:encoded>
             <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[AI が出力したコードは「どの層で何を弾くか」を先に決める — MDE × Lean 4 の4層防御ゲート検証]]></title>
-            <link>https://shu-kob.hateblo.jp/entry/mde-lean4-four-defense-gates</link>
-            <guid isPermaLink="false">https://shu-kob.hateblo.jp/entry/mde-lean4-four-defense-gates</guid>
-            <pubDate>Sun, 06 Dec 2026 12:52:34 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は GDG Advent Calendar 2026 の 5日目 の記事です。前提知識（あわせて読みたい記事）本記事は、単一の設計図（MDE）から Lean 4 と Python を同時生成する以下の記事の補足・実践編です。- テストカバレッジ100%でも防げない仕様漏れを「Lean 4」で見つけて直す — 自動販売機 TDD × 形式検証デモ- 設計図1つで「壊れないコード」を AI に作らせる — MDE × Lean 4 × Antigravity 入門- ソースコード：shu-kob/mde-lean4-vibe-codingはじめに：設計図1つで通すなら「どの層で何を弾くか」が要になる前回の記事では、model/*.json という たった1つの設計図（Single Source of Truth） から Lean 4 の検証コードと Python 実装を同時生成し、Lean 4 が Green になるまで AI に自動修正させる「閉ループ開発」を紹介しました。ただ、実際に AI エージェントにこのループを自律的に回させてみると、すぐに大事な問いにぶつかります。「AI がおかしな出力をしたとき、どの層で・何を弾くべきか？」というのも、AI がやらかすミスは「仕様漏れ（論理バグ）」だけではないからです。実運用では次のような「ありがちな事故」が起きます。設計図（JSON）の項目名をうっかりタイプミスしたり、状態更新を書き忘れるエラーを早く消したくて、生成された Python ファイルをこっそり直接編集（手パッチ） してしまうLean 4 の証明に詰まって、sorry（証明スキップ）を混ぜて無理やり通そうとする構文もスキーマもテストも通るのに、想定外の操作順（エッジケース）で破綻する仕様 を書いてしまう抽象モデルの外側にある、実行時の振る舞いや回帰シナリオ で壊れるこれを全部「Lean 4 だけ」や「テストだけ」で防ごうとするのは無理があります。そこで今回は、既存リポジトリ（mde-lean4-vibe-coding）に 4層の防御ゲート（mde/verify_gates.py） を実装し、わざと AI がやりがちなミスを仕込んで「どの層でどう弾かれるか」を検証してみました。4層防御ゲートの全体像「安くて速いチェックを上流に置き、重くて厳密なチェックを中流〜下流に置く」のが基本設計です。flowchart TD    AI["AI エージェントの出力 (model/*.json / 生成コード)"] --> L1{"Layer 1: Schema Gate\n設計図の構造・更新漏れチェック"}    L1 -- "NG (タイプミス・更新漏れ)" --> REJ1["生成前に即ブロック"]    L1 -- "OK" --> L2{"Layer 2: Integrity Gate\n生成物の手編集・sorry/axiom 検知"}    L2 -- "NG (Drift / ズル検知)" --> REJ2["ルール違反として即ブロック"]    L2 -- "OK" --> L3{"Layer 3: Formal Gate (Lean 4)\n全操作順の不変条件を数学的に証明"}    L3 -- "NG (仕様漏れ・反例あり)" --> REJ3["反例を返して設計図を修正させる"]    L3 -- "OK" --> L4{"Layer 4: Runtime Gate (pytest)\n実行時挙動・境界値・回帰テスト"}    L4 -- "NG (実行時バグ)" --> REJ4["テスト失敗でブロック"]    L4 -- "OK" --> PASS["4層すべて通過 (マージ・出荷 OK)"]それぞれの層で「弾くもの」を明確に分担させています。 層  ツール / 仕組み  ここで弾く AI のミス  コスト / 速度  Layer 1: Schema Gate  verify_gates.py（JSON 構造検証）  設計図のキー欠落、存在しない状態変数へのタイプミス、更新漏れ  一瞬（ミリ秒）  Layer 2: Integrity Gate  verify_gates.py（再生成差分比較 + 正規表現）  生成コードへのこっそり手編集（Drift）、Lean 4 の sorry / axiom によるズル  一瞬（ミリ秒）  Layer 3: Formal Gate  lean コンパイラ  テスト 100% でも見逃す論理的な仕様漏れ（複線衝突・一部出荷後キャンセル等）  数秒  Layer 4: Runtime Gate  pytest  抽象モデル外の実行時挙動・I/O・具体的な回帰シナリオ  ミリ秒〜数秒 実際に4つのミスを仕込んで検証してみた今回追加した mde/verify_gates.py を使い、AI がやりがちなミスをわざと起こして、狙い通りの層で弾けるか確認しました。実験 1（Layer 1 で弾く）：設計図のタイプミス＆更新漏れ踏切モデル crossing_v2.json の train_leave イベントで、AI がうっかり gate_closed を gate_clozed とタイプミスしたケースを再現します。python3 mde/verify_gates.py --check-model /tmp/bad_crossing.jsonCommand exited with code 1.[FAIL] Layer 1 (Schema Gate):  - /tmp/bad_crossing.json: event 'train_leave' missing state updates for ['gate_closed']  - /tmp/bad_crossing.json: event 'train_leave' updates unknown state fields ['gate_clozed']コード生成や Lean 4 を起動する ずっと手前（ミリ秒） で、「gate_closed の更新が抜けている」「gate_clozed は未知のフィールドだ」と一発で弾けました。実験 2（Layer 2 で弾く）：AI が「こっそり手編集」または「sorry でズル」をした場合Vibe Coding でよくあるのが、「ルールに『生成ファイルは直接いじるな』と書いたのに、AI が焦って python/generated_crossing.py に直接ホットフィックスを入れてしまう」 事故です。Layer 2 では、model/*.json からメモリ上で再生成した結果とディスク上のファイルをバイト単位で比較し、さらに Lean 4 ファイル内の sorry / axiom をスキャンします。パターン A：python/generated_crossing.py を1行だけ手編集した場合Drift detected (manual edit without codegen): python/generated_crossing.pyパターン B：lean/GeneratedCrossingV2.lean の証明を sorry に差し替えた場合Drift detected (manual edit without codegen): lean/GeneratedCrossingV2.leanForbidden Lean keyword 'sorry' found in lean/GeneratedCrossingV2.lean:100プロンプトやルール文書（.agents/rules/）に「やるな」と書くだけでは AI はたまに破りますが、プログラムによる機械的なゲート（Layer 2） を置いておけば 100% 確実に弾けます。実験 3（Layer 3 で弾く）：スキーマも整合性もテストも通る「論理的な仕様漏れ」Layer 1 も Layer 2 も通過したうえで、「一部出荷したあとの注文キャンセルで、残っている引当枠をチェックし忘れた在庫モデル（inventory_v1.json）」 を Lean 4 にかけます。lean lean/GeneratedInventoryV1.leanCommand exited with code 1.lean/GeneratedInventoryV1.lean:142:6: error: unsolved goalscase cancel.isTrue.refine_3s : Stateh1 : s.physical_stock + s.shipped = s.total_receivedqty : Nath2 : s.allocated ≤ ↑s.physical_stockh3 : 0 ≤ s.allocatedh✝ : 0 < qty⊢ ↑qty ≤ s.allocatedJSON としては完璧に正しく、生成コードのズレも sorry も無いのに、「cancel のときに qty <= allocated が保証できない」 という論理の穴を Layer 3（Lean 4）が決定論的に突き止めて弾いてくれます。実験 4（全層 Green 確認）：すべて修正した状態で4層ゲートを一括実行踏切（V2）と在庫引当（V2）の両方について、python3 mde/verify_gates.py で Layer 1 〜 Layer 4 を一気に通した結果です。python3 mde/verify_gates.py== Layer 1: Schema Gate (model/*.json) ==  [PASS] All model schemas are valid.== Layer 2: Integrity Gate (No Drift / No sorry|axiom) ==  [PASS] Zero drift and zero sorry/axiom detected.== Layer 3: Formal Verification Gate (Lean 4) ==  [PASS] All Lean 4 proofs succeeded with exit code 0.== Layer 4: Runtime & Regression Gate (pytest) ==  [PASS] All pytest tests passed.ALL 4 GATES PASSED!CI（GitHub Actions 等）や AI エージェントの完了条件にこの 1コマンド（python3 mde/verify_gates.py） だけを登録しておけば、4層すべての防御が自動で機能します。まとめ：「プロンプトでお願いする」から「層で機械的に弾く」へMDE × Lean 4 のような単一モデル駆動を AI と組み合わせるとき、最初に決めておくべきなのは 「どの失敗をどの層で弾くか」の役割分担 だと改めて実感しました。スキーマのミス は Layer 1 で一瞬で弾く（Lean まで待たない）AI のズル（手編集・sorry） はルール文書任せにせず Layer 2 で機械的に弾く論理の抜け漏れ はテスト任せにせず Layer 3（Lean 4）で数学的に弾く実行時の現実シナリオ は Layer 4（pytest）で押さえる「AI にお願いして気をつけてもらう」のではなく、「どの層で何を通さないかを先に仕組みで決めておく」——これが、安心して AI にコードを書かせるための現実的なガードレール設計だと思います。最後までお読みいただきありがとうございました！GDG Advent Calendar 2026 の今後の記事もお楽しみに！]]></content:encoded>
-            <author>Shu Kobuchi</author>
-        </item>
-        <item>
-            <title><![CDATA[RustでQ-learningを動かす]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/06/140503</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/06/140503</guid>
-            <pubDate>Sun, 06 Dec 2026 05:05:03 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 2歩でゴールに着く道で、1歩目は0点、2歩目は1点です。1歩目で試行を打ち切ると、今回受け取った報酬は0です。では、その1歩の価値も0として覚えればよいでしょうか。 Q-learningでは、行動の直後の報酬と、その先で見込める報酬を合わせて行動の価値を見積もります。同じ場所で前進しても、ゴールを経験する前と後では、表に書き込む値が変わります。 点数が入るまでの2歩 状態は現在地、行動は前進か後退です。状態0から出発し、1を経て2に着くとゴールです。後退を選ぶと出発点に戻ります。 現在地と行動 移動先 直後の報酬 状態0で前進 状態1 0 状態1で前進 状態2（ゴール） 1 状態0ま…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[taintから学ぶノードのメンテナンス]]></title>
-            <link>https://zenn.dev/ntk221/articles/825d274c33ef80</link>
-            <guid isPermaLink="false">https://zenn.dev/ntk221/articles/825d274c33ef80</guid>
-            <pubDate>Sat, 05 Dec 2026 22:00:06 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は、3-shake Advent Calendar 2026 シリーズ 2 の 6 日目の記事です。 Kubernetesの本を読んでいると、drain、cordon、eviction、PDBといった概念が次々に出てきて、それぞれの関係がつかみにくいのではないでしょうか。 これらは、taintという仕組みを起点にすると見通しよく理解できます。この記事では、taintから始めて、ノードのメンテナンスに関わる仕組みを順番に説明します。 ノードは、ときどき止める必要があります。OSのアップデート、Kubernetes自体のバージョンアップ、ハードウェアの交換などです。 しかし、ノードの...]]></content:encoded>
-            <author>ntk</author>
         </item>
     </channel>
 </rss>
