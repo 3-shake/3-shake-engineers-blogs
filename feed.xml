@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Wed, 16 Dec 2026 11:34:36 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 22:31:01 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[オンプレKubernetesのPodからキーなしでGemini Enterpriseのエージェントを呼び出す]]></title>
+            <link>https://zenn.dev/hyeonjae/articles/gemini-enterprise-onprem-k8s-wif-ja</link>
+            <guid isPermaLink="false">https://zenn.dev/hyeonjae/articles/gemini-enterprise-onprem-k8s-wif-ja</guid>
+            <pubDate>Wed, 16 Dec 2026 14:15:27 GMT</pubDate>
+            <content:encoded><![CDATA[オンプレミスのKubernetesクラスタにあるPodから、サービスアカウントキー（JSON）を使わずにWorkload Identity Federation（WIF）でGemini Enterpriseのエージェントを呼び出します。Googleの公式ブログでは、エンタープライズ連携の権限を2つの層に分けて検査する構成が紹介されています（Securing machine-to-machine access to Gemini Enterprise agents）。この記事では、オンプレミスのクラスタとGemini EnterpriseアプリをWIFでつなぎ、2層のIAMがどう動くかを確...]]></content:encoded>
+            <author>lee</author>
+        </item>
         <item>
             <title><![CDATA[Kargo で段階的なリリースを組む 前編：Kargo の基本と組み方の考え方]]></title>
             <link>https://sreake.com/blog/kargo-progressive-release-concepts-part1/</link>
@@ -260,14 +268,6 @@
             <pubDate>Mon, 07 Dec 2026 04:12:30 GMT</pubDate>
             <content:encoded><![CDATA[はじめに banana banana bananaだけで学習したプログラムに未知の文🦀を渡します。カニは初めて見る文字です。それでも、番号に変えてから元の文に戻せます。カニを表す番号はいつ覚えたのでしょうか。 バイト単位のBPE（Byte Pair Encoding）が学習するのは、よく隣り合う2つの番号を1つにまとめる規則です。まずbananaで、番号を新しく作る瞬間を追います。 bananaの隣り合う組を数える Rustの文字列を .bytes() で読むと、文字をUTF-8で表したバイトが順に取り出せます。1バイトの値は0〜255です。まずはその値をそのまま番号に使います。番号を1つ割り…]]></content:encoded>
             <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[セキュリティ週間まとめ (2026-11-30〜12-06): 暗号移行の前倒しと Chrome の P-256 CA 不信任、Azure APIM の悪用ほか]]></title>
-            <link>https://blog.1q77.com/2026/12/security-weekly-2026-12-06/</link>
-            <guid isPermaLink="false">https://blog.1q77.com/2026/12/security-weekly-2026-12-06/</guid>
-            <pubDate>Sun, 06 Dec 2026 21:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[対象期間: 2026-11-30（月）〜 2026-12-06（日）（日本時間）掲載の基準は次のとおりです。ベンダーや公的機関（JPCERT/CC、IPA、CISA、NIST など）の一次情報、被害を受けた組織自身の公表を基本にしています。報道記事は、一次情報で裏付けが取れるものか、信頼できる媒体が独自に確認したものだけを使っています。噂や未確認の主張は載せません（触れる場合は未確認と明記します）。日付は日本時間に換算した公表日です。米国時間の発表は、日本では翌日扱いになることが多いです。今週のポイント暗号の「引っ越し」が一気に前倒しに。 AI を使った暗号解析の進展を受けて、米国政府（ONCD・NSA・CISA）、NIST、主要 IT 企業が耐量子暗号 (PQC) への移行を急ぐよう相次いで表明しました。Chrome は 2027-03-15 から ECDSA P-256 の CA 鍵を信頼しない 方針を出しており、証明書の差し替えが必要なサイトが出てきます。悪用中の脆弱性が多い週。 国内では Movable Type（CVE-2026-125615）が、海外では Azure API Management Classic、PingIDM、Rejetto HFS、TYPO3、Acronis Backup プラグインが、攻撃に使われていることが確認されました。AI エージェントを使った攻撃への備え。 CISA などが「エージェント型の攻撃フレームワーク」への対策を公表しました。Perplexity は自律 AI エージェントによる攻撃を防いだ経緯を詳しく公開しています。国内は委託先・SaaS 経由の情報漏えいの公表が続いた。 アクル、KARTE、クレアンスメアード、メディカルノートなど、1 社への侵入が複数の利用企業の公表につながる例が目立ちました。⚠️ 対応を確認したいもの⚠️ Movable Type を使っている場合: 9.3.2 / 9.0.12 / 8.8.8（Premium は 9.3.2 / 9.0.12 / 2.20）へ更新します。すぐに更新できない場合は mt-wizard.cgi を ファイルごと削除 します（実行権限を外すだけでは不十分な場合があります）。アクセスログで mt-wizard.cgi への不審なリクエストも確認しましょう。サポート終了版（3.3 以降）も影響を受けます。⚠️ Azure API Management の Classic 系ティア（Developer / Basic / Standard / Premium）を使っている場合: Microsoft 側の対策は済んでいますが、悪用で抜かれた可能性のある シークレットのローテーション が必要です。対象は APIM に保存した Named Values、IdP や OpenID Connect のクライアントシークレット、サブスクリプションキー、管理 API のトークン、APIM が参照する Key Vault のシークレットです。v2 系と Consumption ティアは対象外です。⚠️ TLS 証明書のチェーンに ECDSA P-256 の CA 鍵が含まれる場合: 2027-03-15 以降、Chrome で全画面の警告が出るようになります。CA やホスティング事業者と相談して、それまでに証明書を差し替えます。Google Trust Services は P-256 の中間証明書を同日までに失効させる予定です。⚠️ PingIDM を使っている場合: 8.1.2 / 8.0.3 / 7.5.4 へ更新します。CVE-2026-80325 は、既存環境では アップグレードだけでは直らず設定の更新が必要 です。TeamCity On-Premises: 2026.1.7 / 2026.2.3 / 2026.3 へ更新するか、セキュリティパッチプラグインを適用します。Rejetto HFS / TYPO3 / Acronis Backup（cPanel & WHM、Plesk 向け）: いずれも悪用が確認されたので、更新を急ぎます。Microsoft Entra ID: デバイスコードフローを使ったフィッシングで、攻撃者のデバイスが登録される被害が広がっています。条件付きアクセスでデバイスコード認証をブロックすること、デバイス登録の制限、不審なデバイスの棚卸しを検討します。ジョーシス（Josys）の利用企業: API 連携用に登録したアクセスキーが盗まれた可能性があります。連携先サービスのキーを無効化して再発行し、連携先のアクセスログを確認します。悪用が確認された脆弱性日付（JST）					製品					CVE					概要			12/1					Movable Type					CVE-2026-125615					mt-wizard.cgi 経由の OS コマンドインジェクション。開発元が攻撃を観測			12/1					Rejetto HTTP File Server					CVE-2026-61500					弱い乱数による管理者セッションの偽造。CISA が KEV に追加			12/1					TYPO3 CMS					CVE-2026-125160					Form Framework の情報漏えい。CISA が KEV に追加			12/4					Acronis Backup プラグイン					CVE-2026-87887					認可不備による機微情報の漏えい。CISA が KEV に追加			12/5					Azure API Management（Classic）					CVE-2026-139934					認可不備による管理操作・シークレット窃取。CISA が KEV に追加			12/5					Ping Identity PingIDM					CVE-2026-80325 / CVE-2026-80326					任意スクリプト実行と権限昇格。CISA が KEV に追加			KEV の追加日は米国時間で、Rejetto HFS と TYPO3 が 11/30、Acronis が 12/3、Azure APIM と PingIDM が 12/4 です。]]></content:encoded>
-            <author>yteraoka</author>
         </item>
     </channel>
 </rss>
