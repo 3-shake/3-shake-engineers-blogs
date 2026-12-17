@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Wed, 16 Dec 2026 22:31:01 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 11:34:52 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[mysql_async が接続を再利用する仕組み]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/17/132146</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/17/132146</guid>
+            <pubDate>Thu, 17 Dec 2026 04:21:46 GMT</pubDate>
+            <content:encoded><![CDATA[MySQL の接続をプールに返すと、次も同じ接続を借りられるのでしょうか。 Rust の mysql_async を既定の設定で使うと、返した接続の一部はすぐに閉じられました。ところが、使っていない接続をプールに残す時間（TTL）を延ばすと、同じ実験ですべて再利用できました。 返した接続を ID で追う コネクションプールは使い終えた接続を取っておき、次の処理に貸し出します。接続を使い回せば、毎回 MySQL につなぎ直して認証を受ける手間が省けます。 試しに 16 本借りてまとめて返すと、プールに残ったのは 10 本でした。次に同じ本数を借りるときは、足りない分だけ新しく接続します。 どの接…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[オンプレKubernetesのPodからキーなしでGemini Enterpriseのエージェントを呼び出す]]></title>
             <link>https://zenn.dev/hyeonjae/articles/gemini-enterprise-onprem-k8s-wif-ja</link>
@@ -259,14 +267,6 @@
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/08/113103</guid>
             <pubDate>Tue, 08 Dec 2026 02:31:03 GMT</pubDate>
             <content:encoded><![CDATA[この記事は3-shake Advent Calendar 2026 8日目の記事です。 はじめに 今年、技術書を訳していて、二度読んだ本をもう一度開きました。 訳していた『アーキテクチャモダナイゼーション』には、ドメイン駆動設計の話が何度も出てきます。読んでいるぶんには分かる。ところが、いざ日本語にしようとすると、さっきまで何をもって分かったと思っていたのか、急に怪しくなる。 読み返したのは、ドメイン駆動設計を学んだ『Domain Modeling Made Functional』です。 今年は調べものやプログラミングで、かなりAIに頼っています。分からないことがあれば、すぐに聞ける。 ただ、…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[Rustでバイト単位のBPEを書く]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/07/131230</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/07/131230</guid>
-            <pubDate>Mon, 07 Dec 2026 04:12:30 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに banana banana bananaだけで学習したプログラムに未知の文🦀を渡します。カニは初めて見る文字です。それでも、番号に変えてから元の文に戻せます。カニを表す番号はいつ覚えたのでしょうか。 バイト単位のBPE（Byte Pair Encoding）が学習するのは、よく隣り合う2つの番号を1つにまとめる規則です。まずbananaで、番号を新しく作る瞬間を追います。 bananaの隣り合う組を数える Rustの文字列を .bytes() で読むと、文字をUTF-8で表したバイトが順に取り出せます。1バイトの値は0〜255です。まずはその値をそのまま番号に使います。番号を1つ割り…]]></content:encoded>
             <author>nwiizo</author>
         </item>
     </channel>
