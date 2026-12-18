@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Thu, 17 Dec 2026 22:31:10 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 11:33:57 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -15,11 +15,19 @@
         </image>
         <copyright>3-shake Inc.</copyright>
         <item>
+            <title><![CDATA[SQLx がアイドル接続を閉じるタイミング]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/18/115733</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/18/115733</guid>
+            <pubDate>Fri, 18 Dec 2026 02:57:33 GMT</pubDate>
+            <content:encoded><![CDATA[MySQL が無通信の接続を切るまでの時間を 60 秒にしました。Rust の SQLx で idle_timeout を 55 秒にすれば、プールのほうが先に接続を閉じると思っていました。 github.com 接続をプールに返し、62 秒待ってから借り直すと、次のクエリは成功しました。ところが、クエリを送る前に「無通信のため切断した」という MySQL のエラー 4031 が出ています。なぜ先に MySQL が切ったのでしょうか。 プールに残った接続は使えるか MySQL はクライアントから次の通信が来るのを wait_timeout の間だけ待ちます。SQLx の idle_timeou…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
+        <item>
             <title><![CDATA[mysql_async が接続を再利用する仕組み]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/17/132146</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/17/132146</guid>
             <pubDate>Thu, 17 Dec 2026 04:21:46 GMT</pubDate>
-            <content:encoded><![CDATA[MySQL の接続をプールに返すと、次も同じ接続を借りられるのでしょうか。 Rust の mysql_async を既定の設定で使うと、返した接続の一部はすぐに閉じられました。ところが、使っていない接続をプールに残す時間（TTL）を延ばすと、同じ実験ですべて再利用できました。 返した接続を ID で追う コネクションプールは使い終えた接続を取っておき、次の処理に貸し出します。接続を使い回せば、毎回 MySQL につなぎ直して認証を受ける手間が省けます。 試しに 16 本借りてまとめて返すと、プールに残ったのは 10 本でした。次に同じ本数を借りるときは、足りない分だけ新しく接続します。 どの接…]]></content:encoded>
+            <content:encoded><![CDATA[MySQL の接続をプールに返すと、次も同じ接続を借りられるのでしょうか。 Rust の mysql_async を既定の設定で使うと、返した接続の一部はすぐに閉じられました。ところが、使っていない接続をプールに残す時間（TTL）を延ばすと、同じ実験ですべて再利用できました。 返した接続を ID で追う コネクションプールは使い終えた接続を取っておき、次の処理に貸し出します。接続を使い回せば、毎回 MySQL につなぎ直して認証を受ける手間が省けます。 試しに 16 本借りてまとめて返すと、プールに残ったのは 10 本でした。次に同じ本数を借りるときは、足りない分だけ新しく接続します。 MyS…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -67,7 +75,7 @@
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/15/142847</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/15/142847</guid>
             <pubDate>Tue, 15 Dec 2026 05:28:47 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 人に説明できるくらい、よくわかっている。 人に説明しているうちに、ようやく自分でもわかってきた。 そもそも、何をもって「わかる」と言えるのでしょうか。 2027年1月20日に、かんき出版から『わかるをわたす技術』という本を出します。 わかるをわたす技術 「わかったつもり」をなくし、自分の考えを相手に伝わる説明に変える思考法作者:nwiizo（ぬうぃぞう）かんき出版Amazon 自分が「わかった」と思ってから、相手が「わかりました」と言うまで。二人の間で何が起きているのかを、説明する側と聞く側の両方から考えた本です。 書き始めたときに私が考えていたのは、どうすればもっとわかりやすく伝え…]]></content:encoded>
+            <content:encoded><![CDATA[はじめに 人に説明できるくらい、よくわかっている。 人に説明しているうちに、ようやく自分でもわかってきた。 そもそも、何をもって「わかる」と言えるのでしょうか。 2027年1月20日に、かんき出版から『わかるをわたす技術』という本を出します。 わかるをわたす技術 「わかったつもり」をなくし、自分の考えを相手に伝わる説明に変える思考法作者:nwiizo（ぬうぃぞう）かんき出版Amazon 自分が「わかった」と思ってから、相手が「わかりました」と言うまで。二人の間で何が起きているのかを、説明する側と聞く側の両方から考えた本です。 書き始めたころは、どうすればもっとわかりやすく伝えられるかを考えてい…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -115,7 +123,7 @@
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/14/100012</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/14/100012</guid>
             <pubDate>Mon, 14 Dec 2026 01:00:12 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに ノイズを取り除く関数の最後に、わざわざ新しいノイズを足す行があります。 mean + variance.sqrt() * z この行の z を−1から1に変えても、返ってきた画素の値はどちらも0.3でした。試しに足し算の部分を削っても、元の画素に戻るテストは通ります。 では、どんなテストを書けば、この1行の違いが分かるでしょうか。 拡散モデルの1つ、DDPM（Denoising Diffusion Probabilistic Models）で画像を生成するときは、ノイズから出発して少しずつ画像を作ります。今回は答え合わせができるように、値が0.3の画素を1つ用意し、自分でノイズを混ぜ…]]></content:encoded>
+            <content:encoded><![CDATA[はじめに ノイズを取り除く関数の最後に、わざわざ新しいノイズを足す行があります。 mean + variance.sqrt() * z この行の z を−1から1に変えても、返ってきた画素の値はどちらも0.3でした。試しに足し算の部分を削っても、元の画素に戻るテストは通ります。 では、どんなテストを書けば、この1行の違いが分かるでしょうか。 拡散モデルの1つ、DDPM（Denoising Diffusion Probabilistic Models）はノイズから少しずつ画像を作ります。今回は答え合わせができるように、値が0.3の画素を1つ用意し、自分でノイズを混ぜてから逆向きに1段だけ進めます…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -179,7 +187,7 @@
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/11/105655</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/11/105655</guid>
             <pubDate>Fri, 11 Dec 2026 01:56:55 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 初めての作業で説明を2つ渡され、手順だけの短い回答より、準備まで書いた回答を選んだとします。読み比べた人は1人です。ところが、この記録を使ったプログラムからは約98%という数字が出てきます。 どちらを好むかという判断を「選好」と呼びます。Rustの例では短い回答が候補0、準備つきの回答が候補1です。同じ1件の記録をもとに、候補に点を付ける計算と、回答の選び方を変える計算を100回ずつ繰り返します。それぞれ何の確率が変わるのでしょうか。 選ばれた回答に点を付ける 最初のループは、人の選択を説明できるように2つの候補に点を付けます。この点が報酬です。最初はどちらも0点なので、候補1が好ま…]]></content:encoded>
+            <content:encoded><![CDATA[はじめに 初めての作業で説明を2つ渡され、手順だけの短い回答より、準備まで書いた回答を選んだとします。読み比べた人は1人です。ところが、この記録を使ったプログラムからは約98%という数字が出てきます。 どちらを好むかという判断を「選好」と呼びます。Rustの例では短い回答が候補0、準備つきの回答が候補1です。同じ1件の記録をもとに、候補に点を付ける計算と、回答の選び方を変える計算を100回ずつ繰り返します。それぞれ何の確率が変わるのでしょうか。 選ばれた回答に点を付ける 最初のループでは、人がどちらを選んだかに合わせて2つの候補に点を付けます。この点を報酬と呼びます。最初はどちらも0点なので、…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -195,7 +203,7 @@
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/10/220134</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/10/220134</guid>
             <pubDate>Thu, 10 Dec 2026 13:01:34 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに Ghostty + Herdr TUIからRexへ移る前、いちばん心配だったのは、使い慣れた端末から遠ざかることでした。 複数の端末をタブや分割画面にまとめ、アプリを閉じてもサーバー上で作業が続く。そう聞くだけなら「それならHerdrでいいじゃないか」と言いたくなります。 www.superlogical.com ところが、いまはすっかりRexに移りました。別の端末へ返事をしに行っても、さっき読んでいた差分のタブ名を覚えなくて済む。「この端末の隣にNeovimを開く」という、自分が毎日使いたい操作も足せる。設定や橋渡しツールは、必要になればまた作り直せます。 実際に移ってみると、これ…]]></content:encoded>
+            <content:encoded><![CDATA[はじめに Ghostty + Herdr TUIからRexへ移る前、いちばん心配だったのは、使い慣れた端末から遠ざかることでした。 複数の端末をタブや分割画面にまとめ、アプリを閉じてもサーバー上で作業が続く。そう聞くだけなら「それならHerdrでいいじゃないか」と言いたくなります。 www.superlogical.com ところが、いまはすっかりRexに移りました。別の端末で返事をしても、読みかけの差分へすぐに戻れる。「この端末の隣にNeovimを開く」という、毎日使いたい操作も自分で足せる。 移ってみて、手放したくなかったものが分かりました。差分を読んで、返事をして、すぐに続きが読めること…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -203,7 +211,7 @@
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/10/174555</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/10/174555</guid>
             <pubDate>Thu, 10 Dec 2026 08:45:55 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 初めての作業でAIに手順を尋ねたとします。返ってきた答えを手順書と照合したいのに、どの文書を読んだのかが分かりません。回答が書かれる一歩前に戻ると、モデルには何が見えていたのでしょうか。 質問に関係する文書を検索し、その内容を使って回答を生成するのがRAG（Retrieval-Augmented Generation）です。ここでは手順書の代わりに短い英文を2つ用意し、Rustでモデルに渡す文字列を組み立てます。 質問と文書に共通する語 質問は How does Rust ownership work? です。空白や記号で区切り、小文字にした5語を文書の単語と照合します。 候補の文書…]]></content:encoded>
+            <content:encoded><![CDATA[はじめに 初めての作業でAIに手順を尋ねたとします。返ってきた答えを手順書と照合したいのに、AIがどの文書を読んだのか分かりません。回答を生成する直前に、モデルはどんな文章を受け取っていたのでしょうか。 質問に関係する文書を検索し、その内容を使って回答を生成するのがRAG（Retrieval-Augmented Generation）です。ここでは手順書の代わりに短い英文を2つ用意し、Rustでモデルに渡す文字列を組み立てます。 質問と文書に共通する語 質問は How does Rust ownership work? です。空白や記号で区切り、小文字にした5語を文書の単語と照合します。 候補…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -242,7 +250,7 @@
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/09/093506</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/09/093506</guid>
             <pubDate>Wed, 09 Dec 2026 00:35:06 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 「よく眠る」を「よく」と「眠る」に分け、次の語を当てるモデルを学習させるとします。「よく」を読んだ時点で予測したいのは「眠る」です。学習用の文には、その答えも書いてあります。先頭の出力を計算するとき、答えを先に読んでいないと、どう確かめられるでしょうか。 Rustの例では、Attentionが情報を集める計算だけを2つの位置で試します。後ろの入力を書き換えても、先頭で集めた情報は変わらないはずです。 各位置からどれだけ情報を集めるか モデルが文章を処理する単位がトークンです。Attentionは各トークンの値を、位置ごとに異なる割合で混ぜます。Causal Attentionでは、自…]]></content:encoded>
+            <content:encoded><![CDATA[はじめに 「よく眠る」を「よく」と「眠る」に分け、次の語を当てるモデルを学習させるとします。「よく」を読んだ時点で予測したいのは「眠る」です。学習用の文には答えも書いてあります。先頭の出力を計算するときに「眠る」を先に読んでいないことを、どうやって確かめましょうか。 Rustの例では、Attentionが情報を集める計算だけを2つの位置で試します。後ろの入力を書き換えても、先頭で集めた情報は変わらないはずです。 各位置からどれだけ情報を集めるか モデルが文章を処理する単位をトークンと呼びます。Attentionは各トークンの値を、位置ごとに異なる割合で混ぜます。Causal Attention…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -260,14 +268,6 @@
             <pubDate>Tue, 08 Dec 2026 12:41:12 GMT</pubDate>
             <content:encoded><![CDATA[この記事は Zennfes Autumn 2026「音声認識AmiVoice APIで仕事も暮らしもアップデート！つくってみた選手権」の応募記事です。 PoC実装としての前提 本アプリはPoC（概念実証）レベルの実装です。実運用ではセキュリティ面からバックエンド構成、RAGの構築、各種の認証・認可が必要になりますが、今回のプロジェクトでは音声認識APIの利用アイデアに焦点を当てているため、これらの多くを省略しています。 社内での打ち合わせ中、「リスト価格から20%値引きする場合って営業マネージャー決裁でいけるんだっけ？」「9月の決済遅延ポストモーテムでタイムアウトを何秒に変えたっけ？」と...]]></content:encoded>
             <author>lee</author>
-        </item>
-        <item>
-            <title><![CDATA[2026年 俺が愛した本たち 技術書編]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/08/113103</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/08/113103</guid>
-            <pubDate>Tue, 08 Dec 2026 02:31:03 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は3-shake Advent Calendar 2026 8日目の記事です。 はじめに 今年、技術書を訳していて、二度読んだ本をもう一度開きました。 訳していた『アーキテクチャモダナイゼーション』には、ドメイン駆動設計の話が何度も出てきます。読んでいるぶんには分かる。ところが、いざ日本語にしようとすると、さっきまで何をもって分かったと思っていたのか、急に怪しくなる。 読み返したのは、ドメイン駆動設計を学んだ『Domain Modeling Made Functional』です。 今年は調べものやプログラミングで、かなりAIに頼っています。分からないことがあれば、すぐに聞ける。 ただ、…]]></content:encoded>
-            <author>nwiizo</author>
         </item>
     </channel>
 </rss>
