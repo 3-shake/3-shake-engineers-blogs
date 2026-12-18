@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Fri, 18 Dec 2026 11:33:57 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 22:31:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[Kubernetes 1.38のDynamic Podsを試す：実行中のPodにコンテナを出し入れする]]></title>
+            <link>https://zenn.dev/hyeonjae/articles/k8s-dynamic-pods-hands-on-ja</link>
+            <guid isPermaLink="false">https://zenn.dev/hyeonjae/articles/k8s-dynamic-pods-hands-on-ja</guid>
+            <pubDate>Fri, 18 Dec 2026 14:08:55 GMT</pubDate>
+            <content:encoded><![CDATA[Kubernetes 1.38で、実行中のPodにコンテナを追加したり削除したりする機能がアルファとして入りました。この記事はkubeadmで構築したクラスタでその機能を有効にし、コマンドを1つずつ実行して、できることとできないことを確かめた記録です。 先に結果をまとめます。 フィーチャーゲートDynamicContainersをkube-apiserverとすべてのkubeletで有効にすると、Podにpods/dynamicサブリソースが現れます。 このサブリソースにpatchを送ると、Podを作り直さずにコンテナが追加されます。追加のリクエストからRunningになるまでは、中央値...]]></content:encoded>
+            <author>lee</author>
+        </item>
         <item>
             <title><![CDATA[SQLx がアイドル接続を閉じるタイミング]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/18/115733</link>
@@ -260,14 +268,6 @@
             <pubDate>Tue, 08 Dec 2026 15:00:07 GMT</pubDate>
             <content:encoded><![CDATA[積み上げたAI活用のやり方がモデルの進化であっさり足枷になることがある。 この記事は 3-shake Advent Calendar 2026 シリーズ2 の9日目の記事です。 12/4 にセーフィー・ハコベル・3-shake 共催のイベントで「AI活用のベストプラクティスは半年で死ぬ」というタイトルで登壇しました。この記事ではそのとき話した内容を文章にしています。 2022年ごろ、我々はtabキーを押してプログラミングをしていた。灰色の候補が良ければtab、違えば打ち続ける。補完が見ているのはカーソルの周りと開いているファイルくらいなので、人間が材料を置いてやる必要があった。 当時のベ...]]></content:encoded>
             <author>Makoto Kamono</author>
-        </item>
-        <item>
-            <title><![CDATA[会議中の「あの資料どこだっけ？」を解消するAmiVoiceリアルタイム社内Wikiコパイロットを作った]]></title>
-            <link>https://zenn.dev/hyeonjae/articles/amivoice-meeting-wiki-copilot-ja</link>
-            <guid isPermaLink="false">https://zenn.dev/hyeonjae/articles/amivoice-meeting-wiki-copilot-ja</guid>
-            <pubDate>Tue, 08 Dec 2026 12:41:12 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は Zennfes Autumn 2026「音声認識AmiVoice APIで仕事も暮らしもアップデート！つくってみた選手権」の応募記事です。 PoC実装としての前提 本アプリはPoC（概念実証）レベルの実装です。実運用ではセキュリティ面からバックエンド構成、RAGの構築、各種の認証・認可が必要になりますが、今回のプロジェクトでは音声認識APIの利用アイデアに焦点を当てているため、これらの多くを省略しています。 社内での打ち合わせ中、「リスト価格から20%値引きする場合って営業マネージャー決裁でいけるんだっけ？」「9月の決済遅延ポストモーテムでタイムアウトを何秒に変えたっけ？」と...]]></content:encoded>
-            <author>lee</author>
         </item>
     </channel>
 </rss>
