@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Sat, 19 Dec 2026 11:34:35 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 22:31:27 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,30 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[新入社員HRBPが最初の3ヶ月を「地固め」に使った話]]></title>
+            <link>https://note.com/_mossann_t/n/n87f17ba684a2</link>
+            <guid isPermaLink="false">https://note.com/_mossann_t/n/n87f17ba684a2</guid>
+            <pubDate>Sat, 19 Dec 2026 15:16:28 GMT</pubDate>
+            <content:encoded><![CDATA[この記事はDevHR Advent Calendar 2026　19日目の記事です。おはこんばんちは。もっさん(@_mossann_t)です。続きをみる]]></content:encoded>
+            <author>もっさん</author>
+        </item>
+        <item>
+            <title><![CDATA[SQLx の接続待ちとタイムアウト]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/19/221416</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/19/221416</guid>
+            <pubDate>Sat, 19 Dec 2026 13:14:16 GMT</pubDate>
+            <content:encoded><![CDATA[Rust で接続を借りる処理に 150 ミリ秒の期限を設けました。 let deadline = Duration::from_millis(150); assert!(timeout(deadline, pool.acquire()).await.is_err()); 接続をすべて貸し出した状態と、空きがある状態で試しました。どちらも期限切れです。ところが、空きがあったときだけ、プールから接続が消えました。 pool.acquire() はプールから接続を借りる処理です。これを囲む Tokio の timeout は、期限までに処理が終わったかを返します。外側の is_err() が tru…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
+        <item>
+            <title><![CDATA[Ceph から学ぶストレージ入門]]></title>
+            <link>https://zenn.dev/r4ynode/articles/ceph-storage-intro</link>
+            <guid isPermaLink="false">https://zenn.dev/r4ynode/articles/ceph-storage-intro</guid>
+            <pubDate>Sat, 19 Dec 2026 12:00:05 GMT</pubDate>
+            <content:encoded><![CDATA[皆さんは普段、ストレージを使っているでしょうか。AWS なら、サーバにディスクを付けるなら EBS、複数のサーバでファイルを共有するなら EFS、ファイルを置いておくなら S3。どれも作ればすぐ使えて、ディスクが壊れたときや容量が足りなくなったときのことを、ほとんど気にせずに済みます。 その裏では、データを複製したり、壊れたところから復旧したり、データの配置を決めたりする仕事が動いています。今回は、クラウドが隠してくれているその中身を、もう少し詳しく見ていこうかなと思います。 題材には Ceph を使ってみましょう。クラウドでは見えない複製や復旧、容量の管理が、全部自分のクラスタの中で起...]]></content:encoded>
+            <author>Reito Koike</author>
+        </item>
         <item>
             <title><![CDATA[PowerShell のキーバインドを Bash (Emacs) 風にする]]></title>
             <link>https://blog.1q77.com/2026/12/powershell-emacs-keybinding/</link>
@@ -245,29 +269,6 @@
             <pubDate>Thu, 10 Dec 2026 05:00:00 GMT</pubDate>
             <content:encoded><![CDATA[案件ごとにAIの使い方がバラバラになる、という悩みはありませんか？スリーシェイクのSreake事業部では、AI駆動開発検証チームが次の4つに取り組んでいます。- 試す：新しいツールやモデルをまずチームで触って、案件で使えるように会社の承認まで通す- 検証する：人や案件でやり方が分かれる話は、各自で書いて持ち寄る- 運用する：レビューを通ったものだけをPlaybookに載せて、案件にそのまま持ち込めるようにする- 共有する：隔週30分の共有会を開いて、チーム外のメンバーも発表する皆さんのチームで「AI駆動開発」を進めるヒントになれば嬉しいです！]]></content:encoded>
             <author>Amine Ilidrissi</author>
-        </item>
-        <item>
-            <title><![CDATA[スリーシェイクと歩んだ4年間]]></title>
-            <link>https://speakerdeck.com/bells17/suri-sheiku-to-ayunda-4-nenkan</link>
-            <guid isPermaLink="false">https://speakerdeck.com/bells17/suri-sheiku-to-ayunda-4-nenkan</guid>
-            <pubDate>Wed, 09 Dec 2026 05:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[Developers Boost 2026 前夜祭LT会 〜わたしの価値のブースター〜 のLT資料ですhttps://replus.connpass.com/event/411617/]]></content:encoded>
-            <author>bells17</author>
-        </item>
-        <item>
-            <title><![CDATA[初回商談の準備を、生成AIで営業チームの「型」に]]></title>
-            <link>https://sreake.com/blog/generative-ai-sales-playbook/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/generative-ai-sales-playbook/</guid>
-            <pubDate>Wed, 09 Dec 2026 04:02:49 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに Sreake事業部の営業を担当している坪井です。前回は、商談後のエグゼクティブサマリー作成にClaudeを使っている話をご紹介しました。その記事の最後で、初回商談前の仮説づくりにも同じやり方を流用していると触れ […]The post 初回商談の準備を、生成AIで営業チームの「型」に first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[GoだけでIME切り替えCLIを再発明した]]></title>
-            <link>https://rin2yh.com/post/im-alter-purego-k7m4q2v9x6n3rt/</link>
-            <guid isPermaLink="false">https://rin2yh.com/post/im-alter-purego-k7m4q2v9x6n3rt/</guid>
-            <pubDate>Wed, 09 Dec 2026 01:33:00 GMT</pubDate>
-            <author>Rinrin</author>
         </item>
     </channel>
 </rss>
