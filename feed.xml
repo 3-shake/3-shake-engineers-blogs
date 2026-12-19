@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Fri, 18 Dec 2026 22:31:02 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 11:34:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,22 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[PowerShell のキーバインドを Bash (Emacs) 風にする]]></title>
+            <link>https://blog.1q77.com/2026/12/powershell-emacs-keybinding/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/powershell-emacs-keybinding/</guid>
+            <pubDate>Sat, 19 Dec 2026 11:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[普段は mac や Linux の Bash / Zsh を使っていて、たまに Windows の PowerShell を触るとCtrl-A で行頭に行けない、Ctrl-K で行末まで消せない、Ctrl-W で単語を消せない、と指が混乱します。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[SwitchBot の一部デバイスは BLE で認証なしに操作できた]]></title>
+            <link>https://blog.1q77.com/2026/12/sbot-ble/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/sbot-ble/</guid>
+            <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[X でこのポストを見て驚きました。外では書いてなかったんだけど、SwitchBotは電波届けば認証なしでデータとれるしオンオフもできるような作りの機種があるのでこのような利用は全くもっておすすめできません。いますぐ外そう。なお、家が燃えても私を疑わないでください https://t.co/0aUkS5Iu5q pic.twitter.com/CYkSmCVuDh— もつなべおじさん (@hasegaw) December 13, 2026SwitchBot のデバイスの一部は Bluetooth (BLE) 経由だと認証なしで操作できてしまうらしい。本当なのか自分の家にあるデバイスで試してみたくなったので、Claude (Claude Code) にお願いして確認用のツールを作ってもらいました。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
         <item>
             <title><![CDATA[Kubernetes 1.38のDynamic Podsを試す：実行中のPodにコンテナを出し入れする]]></title>
             <link>https://zenn.dev/hyeonjae/articles/k8s-dynamic-pods-hands-on-ja</link>
@@ -252,22 +268,6 @@
             <guid isPermaLink="false">https://rin2yh.com/post/im-alter-purego-k7m4q2v9x6n3rt/</guid>
             <pubDate>Wed, 09 Dec 2026 01:33:00 GMT</pubDate>
             <author>Rinrin</author>
-        </item>
-        <item>
-            <title><![CDATA[RustでCausal Attentionを実装する]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/09/093506</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/09/093506</guid>
-            <pubDate>Wed, 09 Dec 2026 00:35:06 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 「よく眠る」を「よく」と「眠る」に分け、次の語を当てるモデルを学習させるとします。「よく」を読んだ時点で予測したいのは「眠る」です。学習用の文には答えも書いてあります。先頭の出力を計算するときに「眠る」を先に読んでいないことを、どうやって確かめましょうか。 Rustの例では、Attentionが情報を集める計算だけを2つの位置で試します。後ろの入力を書き換えても、先頭で集めた情報は変わらないはずです。 各位置からどれだけ情報を集めるか モデルが文章を処理する単位をトークンと呼びます。Attentionは各トークンの値を、位置ごとに異なる割合で混ぜます。Causal Attention…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[AI活用のベストプラクティスは半年で死ぬ]]></title>
-            <link>https://zenn.dev/kamos/articles/ai_best_practices_die_in_six_months</link>
-            <guid isPermaLink="false">https://zenn.dev/kamos/articles/ai_best_practices_die_in_six_months</guid>
-            <pubDate>Tue, 08 Dec 2026 15:00:07 GMT</pubDate>
-            <content:encoded><![CDATA[積み上げたAI活用のやり方がモデルの進化であっさり足枷になることがある。 この記事は 3-shake Advent Calendar 2026 シリーズ2 の9日目の記事です。 12/4 にセーフィー・ハコベル・3-shake 共催のイベントで「AI活用のベストプラクティスは半年で死ぬ」というタイトルで登壇しました。この記事ではそのとき話した内容を文章にしています。 2022年ごろ、我々はtabキーを押してプログラミングをしていた。灰色の候補が良ければtab、違えば打ち続ける。補完が見ているのはカーソルの周りと開いているファイルくらいなので、人間が材料を置いてやる必要があった。 当時のベ...]]></content:encoded>
-            <author>Makoto Kamono</author>
         </item>
     </channel>
 </rss>
