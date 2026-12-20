@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Sun, 20 Dec 2026 11:34:02 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 22:31:22 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -151,11 +151,11 @@
             <author>Sreake</author>
         </item>
         <item>
-            <title><![CDATA[セキュリティ週間まとめ (2026-12-14〜12-20)]]></title>
+            <title><![CDATA[セキュリティ週間まとめ (2026-12-14〜12-20): Cisco ASA・IIS2Bleed など KEV に 37 件、Redis と 1Password の侵害、国内で停止と大規模漏えいが続くほか]]></title>
             <link>https://blog.1q77.com/2026/12/security-weekly-2026-12-20/</link>
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/security-weekly-2026-12-20/</guid>
             <pubDate>Tue, 15 Dec 2026 10:59:00 GMT</pubDate>
-            <content:encoded><![CDATA[対象期間: 2026-12-14（月）〜 2026-12-20（日）（日本時間）この記事は週の間、毎日追記しています。12/21（月）に 1 週間分をまとめ直して完成版にします。]]></content:encoded>
+            <content:encoded><![CDATA[対象期間: 2026-12-14（月）〜 2026-12-20（日）（日本時間）掲載の基準は次のとおりです。ベンダーや公的機関（JPCERT/CC、IPA、CISA、NIST など）の一次情報、被害を受けた組織自身の公表を基本にしています。報道記事は、一次情報で裏付けが取れるものか、信頼できる媒体が独自に確認したものだけを使っています。噂や未確認の主張は載せません（触れる場合は未確認と明記します）。日付は日本時間に換算した公表日です。米国時間の発表は、日本では翌日扱いになることが多いです。今週のポイントKEV への追加が 1 週間で 37 件。 CISA は米国時間 12/15〜18 の 4 日間で、vCenter と ONLYOFFICE（2 件）、Cisco ASA / FTD（CVSS 10.0）・IIS2Bleed・FortiWeb・SAP NetWeaver などを含む過去最多の 22 件、Barracuda ESG・Drupal・PingAM（3 件）、Mitel MiCollab と cPanel 向けの Acronis Backup プラグイン（10 件）を KEV に追加しました。Cisco の脆弱性は 9 月に修正版が出ていたのに、悪用されていたことは 12/16 まで公表されませんでした。FortiWeb では、パッチを当てても攻撃者が作った管理者アカウントが残ります。修正版になっているかの確認に加えて、侵害の痕跡を調べる必要がある週でした。開発環境を入り口にした侵害が相次ぐ。 Redis はエンジニアの GitHub アカウントを乗っ取られ、CI のシークレットを狙うワークフローを push されたうえ、顧客のデータベースのバックアップも盗まれて APT の署名鍵を入れ替えました。1Password は、偽の採用面接で開発者の私用 PC にマルウェアを入れられたことから GitHub のトークンを盗まれ、不正なコードが本番に配備されていました。ほかにも、Vite の開発サーバーで AI コーディングツールの認証情報を盗むバックドア、Mailbird の公式インストーラーへのマルウェアの混入、GitLab が同梱する ExifTool の脆弱性がありました（「Redis と 1Password の侵害」の節）。国内ではサービスの停止と大規模な漏えいが続く。 GMO インターネットのレンタルサーバー（お名前.com レンタルサーバー、ConoHa WING）、Wantedly、SBI ネオバンキングシステムが提供する 13 の金融機関の銀行アプリ、CTC の StageCrew、カバヤ食品の基幹システムが不正アクセスで止まりました。漏えいの公表は、ノジマ（最大約 1,848 万件）、ヨドバシカメラ（約 1,043 万件）、ゴールドウイン（最大約 744 万件）、majica（約 75 万人）、コナミなどです。バロー HD、ヨドバシカメラ、ゴールドウイン、SBI ネオバンキングシステムのように、委託先や外部と連携するシステムが入り口になった例が目立ちます（「国内サービスの停止」の節）。Microsoft のサーバー製品への攻撃が続く。 前週に修正された .NET Framework の NemesIIS を悪用された被害が、トレンドマイクロのパートナーポータル、Etherscan、千葉県立保健医療大学などで公表されました。米司法省のシステムも NemesIIS で侵入されたと報じられています。12 月の月例更新で直った IIS2Bleed も、12/16 に悪用が確認されました。悪用はまだでも急いで直したいもの。 Node.js 26 の JSON.parse() のメモリ破壊、Oracle Database の認証前 RCE（Oracle24Shell）、PHP の mod_php の 2 件、Linux カーネルの権限昇格（Dirty Wrap）、VMware ESX / Workstation / Fusion の VM からの脱出（VMSA-2026-0012）など、影響の大きい修正が重なりました。年末年始と証明書の失効に備える。 NCO と IPA は、休みに入る前に、外部に公開しているシステムの扱い（間に合わなければ一時的に止めることも選択肢）や委託先を含む連絡体制を確認するよう求めています。SECOM が発行した証明書は 12/19 に大半が失効し、JPRS の一部は 12/22（火） と 12/26（土）に失効します（「SECOM 由来の証明書の失効」の節）。Akira ランサムウェアのインフラの摘発（日本の警察庁も参加）も公表されました。⚠️ 対応を確認したいもの上から順に急ぎます。米連邦機関の対応期限は CISA の KEV のもので、多くは報道によります。日本の組織にも目安になります。]]></content:encoded>
             <author>yteraoka</author>
         </item>
         <item>
