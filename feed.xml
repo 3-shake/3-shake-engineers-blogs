@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Mon, 21 Dec 2026 04:15:15 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 04:34:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -63,7 +63,7 @@
             <author>nwiizo</author>
         </item>
         <item>
-            <title><![CDATA[DPoP は何を守るのか]]></title>
+            <title><![CDATA[OAuth の DPoP は何を守るのか]]></title>
             <link>https://blog.1q77.com/2026/12/oauth-dpop/</link>
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/oauth-dpop/</guid>
             <pubDate>Sun, 20 Dec 2026 03:00:00 GMT</pubDate>
