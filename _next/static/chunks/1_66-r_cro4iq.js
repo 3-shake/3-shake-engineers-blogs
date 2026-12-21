@@ -1,4 +1,4 @@
 __turbopack_load_page_chunks__("/members/[id]", [
-  "static/chunks/24n6o8kk6jmmu.js",
+  "static/chunks/3sj9mc5ucwrb-.js",
   "static/chunks/turbopack-2u1d16houkiyo.js"
 ])
