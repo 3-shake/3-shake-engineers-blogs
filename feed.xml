@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Mon, 21 Dec 2026 11:34:11 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 22:31:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[セキュリティ週間まとめ (2026-12-21〜12-27)]]></title>
+            <link>https://blog.1q77.com/2026/12/security-weekly-2026-12-27/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/security-weekly-2026-12-27/</guid>
+            <pubDate>Mon, 21 Dec 2026 19:31:00 GMT</pubDate>
+            <content:encoded><![CDATA[対象期間: 2026-12-21（月）〜 2026-12-27（日）（日本時間）この記事は週の間、毎日追記しています。12/28（月）に 1 週間分をまとめ直して完成版にします。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
         <item>
             <title><![CDATA[Ray Tune と GKE で「並列ハイパーパラメータチューニング」をやってみよう]]></title>
             <link>https://sreake.com/blog/ray-tune-gke-hyperparameter-tuning/</link>
@@ -261,14 +269,6 @@
             <pubDate>Sun, 13 Dec 2026 17:28:01 GMT</pubDate>
             <content:encoded><![CDATA[Cloud SQLでは[外部レプリカの作成方法]( /postgres/replication/configure-external-replica)が紹介されていますが、なかなか利用する機会がありません。 ところで私は自宅でKubernetesクラスタを飼っており、そこでCloudNativePG(CPNG)というPostgreSQL DBaaSツールをホストしています。 なのでこの記事ではCloud SQL for PostgreSQLの外部レプリカを自宅のCNPGを宛先にした構成をためします。 概要としてアーキテクチャとデータの流れの概要を紹介します。 今回はCloud SQLをp...]]></content:encoded>
             <author>NAKADATE Naoki</author>
-        </item>
-        <item>
-            <title><![CDATA[Lookerの署名付き埋め込み機能について知り隊!]]></title>
-            <link>https://zenn.dev/nedoko_dok0dko/articles/adaf63a93f7fc8</link>
-            <guid isPermaLink="false">https://zenn.dev/nedoko_dok0dko/articles/adaf63a93f7fc8</guid>
-            <pubDate>Sun, 13 Dec 2026 07:56:11 GMT</pubDate>
-            <content:encoded><![CDATA[※3-shake Advent Calendar 2026の13日目のエントリー記事です。 皆さんこんにちは、気がつけばこれが1年ぶりの投稿となっておりました。ﾅﾝﾃｺｯﾀｲ。 元気です。元気にしています。 「便りがないのは元気な証拠」というやつです。はい、間違いないです。 ということで、毎年恒例のアドベントカレンダーとなります！ 今年も様々な技術に触れてきました。体感的にはデータエンジニア領域加えインフラ領域での学びも多かったです。 「今回のアドカレはインフラ周りとかになりそうかな…」とかちょっと考えていたのですが、「いや、今年は自分でしょ」と流星の如くやってきた技術がいました。 そう...]]></content:encoded>
-            <author>seno</author>
         </item>
     </channel>
 </rss>
