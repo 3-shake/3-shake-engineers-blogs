@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Mon, 21 Dec 2026 22:31:10 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 11:34:31 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,30 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[技術ブログを「書いてみようかな」と思うために、私が意識していること]]></title>
+            <link>https://zenn.dev/mossan06/articles/mossann-blog-motivate</link>
+            <guid isPermaLink="false">https://zenn.dev/mossan06/articles/mossann-blog-motivate</guid>
+            <pubDate>Tue, 22 Dec 2026 04:00:05 GMT</pubDate>
+            <content:encoded><![CDATA[この記事は、3-shake Advent Calendar 2026 シリーズ2の22日目の記事です。 おはこんばんちは(挨拶) もっさん(@_mossann_t)です。 技術ブログを書いてみたい。でも、「こんなことを書いてもいいのかな」「すでに誰かが書いているしな」と考えて、手が止まってしまうことはありませんか？ 私はめっちゃあります。 そんなとき、私が「やっぱり書いてみようかな」と思うために、普段から意識していることがあります。この記事では、その考え方をいくつか紹介します。 私は自分が書いたブログを、自分の業務を助ける手順書として活用しています。 日々の業務の中には、調べてやってみた...]]></content:encoded>
+            <author>もっさん</author>
+        </item>
+        <item>
+            <title><![CDATA[AWS Credential Daemon は何を守り、どう使うのか]]></title>
+            <link>https://blog.1q77.com/2026/12/aws-credential-daemon/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/aws-credential-daemon/</guid>
+            <pubDate>Tue, 22 Dec 2026 03:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[AWS Credential Daemon (credsd) は、開発者のマシンで動き、AWS などの認証情報を預かる常駐プロセスです。2026 年 12 月にプレビューとして発表されました。どのようなソフトウェアで、どう使うことが想定されているのかを調べました。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[UPDATE の再送で二重に加算される理由]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/22/113707</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/22/113707</guid>
+            <pubDate>Tue, 22 Dec 2026 02:37:07 GMT</pubDate>
+            <content:encoded><![CDATA[初期値が 0 のカウンターを 1 増やします。Rust 側ではタイムアウトしました。ロックが外れるのを待ち、同じ SQL をもう一度送ります。今度は成功です。 成功の応答を受け取ったのは 1 回ですが、MySQL に残った値は 2 でした。 最初の更新はどこまで進んでいたのでしょうか。再送する直前に、別の接続からカウンターを読んでみました。 MySQL が UPDATE を受け取るまで待つ MySQL 8.4.13 に直接つなぎ、SQLx 0.9.1 のプールを 1 本に絞りました。 github.com プールの外に観測用の接続を 1 本用意し、SELECT ... FOR UPDATE で…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[セキュリティ週間まとめ (2026-12-21〜12-27)]]></title>
             <link>https://blog.1q77.com/2026/12/security-weekly-2026-12-27/</link>
@@ -195,7 +219,7 @@
             <link>https://blog.1q77.com/2026/12/security-weekly-2026-12-20/</link>
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/security-weekly-2026-12-20/</guid>
             <pubDate>Tue, 15 Dec 2026 10:59:00 GMT</pubDate>
-            <content:encoded><![CDATA[対象期間: 2026-12-14（月）〜 2026-12-20（日）（日本時間）掲載の基準は次のとおりです。ベンダーや公的機関（JPCERT/CC、IPA、CISA、NIST など）の一次情報、被害を受けた組織自身の公表を基本にしています。報道記事は、一次情報で裏付けが取れるものか、信頼できる媒体が独自に確認したものだけを使っています。噂や未確認の主張は載せません（触れる場合は未確認と明記します）。日付は日本時間に換算した公表日です。米国時間の発表は、日本では翌日扱いになることが多いです。今週のポイントKEV への追加が 1 週間で 37 件。 CISA は米国時間 12/15〜18 の 4 日間で、vCenter と ONLYOFFICE（2 件）、Cisco ASA / FTD（CVSS 10.0）・IIS2Bleed・FortiWeb・SAP NetWeaver などを含む過去最多の 22 件、Barracuda ESG・Drupal・PingAM（3 件）、Mitel MiCollab と cPanel 向けの Acronis Backup プラグイン（10 件）を KEV に追加しました。Cisco の脆弱性は 9 月に修正版が出ていたのに、悪用されていたことは 12/16 まで公表されませんでした。FortiWeb では、パッチを当てても攻撃者が作った管理者アカウントが残ります。修正版になっているかの確認に加えて、侵害の痕跡を調べる必要がある週でした。開発環境を入り口にした侵害が相次ぐ。 Redis はエンジニアの GitHub アカウントを乗っ取られ、CI のシークレットを狙うワークフローを push されたうえ、顧客のデータベースのバックアップも盗まれて APT の署名鍵を入れ替えました。1Password は、偽の採用面接で開発者の私用 PC にマルウェアを入れられたことから GitHub のトークンを盗まれ、不正なコードが本番に配備されていました。ほかにも、Vite の開発サーバーで AI コーディングツールの認証情報を盗むバックドア、Mailbird の公式インストーラーへのマルウェアの混入、GitLab が同梱する ExifTool の脆弱性がありました（「Redis と 1Password の侵害」の節）。国内ではサービスの停止と大規模な漏えいが続く。 GMO インターネットのレンタルサーバー（お名前.com レンタルサーバー、ConoHa WING）、Wantedly、SBI ネオバンキングシステムが提供する 13 の金融機関の銀行アプリ、CTC の StageCrew、カバヤ食品の基幹システムが不正アクセスで止まりました。漏えいの公表は、ノジマ（最大約 1,848 万件）、ヨドバシカメラ（約 1,043 万件）、ゴールドウイン（最大約 744 万件）、majica（約 75 万人）、コナミなどです。バロー HD、ヨドバシカメラ、ゴールドウイン、SBI ネオバンキングシステムのように、委託先や外部と連携するシステムが入り口になった例が目立ちます（「国内サービスの停止」の節）。Microsoft のサーバー製品への攻撃が続く。 前週に修正された .NET Framework の NemesIIS を悪用された被害が、トレンドマイクロのパートナーポータル、Etherscan、千葉県立保健医療大学などで公表されました。米司法省のシステムも NemesIIS で侵入されたと報じられています。12 月の月例更新で直った IIS2Bleed も、12/16 に悪用が確認されました。悪用はまだでも急いで直したいもの。 Node.js 26 の JSON.parse() のメモリ破壊、Oracle Database の認証前 RCE（Oracle24Shell）、PHP の mod_php の 2 件、Linux カーネルの権限昇格（Dirty Wrap）、VMware ESX / Workstation / Fusion の VM からの脱出（VMSA-2026-0012）など、影響の大きい修正が重なりました。年末年始と証明書の失効に備える。 NCO と IPA は、休みに入る前に、外部に公開しているシステムの扱い（間に合わなければ一時的に止めることも選択肢）や委託先を含む連絡体制を確認するよう求めています。SECOM が発行した証明書は 12/19 に大半が失効し、JPRS の一部は 12/22（火） と 12/26（土）に失効します（「SECOM 由来の証明書の失効」の節）。Akira ランサムウェアのインフラの摘発（日本の警察庁も参加）も公表されました。⚠️ 対応を確認したいもの上から順に急ぎます。米連邦機関の対応期限は CISA の KEV のもので、多くは報道によります。日本の組織にも目安になります。]]></content:encoded>
+            <content:encoded><![CDATA[対象期間: 2026-12-14（月）〜 2026-12-20（日）（日本時間）掲載の基準は次のとおりです。ベンダーや公的機関（JPCERT/CC、IPA、CISA、NIST など）の一次情報、被害を受けた組織自身の公表を基本にしています。報道記事は、一次情報で裏付けが取れるものか、信頼できる媒体が独自に確認したものだけを使っています。噂や未確認の主張は載せません（触れる場合は未確認と明記します）。日付は日本時間に換算した公表日です。米国時間の発表は、日本では翌日扱いになることが多いです。今週のポイントKEV への追加が 1 週間で 37 件。 CISA は米国時間 12/15〜18 の 4 日間で、vCenter と ONLYOFFICE（2 件）、Cisco ASA / FTD（CVSS 10.0）・IIS2Bleed・FortiWeb・SAP NetWeaver などを含む過去最多の 22 件、Barracuda ESG・Drupal・PingAM（3 件）、Mitel MiCollab と cPanel 向けの Acronis Backup プラグイン（10 件）を KEV に追加しました。Cisco の脆弱性は 9 月に修正版が出ていたのに、悪用されていたことは 12/16 まで公表されませんでした。FortiWeb では、パッチを当てても攻撃者が作った管理者アカウントが残ります。修正版になっているかの確認に加えて、侵害の痕跡を調べる必要がある週でした。開発環境を入り口にした侵害が相次ぐ。 Redis はエンジニアの GitHub アカウントを乗っ取られ、CI のシークレットを狙うワークフローを push されたうえ、顧客のデータベースのバックアップも盗まれて APT の署名鍵を入れ替えました。1Password は、偽の採用面接で開発者の私用 PC にマルウェアを入れられたことから GitHub のトークンを盗まれ、不正なコードが本番に配備されていました。ほかにも、Vite の開発サーバーで AI コーディングツールの認証情報を盗むバックドア、Mailbird の公式インストーラーへのマルウェアの混入、GitLab が同梱する ExifTool の脆弱性がありました（「Redis と 1Password の侵害」の節）。国内ではサービスの停止と大規模な漏えいが続く。 GMO インターネットのレンタルサーバー（お名前.com レンタルサーバー、ConoHa WING）、Wantedly、SBI ネオバンキングシステムが提供する 13 の金融機関の銀行アプリ、CTC の StageCrew、カバヤ食品の基幹システムが不正アクセスで止まりました。漏えいの公表は、ノジマ（最大約 1,848 万件）、ヨドバシカメラ（約 1,043 万件）、ゴールドウイン（最大約 744 万件）、majica（約 75 万人）、コナミなどです。バロー HD、ヨドバシカメラ、ゴールドウイン、SBI ネオバンキングシステムのように、委託先や外部と連携するシステムが入り口になった例が目立ちます（「国内サービスの停止」の節）。Microsoft のサーバー製品への攻撃が続く。 前週に修正された .NET Framework の NemesIIS を悪用された被害が、トレンドマイクロのパートナーポータル、Etherscan、千葉県立保健医療大学などで公表されました。米司法省のシステムも NemesIIS で侵入されたと報じられています。12 月の月例更新で直った IIS2Bleed も、12/16 に悪用が確認されました。悪用はまだでも急いで直したいもの。 Node.js 26 の JSON.parse() のメモリ破壊、Oracle Database の認証前 RCE（Oracle24Shell）、PHP の mod_php の 2 件、Linux カーネルの権限昇格（Dirty Wrap）、VMware ESX / Workstation / Fusion の VM からの脱出（VMSA-2026-0012）など、影響の大きい修正が重なりました。年末年始と証明書の失効に備える。 NCO と IPA は、休みに入る前に、外部に公開しているシステムの扱い（間に合わなければ一時的に止めることも選択肢）や委託先を含む連絡体制を確認するよう求めています。SECOM が発行した証明書は 12/19 に大半が失効し、JPRS の一部は 12/22（火） と 12/26（土）に失効します（「SECOM 由来の証明書の失効」の節）。Akira ランサムウェアのインフラの摘発（日本の警察庁も参加）も公表されました。⚠️ 対応を確認したいもの上から順に急ぎます。米連邦機関の対応期限は CISA の KEV のものです。日本の組織にも目安になります。]]></content:encoded>
             <author>yteraoka</author>
         </item>
         <item>
@@ -245,30 +269,6 @@
             <pubDate>Mon, 14 Dec 2026 01:22:33 GMT</pubDate>
             <content:encoded><![CDATA[はじめに 今回は、Mac mini M4のローカル環境にNVIDIA NemoClaw（以下「NemoClaw」）を導入し、NVIDIA OpenShell sandbox上でOpenClawを動かすところまで試します。 […]The post Mac mini M4でNVIDIA NemoClawをローカル導入する（OpenClawからNVIDIA Nemotron 3 Ultra 550Bを使ってみる） first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
             <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[Rustで拡散モデルの逆計算を確かめる]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/14/100012</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/14/100012</guid>
-            <pubDate>Mon, 14 Dec 2026 01:00:12 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに ノイズを取り除く関数の最後に、わざわざ新しいノイズを足す行があります。 mean + variance.sqrt() * z この行の z を−1から1に変えても、返ってきた画素の値はどちらも0.3でした。試しに足し算の部分を削っても、元の画素に戻るテストは通ります。 では、どんなテストを書けば、この1行の違いが分かるでしょうか。 拡散モデルの1つ、DDPM（Denoising Diffusion Probabilistic Models）はノイズから少しずつ画像を作ります。今回は答え合わせができるように、値が0.3の画素を1つ用意し、自分でノイズを混ぜてから逆向きに1段だけ進めます…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[セキュリティ週間まとめ (2026-12-07〜12-13): Exchange・.NET・IIS のゼロデイ、HashiCorp の侵害、SECOM 証明書の一斉失効ほか]]></title>
-            <link>https://blog.1q77.com/2026/12/security-weekly-2026-12-13/</link>
-            <guid isPermaLink="false">https://blog.1q77.com/2026/12/security-weekly-2026-12-13/</guid>
-            <pubDate>Sun, 13 Dec 2026 21:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[対象期間: 2026-12-07（月）〜 2026-12-13（日）（日本時間）掲載の基準は次のとおりです。ベンダーや公的機関（JPCERT/CC、IPA、CISA、NIST など）の一次情報、被害を受けた組織自身の公表を基本にしています。報道記事は、一次情報で裏付けが取れるものか、信頼できる媒体が独自に確認したものだけを使っています。噂や未確認の主張は載せません（触れる場合は未確認と明記します）。日付は日本時間に換算した公表日です。米国時間の発表は、日本では翌日扱いになることが多いです。今週のポイントMicrosoft のサーバー製品が集中して狙われた週。 修正プログラムの無い Exchange OWA のゼロデイ（CVE-2026-145693）で始まり、月例更新で直った .NET Framework の「NemesIIS」（CVE-2026-142748）は公開の翌日から大規模に悪用されました。その調査中に見つかった IIS のゼロデイ（CVE-2026-105519）には定例外の更新が出ています。更新するだけでは済まず、盗まれた machineKey の入れ替えまで必要になる点が厄介です（下の「Microsoft のサーバー製品への攻撃」の節を参照）。ネットワーク機器の悪用も止まらない。 FortiManager / FortiAnalyzer、F5 BIG-IP APM、Cisco Secure Email Gateway、PAN-OS で悪用が確認され、CISA は米国時間 12/7〜12/11 の毎日、KEV に追加しました。ランサムウェアの作業サーバーからは、侵害された FortiGate 238 台の情報も見つかっています。開発基盤とサプライチェーン。 HashiCorp の CI と HCP Terraform の侵害、GitHub の 5 月の侵害の続報、PyPI の pyxcp と zotero-mcp-server、WordPress の ExtendThemes、Vite の開発サーバーと、開発者が使う仕組みを狙った事案が相次ぎました。署名や provenance が付いていても、リリース経路ごと乗っ取られれば防げない例も出ています。国内の TLS 証明書に期限付きの差し替え。 SECOM のシリアル番号生成の不備で、JPRS・SECOM Passport・大学の UPKI などで発行された有効な証明書約 14.3 万件が 12/19 までに失効 する予定です。鍵の漏えいではありませんが、差し替えないとサイトに接続できなくなります。国内は SaaS 経由の漏えいと大規模な停止。 applog、eventos、チャットボット、メール配信の MMDS（DKIM の秘密鍵も漏えいのおそれ）など、1 つのサービスへの侵入が多数の利用企業に波及しました。週の後半には、サントリーの出荷停止や ANA の会員サービス停止など、事業に直接響く影響も出ています。⚠️ 対応を確認したいもの⚠️ SECOM が発行した TLS / S/MIME 証明書（JPRS、SECOM Passport for Web OV / SR3.0、NII UPKI など）: 2026-11-05 19:57（JST。S/MIME は 22:00）より前に発行されたものは 12/19（土）までに失効 する予定です。それまでに再発行して入れ替えます。ACME で自動更新している場合も、鍵ペアを変えて強制的に更新しないと入れ替わりません。UPKI で期限までに難しい場合は 12/15 12:00 までに NII へ連絡します。⚠️ Exchange Server（オンプレミス）: OWA のゼロデイ CVE-2026-145693 にはまだ修正プログラムがありません。EM サービスによる緩和策が入っているか（MitigationsBlocked に M2.1.0 が入っていないか）を すぐに 確認し、入っていなければ EOMT を実行します。12 月のセキュリティ更新（Exchange の RCE 2 件を修正）も適用します。⚠️ Windows Server / IIS / .NET Framework: 12 月の月例更新（NemesIIS を修正）と、12/11 の定例外の更新（IIS の CVE-2026-105519 を修正）の 両方を すぐに適用して再起動します。定例外の更新には NemesIIS の修正は含まれません。インターネットに公開している IIS は侵害の痕跡を調べ、否定できなければ machineKey と設定ファイル内のシークレットを入れ替えます。サポートの切れた Windows Server は、ESU などサポートされる構成に移すか、それができなければネットワークのアクセス制限や WAF で守ります（Huntress はインターネットから切り離すよう勧めています）。⚠️ FortiManager / FortiAnalyzer / FortiGate: FortiManager / FortiAnalyzer は 7.6.9 / 8.0.3 へ更新し、管理画面へのアクセスを制限します。FortiGate は、管理者アカウント「forticloud-sync」や不審な Automation Stitch が無いか点検します。⚠️ F5 BIG-IP APM、Cisco Secure Email Gateway、PAN-OS（SAML 認証）、Citrix NetScaler: いずれも更新を急ぎます。前の 3 つは悪用が確認されています。Cisco は侵害されていた場合、アプライアンスの再構築が必要です。⚠️ Vite: 開発サーバーをネットワークに公開している場合は、修正版へ更新し、公開をやめます。公開していた環境では認証情報のローテーションを検討します。⚠️ HashiCorp 製品 / HCP Terraform: lockfile で依存を固定し、自動アップグレードを当面止めます。HCP Terraform の利用者は、HashiCorp からの通知の有無と監査ログを確認し、ワークスペースに置いた認証情報をすぐローテーションできるよう棚卸ししておきます。⚠️ GitHub: Nx Console 18.95.0 を入れたことがある端末は 18.100.0 以上に更新し、認証情報をローテーションします。GHES は 5 月に案内された署名鍵の差し替えが済んでいるか確認します。⚠️ Python パッケージ: pyxcp 0.31.1、zotero-mcp-server 0.18.1 が入っていないか確認し、入っていた環境は作り直して認証情報をローテーションします。⚠️ WordPress: ExtendThemes のプラグイン（Kubio、Colibri など）を使っている場合は、不審な管理者アカウントと mu-plugins を確認し、Kubio を 2.9.5.1 以上に更新します。⚠️ Apereo CAS: CVE の付いていない SpEL インジェクションが悪用されています。7.3.8.3 以上になっているかバージョンを直接確認します。⚠️ Mixpanel: API の認証情報を再発行し、連携先を更新します。⚠️ Ledger: Bitcoin アプリ 2.6.0 より前で Taproot（bc1p）から送金したことがあるアカウントは、更新してから資金を移します。⚠️ 国内 SaaS の利用企業: applog に連携用の認証情報を登録していた場合は、連携先で無効化・再発行します。MMDS で DKIM を設定していた場合は、案内に従って DKIM のレコードを削除・再設定します。Ivanti IT Service Management: 最高深刻度の CVE-2026-126124 を直す 2026.3.1.3 などへ更新します。悪用が確認された脆弱性日付（JST）					製品					CVE					概要			12/7					Exchange Server（OWA）					CVE-2026-145693					OWA の XSS。修正プログラムは無く緩和策のみ			12/10					.NET Framework（ASP.NET）					CVE-2026-142748					「NemesIIS」。認証なしのリモートコード実行			12/10					FortiManager / FortiAnalyzer					CVE-2026-147577					管理 GUI の認証バイパス			12/10					F5 BIG-IP APM					CVE-2026-145717					VDI プロファイル構成時の認証なしコード実行			12/10					F5 AI Guardrails / Red Team					CVE-2026-144435					SSRF（管理者権限と既定外の設定が必要）			12/10					Cisco Secure Email Gateway					CVE-2026-131530					Anti-Spam エンジンのコードインジェクション			12/10					Linux カーネル					CVE-2026-52910					BPF reuseport の use-after-free			12/10					WhatsApp for Android					CVE-2026-23871					IP アドレスの漏えい			12/11					Windows IIS					CVE-2026-105519					アクセス制限の回避。定例外の更新で修正			12/11					PAN-OS					CVE-2026-0342					SAML 応答の処理による DoS など			12/11					JetBrains TeamCity On-Premises					CVE-2026-136858					ビルドエージェントの認可バイパス			12/12					Vite					CVE-2026-140097					公開した開発サーバーでのファイル読み取り・コード実行			KEV の追加日は米国時間で、Exchange が 12/7、.NET Framework・F5 の 2 件・Cisco・Linux カーネル・WhatsApp が 12/9、IIS・FortiManager・PAN-OS・TeamCity が 12/10、Vite が 12/11 です。表のほかに、CVE の付いていない Apereo CAS の SpEL インジェクション（12/8 公表）も悪用されています。]]></content:encoded>
-            <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[Cloud SQL for PostgreSQL と自宅の CloudNativePG でクラスタリングする]]></title>
-            <link>https://zenn.dev/nnaka2992/articles/cloud-sql-cnpg-clustering</link>
-            <guid isPermaLink="false">https://zenn.dev/nnaka2992/articles/cloud-sql-cnpg-clustering</guid>
-            <pubDate>Sun, 13 Dec 2026 17:28:01 GMT</pubDate>
-            <content:encoded><![CDATA[Cloud SQLでは[外部レプリカの作成方法]( /postgres/replication/configure-external-replica)が紹介されていますが、なかなか利用する機会がありません。 ところで私は自宅でKubernetesクラスタを飼っており、そこでCloudNativePG(CPNG)というPostgreSQL DBaaSツールをホストしています。 なのでこの記事ではCloud SQL for PostgreSQLの外部レプリカを自宅のCNPGを宛先にした構成をためします。 概要としてアーキテクチャとデータの流れの概要を紹介します。 今回はCloud SQLをp...]]></content:encoded>
-            <author>NAKADATE Naoki</author>
         </item>
     </channel>
 </rss>
