@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Wed, 23 Dec 2026 11:34:15 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 22:31:10 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,22 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[YubiKey で 1Password、Google、Apple のアカウントを守る]]></title>
+            <link>https://blog.1q77.com/2026/12/yubikey-account-protection/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/yubikey-account-protection/</guid>
+            <pubDate>Wed, 23 Dec 2026 13:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[AI を使った攻撃で、多くのサイトが被害を受けています。このブログのセキュリティ週間まとめでも、侵害や情報漏えいの話題が続いています。サービス側の被害は、利用者には防げません。それでも、漏れた情報や偽のログイン画面を使って自分のアカウントに入られることは、かなり防げます。そこで、特に大事なアカウントを YubiKey で守ることにしました。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[AI エージェントの身分証明 WAG は既存の仕組みと何が違うのか]]></title>
+            <link>https://blog.1q77.com/2026/12/workload-authorization-grant/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/workload-authorization-grant/</guid>
+            <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[2026 年 12 月 8 日、Anthropic が Workload Authorization Grant (WAG) への対応を発表しました。AI エージェントが外部のサービスを使うときに、「自分は誰か」を証明するための仕組みです。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
         <item>
             <title><![CDATA[Docker Sandboxes の中で docker build と Docker Compose を使う]]></title>
             <link>https://blog.1q77.com/2026/12/docker-sandboxes-build-compose/</link>
@@ -253,22 +269,6 @@
             <pubDate>Tue, 15 Dec 2026 05:28:47 GMT</pubDate>
             <content:encoded><![CDATA[はじめに 人に説明できるくらい、よくわかっている。 人に説明しているうちに、ようやく自分でもわかってきた。 そもそも、何をもって「わかる」と言えるのでしょうか。 2027年1月20日に、かんき出版から『わかるをわたす技術』という本を出します。 わかるをわたす技術 「わかったつもり」をなくし、自分の考えを相手に伝わる説明に変える思考法作者:nwiizo（ぬうぃぞう）かんき出版Amazon 自分が「わかった」と思ってから、相手が「わかりました」と言うまで。二人の間で何が起きているのかを、説明する側と聞く側の両方から考えた本です。 書き始めたころは、どうすればもっとわかりやすく伝えられるかを考えてい…]]></content:encoded>
             <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[Rustで拡散モデルのマスク処理を書く]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/15/122014</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/15/122014</guid>
-            <pubDate>Tue, 15 Dec 2026 03:20:14 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 写真の背景を描き直したあと、人物の顔が元の写真と1画素ずつ一致するかを調べます。テストは通りました。ところが今回の実装では、生成の途中でモデルに顔を見せる処理を丸ごと外しても、このテストは通ります。 画像の一部を描き直すことをインペインティング（inpainting）と呼びます。たとえば人物のすぐ後ろに影を描くなら、人物の輪郭がどこにあるのか、背景を描くときに知りたいところです。最後に元の顔を貼り戻せば、顔の画素は一致します。その輪郭を手がかりに影を描けたかどうかは、顔をいくら比べても分かりません。 今回は拡散モデルに渡す画像を用意する処理と、最後に元の画素を戻す処理をRustで書き…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[HolmesGPTでk8sのトラブルシューティングをさせてみた]]></title>
-            <link>https://sreake.com/blog/kubernetes-troubleshoot-with-holmesgpt/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/kubernetes-troubleshoot-with-holmesgpt/</guid>
-            <pubDate>Tue, 15 Dec 2026 01:44:46 GMT</pubDate>
-            <content:encoded><![CDATA[1. はじめに はじめまして。Sreake事業部にて長期インターンに参加しております、加藤です。 Kubernetes運用では、アラートが上がったあとにメトリクス・ログ・イベント・直近の変更など複数の情報を横断して原因を […]The post HolmesGPTでk8sのトラブルシューティングをさせてみた first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
         </item>
     </channel>
 </rss>
