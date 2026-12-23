@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Tue, 22 Dec 2026 22:31:02 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 11:34:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,30 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[Docker Sandboxes の中で docker build と Docker Compose を使う]]></title>
+            <link>https://blog.1q77.com/2026/12/docker-sandboxes-build-compose/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/docker-sandboxes-build-compose/</guid>
+            <pubDate>Wed, 23 Dec 2026 04:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[前回の記事では、AI エージェントを microVM の中で動かす Docker Sandboxes (sbx) の特徴と始め方を書きました。今回は、サンドボックスの中で docker build を行う方法と、Docker Compose を利用する方法です。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[Node は Ready, Pod は Pending. WordPress が動かなかった理由を時刻で追う]]></title>
+            <link>https://sreake.com/blog/investigate-why-wordpress-is-down-by-time-series/</link>
+            <guid isPermaLink="false">https://sreake.com/blog/investigate-why-wordpress-is-down-by-time-series/</guid>
+            <pubDate>Wed, 23 Dec 2026 02:24:56 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに Sreake 事業部の岸 (@cl1f4l) です。 この記事は、入社後のオンボーディング研修で遭遇した問題をローカル環境で再現しながら振り返る試みです。 研修では、Terraform で構築した Amazon […]The post Node は Ready, Pod は Pending. WordPress が動かなかった理由を時刻で追う first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
+            <author>Sreake</author>
+        </item>
+        <item>
+            <title><![CDATA[Docker Sandboxes はこれまでの Docker と何が違うのか]]></title>
+            <link>https://blog.1q77.com/2026/12/docker-sandboxes/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/docker-sandboxes/</guid>
+            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[Docker Sandboxes は、Claude Code や Codex などの AI コーディングエージェントを、専用の microVM の中で動かすためのツールです。sbx というコマンドで操作します。名前に Docker と付いていますが、docker run の延長にあるものではありません。特徴と、これまでの Docker との違い、Mac と Windows での使い方を調べました。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
         <item>
             <title><![CDATA[技術ブログを「書いてみようかな」と思うために、私が意識していること]]></title>
             <link>https://zenn.dev/mossan06/articles/mossann-blog-motivate</link>
@@ -244,30 +268,6 @@
             <guid isPermaLink="false">https://sreake.com/blog/kubernetes-troubleshoot-with-holmesgpt/</guid>
             <pubDate>Tue, 15 Dec 2026 01:44:46 GMT</pubDate>
             <content:encoded><![CDATA[1. はじめに はじめまして。Sreake事業部にて長期インターンに参加しております、加藤です。 Kubernetes運用では、アラートが上がったあとにメトリクス・ログ・イベント・直近の変更など複数の情報を横断して原因を […]The post HolmesGPTでk8sのトラブルシューティングをさせてみた first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[Gemini 4 Live は 3.8 Live の 3 倍速いのか。速さ、ツール、映像を同じ入力で比べる]]></title>
-            <link>https://zenn.dev/satohjohn/articles/gemini-4-live-vs-3-8-live-measure</link>
-            <guid isPermaLink="false">https://zenn.dev/satohjohn/articles/gemini-4-live-vs-3-8-live-measure</guid>
-            <pubDate>Mon, 14 Dec 2026 15:00:08 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は、3-shake Advent Calendar 2026 シリーズ2 の 15 日目の記事です。 2026 年 12 月 2 日に、Google が Gemini 4 Live と Gemini 4 Live Translate を発表しました。発表の記事は Introducing Gemini 4 Live and Gemini 4 Live Translate です。発表では、最初の音声が出るまでの時間が Gemini 3.8 Live の 3 倍以上速く、0.39 秒とされています。 この記事では gemini-4-live と gemini-3.8-live に同じ音...]]></content:encoded>
-            <author>SatohJohn</author>
-        </item>
-        <item>
-            <title><![CDATA[NVIDIA NeMo FrameworkでLLMをSFTする：小さなFAQデータセットで回答スタイルを調整する]]></title>
-            <link>https://sreake.com/blog/supervised-fine-tuning-llm-using-nvidia-nemo-framework/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/supervised-fine-tuning-llm-using-nvidia-nemo-framework/</guid>
-            <pubDate>Mon, 14 Dec 2026 01:22:44 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに NVIDIA NeMo Frameworkは、LLM、Speech AI、Multimodal AIなど、生成AIモデルの学習・カスタマイズ・評価・デプロイを扱うためのフレームワークです。 この記事では、その中 […]The post NVIDIA NeMo FrameworkでLLMをSFTする：小さなFAQデータセットで回答スタイルを調整する first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[Mac mini M4でNVIDIA NemoClawをローカル導入する（OpenClawからNVIDIA Nemotron 3 Ultra 550Bを使ってみる）]]></title>
-            <link>https://sreake.com/blog/introduce-nvidia-nemoclaw-on-mac-mini-m4/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/introduce-nvidia-nemoclaw-on-mac-mini-m4/</guid>
-            <pubDate>Mon, 14 Dec 2026 01:22:33 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 今回は、Mac mini M4のローカル環境にNVIDIA NemoClaw（以下「NemoClaw」）を導入し、NVIDIA OpenShell sandbox上でOpenClawを動かすところまで試します。 […]The post Mac mini M4でNVIDIA NemoClawをローカル導入する（OpenClawからNVIDIA Nemotron 3 Ultra 550Bを使ってみる） first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
             <author>Sreake</author>
         </item>
     </channel>
