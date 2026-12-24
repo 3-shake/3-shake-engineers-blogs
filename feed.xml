@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Wed, 23 Dec 2026 22:31:10 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 11:34:33 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -15,11 +15,35 @@
         </image>
         <copyright>3-shake Inc.</copyright>
         <item>
+            <title><![CDATA[Cilium に学ぶ GitHub Actions のサプライチェーン対策]]></title>
+            <link>https://blog.1q77.com/2026/12/cilium-cicd-security-lessons/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/cilium-cicd-security-lessons/</guid>
+            <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[2026 年 5 月、Cilium プロジェクトが、自分たちの CI/CD をどう守っているかを詳しく書いた記事を公開しました。Securing CI/CD for an open source project: lessons from CiliumCilium は Kubernetes のネットワークを担うソフトウェアで、カーネルに近いところで動きます。配布物に不正なコードが混ざれば、影響は広い範囲に及びます。そのプロジェクトが、設定ファイルの中身だけでなく、まだできていないこと まで公開しているのが、この記事の面白いところです。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[2026年版 私がAIエージェントと協働しながら学習する方法]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/24/133745</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/24/133745</guid>
+            <pubDate>Thu, 24 Dec 2026 04:37:45 GMT</pubDate>
+            <content:encoded><![CDATA[AIエージェントに問題を解いてもらう。解き方も説明してもらう。わからないところを質問すると、私がわかるまで付き合ってくれる。 「わかりました」と返事をして、次の仕事を頼む。 これで次からは自分で解けるか。 その前に、次からは自分で解けるようになる必要があるんでしょうか。私は次もAIエージェントに頼むつもりです。 任せた仕事を、あとでひとりでもできるように復習する。これをまじめにやると、仕事が早く片づくほど宿題が増えます。 不具合の修正なら、頼む前に手元で再現させます。起きるときと起きないときで何が違うか調べる。これ以上削ると再現しなくなるところまでコードを短くして、AIエージェントに渡す。 そ…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
+        <item>
+            <title><![CDATA[SQLx のログに残った rows_affected=0 の意味]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/24/091942</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/24/091942</guid>
+            <pubDate>Thu, 24 Dec 2026 00:19:42 GMT</pubDate>
+            <content:encoded><![CDATA[カウンターを 1 増やす UPDATE を MySQL に送りました。約 3 秒後、Rust の SQLx が遅いクエリとして次の警告を出しました。 rows_affected=0 rows_returned=0 elapsed=2.980339958s 更新した行は 0 件。そう読んで同じ SQL を送り直す前に、もう 1 行ログを読みます。 first=6117 elapsed_ms=2980 err=error communicating with database: expected to read 4 bytes, got 0 bytes at EOF expected to rea…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
+        <item>
             <title><![CDATA[YubiKey で 1Password、Google、Apple のアカウントを守る]]></title>
             <link>https://blog.1q77.com/2026/12/yubikey-account-protection/</link>
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/yubikey-account-protection/</guid>
             <pubDate>Wed, 23 Dec 2026 13:30:00 GMT</pubDate>
-            <content:encoded><![CDATA[AI を使った攻撃で、多くのサイトが被害を受けています。このブログのセキュリティ週間まとめでも、侵害や情報漏えいの話題が続いています。サービス側の被害は、利用者には防げません。それでも、漏れた情報や偽のログイン画面を使って自分のアカウントに入られることは、かなり防げます。そこで、特に大事なアカウントを YubiKey で守ることにしました。]]></content:encoded>
+            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 25 日目の記事です。AI を使った攻撃で、多くのサイトが被害を受けています。このブログのセキュリティ週間まとめでも、侵害や情報漏えいの話題が続いています。]]></content:encoded>
             <author>yteraoka</author>
         </item>
         <item>
@@ -27,7 +51,7 @@
             <link>https://blog.1q77.com/2026/12/workload-authorization-grant/</link>
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/workload-authorization-grant/</guid>
             <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[2026 年 12 月 8 日、Anthropic が Workload Authorization Grant (WAG) への対応を発表しました。AI エージェントが外部のサービスを使うときに、「自分は誰か」を証明するための仕組みです。]]></content:encoded>
+            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 24 日目の記事です。2026 年 12 月 8 日、Anthropic が Workload Authorization Grant (WAG) への対応を発表しました。AI エージェントが外部のサービスを使うときに、「自分は誰か」を証明するための仕組みです。]]></content:encoded>
             <author>yteraoka</author>
         </item>
         <item>
@@ -35,7 +59,7 @@
             <link>https://blog.1q77.com/2026/12/docker-sandboxes-build-compose/</link>
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/docker-sandboxes-build-compose/</guid>
             <pubDate>Wed, 23 Dec 2026 04:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[前回の記事では、AI エージェントを microVM の中で動かす Docker Sandboxes (sbx) の特徴と始め方を書きました。今回は、サンドボックスの中で docker build を行う方法と、Docker Compose を利用する方法です。]]></content:encoded>
+            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 18 日目の記事です。前回の記事では、AI エージェントを microVM の中で動かす Docker Sandboxes (sbx) の特徴と始め方を書きました。今回は、サンドボックスの中で docker build を行う方法と、Docker Compose を利用する方法です。]]></content:encoded>
             <author>yteraoka</author>
         </item>
         <item>
@@ -51,7 +75,7 @@
             <link>https://blog.1q77.com/2026/12/docker-sandboxes/</link>
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/docker-sandboxes/</guid>
             <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[Docker Sandboxes は、Claude Code や Codex などの AI コーディングエージェントを、専用の microVM の中で動かすためのツールです。sbx というコマンドで操作します。名前に Docker と付いていますが、docker run の延長にあるものではありません。特徴と、これまでの Docker との違い、Mac と Windows での使い方を調べました。]]></content:encoded>
+            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 17 日目の記事です。Docker Sandboxes は、Claude Code や Codex などの AI コーディングエージェントを、専用の microVM の中で動かすためのツールです。sbx というコマンドで操作します。]]></content:encoded>
             <author>yteraoka</author>
         </item>
         <item>
@@ -67,7 +91,7 @@
             <link>https://blog.1q77.com/2026/12/aws-credential-daemon/</link>
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/aws-credential-daemon/</guid>
             <pubDate>Tue, 22 Dec 2026 03:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[AWS Credential Daemon (credsd) は、開発者のマシンで動き、AWS などの認証情報を預かる常駐プロセスです。2026 年 12 月にプレビューとして発表されました。どのようなソフトウェアで、どう使うことが想定されているのかを調べました。]]></content:encoded>
+            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 23 日目の記事です。AWS Credential Daemon (credsd) は、開発者のマシンで動き、AWS などの認証情報を預かる常駐プロセスです。2026 年 12 月にプレビューとして発表されました。]]></content:encoded>
             <author>yteraoka</author>
         </item>
         <item>
@@ -139,7 +163,7 @@
             <link>https://blog.1q77.com/2026/12/oauth-dpop/</link>
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/oauth-dpop/</guid>
             <pubDate>Sun, 20 Dec 2026 03:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[X でこんなポストを見かけました。As critical infra, @github has a responsibility to add DPoP and hardware-bound tokens to gh CLI.Stolen GitHub tokens hit 1Password and Redis. AWS CLI has DPoP + PKCE; Azure CLI has device-bound brokers.Tech leaders: join me in asking GitHub to make this an urgent priority.— Ryan Wilson (@ryansdwilson) December 19, 2026要約すると次のような内容です。]]></content:encoded>
+            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 21 日目の記事です。X でこんなポストを見かけました。As critical infra, @github has a responsibility to add DPoP and hardware-bound tokens to gh CLI.Stolen GitHub tokens hit 1Password and Redis. AWS CLI has DPoP + PKCE; Azure CLI has device-bound brokers.Tech leaders: join me in asking GitHub to make this an urgent priority.— Ryan Wilson (@ryansdwilson) December 19, 2026]]></content:encoded>
             <author>yteraoka</author>
         </item>
         <item>
@@ -187,7 +211,7 @@
             <link>https://blog.1q77.com/2026/12/powershell-emacs-keybinding/</link>
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/powershell-emacs-keybinding/</guid>
             <pubDate>Sat, 19 Dec 2026 11:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[普段は mac や Linux の Bash / Zsh を使っていて、たまに Windows の PowerShell を触るとCtrl-A で行頭に行けない、Ctrl-K で行末まで消せない、Ctrl-W で単語を消せない、と指が混乱します。]]></content:encoded>
+            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 20 日目の記事です。普段は mac や Linux の Bash / Zsh を使っていて、たまに Windows の PowerShell を触るとCtrl-A で行頭に行けない、Ctrl-K で行末まで消せない、Ctrl-W で単語を消せない、と指が混乱します。]]></content:encoded>
             <author>yteraoka</author>
         </item>
         <item>
@@ -195,7 +219,7 @@
             <link>https://blog.1q77.com/2026/12/sbot-ble/</link>
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/sbot-ble/</guid>
             <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[X でこのポストを見て驚きました。外では書いてなかったんだけど、SwitchBotは電波届けば認証なしでデータとれるしオンオフもできるような作りの機種があるのでこのような利用は全くもっておすすめできません。いますぐ外そう。なお、家が燃えても私を疑わないでください https://t.co/0aUkS5Iu5q pic.twitter.com/CYkSmCVuDh— もつなべおじさん (@hasegaw) December 13, 2026SwitchBot のデバイスの一部は Bluetooth (BLE) 経由だと認証なしで操作できてしまうらしい。本当なのか自分の家にあるデバイスで試してみたくなったので、Claude (Claude Code) にお願いして確認用のツールを作ってもらいました。]]></content:encoded>
+            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 19 日目の記事です。X でこのポストを見て驚きました。外では書いてなかったんだけど、SwitchBotは電波届けば認証なしでデータとれるしオンオフもできるような作りの機種があるのでこのような利用は全くもっておすすめできません。いますぐ外そう。なお、家が燃えても私を疑わないでください https://t.co/0aUkS5Iu5q pic.twitter.com/CYkSmCVuDh— もつなべおじさん (@hasegaw) December 13, 2026SwitchBot のデバイスの一部は Bluetooth (BLE) 経由だと認証なしで操作できてしまうらしい。本当なのか自分の家にあるデバイスで試してみたくなったので、Claude (Claude Code) にお願いして確認用のツールを作ってもらいました。]]></content:encoded>
             <author>yteraoka</author>
         </item>
         <item>
@@ -245,30 +269,6 @@
             <pubDate>Wed, 16 Dec 2026 02:20:58 GMT</pubDate>
             <content:encoded><![CDATA[はじめに 今回はSageMakerを利用してMLOpsを組むことを想定し、S3にアップロードされたデータがFeature Storeに登録されるまでの流れを自動化してみました。MLOpsにてCT（Continuous T […]The post S3にアップロードされたデータをFeature Storeに自動で反映してみる first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
             <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[スリーシェイク Sreake事業部 学生ワークショップ アプリケーションエンジニア編]]></title>
-            <link>https://sreake.com/blog/sreake-workshop-application-engineering/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/sreake-workshop-application-engineering/</guid>
-            <pubDate>Wed, 16 Dec 2026 02:17:36 GMT</pubDate>
-            <content:encoded><![CDATA[学生向けの活動 株式会社スリーシェイクでは、エンジニアを志望する学生向けワークショップと1ヶ月のインターンシップを開催しています。 それぞれ年4回の開催です。 SREコースと、アプリケーションエンジニアコース（以下、AP […]The post スリーシェイク Sreake事業部 学生ワークショップ アプリケーションエンジニア編 first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[セキュリティ週間まとめ (2026-12-14〜12-20): Cisco ASA・IIS2Bleed など KEV に 37 件、Redis と 1Password の侵害、国内で停止と大規模漏えいが続くほか]]></title>
-            <link>https://blog.1q77.com/2026/12/security-weekly-2026-12-20/</link>
-            <guid isPermaLink="false">https://blog.1q77.com/2026/12/security-weekly-2026-12-20/</guid>
-            <pubDate>Tue, 15 Dec 2026 10:59:00 GMT</pubDate>
-            <content:encoded><![CDATA[対象期間: 2026-12-14（月）〜 2026-12-20（日）（日本時間）掲載の基準は次のとおりです。ベンダーや公的機関（JPCERT/CC、IPA、CISA、NIST など）の一次情報、被害を受けた組織自身の公表を基本にしています。報道記事は、一次情報で裏付けが取れるものか、信頼できる媒体が独自に確認したものだけを使っています。噂や未確認の主張は載せません（触れる場合は未確認と明記します）。日付は日本時間に換算した公表日です。米国時間の発表は、日本では翌日扱いになることが多いです。今週のポイントKEV への追加が 1 週間で 37 件。 CISA は米国時間 12/15〜18 の 4 日間で、vCenter と ONLYOFFICE（2 件）、Cisco ASA / FTD（CVSS 10.0）・IIS2Bleed・FortiWeb・SAP NetWeaver などを含む過去最多の 22 件、Barracuda ESG・Drupal・PingAM（3 件）、Mitel MiCollab と cPanel 向けの Acronis Backup プラグイン（10 件）を KEV に追加しました。Cisco の脆弱性は 9 月に修正版が出ていたのに、悪用されていたことは 12/16 まで公表されませんでした。FortiWeb では、パッチを当てても攻撃者が作った管理者アカウントが残ります。修正版になっているかの確認に加えて、侵害の痕跡を調べる必要がある週でした。開発環境を入り口にした侵害が相次ぐ。 Redis はエンジニアの GitHub アカウントを乗っ取られ、CI のシークレットを狙うワークフローを push されたうえ、顧客のデータベースのバックアップも盗まれて APT の署名鍵を入れ替えました。1Password は、偽の採用面接で開発者の私用 PC にマルウェアを入れられたことから GitHub のトークンを盗まれ、不正なコードが本番に配備されていました。ほかにも、Vite の開発サーバーで AI コーディングツールの認証情報を盗むバックドア、Mailbird の公式インストーラーへのマルウェアの混入、GitLab が同梱する ExifTool の脆弱性がありました（「Redis と 1Password の侵害」の節）。国内ではサービスの停止と大規模な漏えいが続く。 GMO インターネットのレンタルサーバー（お名前.com レンタルサーバー、ConoHa WING）、Wantedly、SBI ネオバンキングシステムが提供する 13 の金融機関の銀行アプリ、CTC の StageCrew、カバヤ食品の基幹システムが不正アクセスで止まりました。漏えいの公表は、ノジマ（最大約 1,848 万件）、ヨドバシカメラ（約 1,043 万件）、ゴールドウイン（最大約 744 万件）、majica（約 75 万人）、コナミなどです。バロー HD、ヨドバシカメラ、ゴールドウイン、SBI ネオバンキングシステムのように、委託先や外部と連携するシステムが入り口になった例が目立ちます（「国内サービスの停止」の節）。Microsoft のサーバー製品への攻撃が続く。 前週に修正された .NET Framework の NemesIIS を悪用された被害が、トレンドマイクロのパートナーポータル、Etherscan、千葉県立保健医療大学などで公表されました。米司法省のシステムも NemesIIS で侵入されたと報じられています。12 月の月例更新で直った IIS2Bleed も、12/16 に悪用が確認されました。悪用はまだでも急いで直したいもの。 Node.js 26 の JSON.parse() のメモリ破壊、Oracle Database の認証前 RCE（Oracle24Shell）、PHP の mod_php の 2 件、Linux カーネルの権限昇格（Dirty Wrap）、VMware ESX / Workstation / Fusion の VM からの脱出（VMSA-2026-0012）など、影響の大きい修正が重なりました。年末年始と証明書の失効に備える。 NCO と IPA は、休みに入る前に、外部に公開しているシステムの扱い（間に合わなければ一時的に止めることも選択肢）や委託先を含む連絡体制を確認するよう求めています。SECOM が発行した証明書は 12/19 に大半が失効し、JPRS の一部は 12/22（火） と 12/26（土）に失効します（「SECOM 由来の証明書の失効」の節）。Akira ランサムウェアのインフラの摘発（日本の警察庁も参加）も公表されました。⚠️ 対応を確認したいもの上から順に急ぎます。米連邦機関の対応期限は CISA の KEV のものです。日本の組織にも目安になります。]]></content:encoded>
-            <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[『わかるをわたす技術』という本を出します]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/15/142847</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/15/142847</guid>
-            <pubDate>Tue, 15 Dec 2026 05:28:47 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 人に説明できるくらい、よくわかっている。 人に説明しているうちに、ようやく自分でもわかってきた。 そもそも、何をもって「わかる」と言えるのでしょうか。 2027年1月20日に、かんき出版から『わかるをわたす技術』という本を出します。 わかるをわたす技術 「わかったつもり」をなくし、自分の考えを相手に伝わる説明に変える思考法作者:nwiizo（ぬうぃぞう）かんき出版Amazon 自分が「わかった」と思ってから、相手が「わかりました」と言うまで。二人の間で何が起きているのかを、説明する側と聞く側の両方から考えた本です。 書き始めたころは、どうすればもっとわかりやすく伝えられるかを考えてい…]]></content:encoded>
-            <author>nwiizo</author>
         </item>
     </channel>
 </rss>
