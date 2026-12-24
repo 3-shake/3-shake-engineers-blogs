@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Thu, 24 Dec 2026 11:34:33 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 22:31:03 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,78 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[Claude CodeとCodex、同じ「ルール」でも意味が違う]]></title>
+            <link>https://qiita.com/aminevg/items/f58fb4b65415ec2d16fb</link>
+            <guid isPermaLink="false">https://qiita.com/aminevg/items/f58fb4b65415ec2d16fb</guid>
+            <pubDate>Thu, 24 Dec 2026 22:04:55 GMT</pubDate>
+            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026（25日目）の投稿です。こんにちは！ スリーシェイクのイリドリシ愛民 (@realaminevg) です。社内のAI駆動開発検証チームでは、新しいAIツールを検証したり、AIモデルに関する知見をPlay...]]></content:encoded>
+            <author>Amine Ilidrissi</author>
+        </item>
+        <item>
+            <title><![CDATA[vLLM の構造化出力で JSON が閉じずに空白が続く原因と対策]]></title>
+            <link>https://zenn.dev/moz_sec/articles/vllm-structured-output-never-end</link>
+            <guid isPermaLink="false">https://zenn.dev/moz_sec/articles/vllm-structured-output-never-end</guid>
+            <pubDate>Thu, 24 Dec 2026 12:21:01 GMT</pubDate>
+            <content:encoded><![CDATA[Google の Agent Development Kit（ADK） で AI エージェントを開発していたときのことです。 Gemini を使っていたときは問題なく JSON が返ってきたのに、Agent Platform にデプロイした vLLM コンテナでホストしているモデルに切り替えると、同じ入力を送ってもなかなか応答が返ってこず、フロントエンドでエラーになることがありました。 プロンプトと output_schema は、Gemini を使っていたときから変えていません。 そこで、vLLM に直接リクエストを送って、何が起きているのかを調べてみました。 あらかじめ指定した形式に...]]></content:encoded>
+            <author>Kobayashi Shun</author>
+        </item>
+        <item>
+            <title><![CDATA[EKS の VPC CNI を Cilium に置き換えるメリットとデメリット]]></title>
+            <link>https://blog.1q77.com/2026/12/eks-vpc-cni-to-cilium/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/eks-vpc-cni-to-cilium/</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[EKS の CNI を、標準の AWS VPC CNI から Cilium に移行した記事を読みました。kube-proxy も Cilium に置き換えています。Migrating from AWS VPC CNI & Kube-Proxy to Cilium on EKS (Pavan Kumar さん、2026 年 5 月 22 日)移行の手順だけでなく、移行前後のベンチマークと、公開後に受けた指摘まで書かれています。何が良くなり、何が悪くなったのかを中心に紹介します。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[helmsniff で Helm チャートの危険な設定を洗い出す]]></title>
+            <link>https://blog.1q77.com/2026/12/helmsniff-introduction/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/helmsniff-introduction/</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[helmsniff という、Helm チャートのセキュリティを調べるツールがあると知りました。何ができるのかを、作者のチュートリアルとソースコードを読み、実際に動かして調べました。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[HIPAA 対応 CI/CD の事例に学ぶ、署名の強制と監査証跡の残し方]]></title>
+            <link>https://blog.1q77.com/2026/12/hipaa-cicd-evidence/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/hipaa-cicd-evidence/</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[医療情報を扱う環境の CI/CD を作り直した事例の記事を読みました。Rebuilding a HIPAA CI/CD pipeline: signed promotion, OPA admission, and audit-grade evidence2026 年 6 月に、構築を担当した Stonebridge Tech Solutions が公開したものです。HIPAA は、米国で医療情報の保護を定めた法律です。とはいえ、紹介されている考え方は、監査を受けるシステムなら業種を問わず参考になります。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[Vaultwarden を Keycloak の SSO でログインできるようにして AWS で動かす]]></title>
+            <link>https://blog.1q77.com/2026/12/vaultwarden-keycloak-oidc-aws/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/vaultwarden-keycloak-oidc-aws/</guid>
+            <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[Vaultwarden は、パスワードマネージャー Bitwarden と互換性のある、非公式のサーバーです。公式のアプリやブラウザ拡張機能を、そのまま接続して使えます。2025 年 12 月の 1.35.0 で、OpenID Connect (OIDC) によるシングルサインオン (SSO) に対応しました。本家の Bitwarden では Enterprise プランの機能です。そこで、Keycloak と組み合わせて AWS で動かす方法を調べました。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[1Password for Agents の使い方と、任せる前に知っておきたいこと]]></title>
+            <link>https://blog.1q77.com/2026/12/1password-for-agents/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/1password-for-agents/</guid>
+            <pubDate>Thu, 24 Dec 2026 10:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[1Password for Agents は、AI エージェントに パスワードを見せずに Web サイトへログインさせるための仕組みです。2026 年 10 月 22 日に発表されました。ChatGPT や Claude Duet などのエージェントに旅行の予約や買い物を頼むと、途中でログインが必要になります。そこでチャットにパスワードを貼り付ける代わりに、1Password のアプリで承認すると、1Password がログインフォームに直接入力してくれます。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[AWS Lambda Web Adapter から Web Functions に移行するべきか]]></title>
+            <link>https://blog.1q77.com/2026/12/aws-lambda-web-functions/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/aws-lambda-web-functions/</guid>
+            <pubDate>Thu, 24 Dec 2026 10:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[2025 年 1 月に、Lambda Web Adapter を使って普通の Web サービスを Lambda で動かす記事と、それを CloudFront 経由で公開する記事を書きました。その後、2026 年 10 月 12 日に AWS Lambda Web Functions が登場し、アダプターなしで HTTP サーバーを Lambda で動かせるようになりました。では、Web Adapter から移行するべきなのでしょうか。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[AWS Management Console Private Access でできることと導入手順]]></title>
+            <link>https://blog.1q77.com/2026/12/aws-console-private-access/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/aws-console-private-access/</guid>
+            <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[AWS マネジメントコンソールを VPC エンドポイント経由で使えるようにする AWS Management Console Private Access について、何ができて、どうセットアップするのかを調べました。先に結論を書いておきます。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
         <item>
             <title><![CDATA[Cilium に学ぶ GitHub Actions のサプライチェーン対策]]></title>
             <link>https://blog.1q77.com/2026/12/cilium-cicd-security-lessons/</link>
@@ -37,14 +109,6 @@
             <pubDate>Thu, 24 Dec 2026 00:19:42 GMT</pubDate>
             <content:encoded><![CDATA[カウンターを 1 増やす UPDATE を MySQL に送りました。約 3 秒後、Rust の SQLx が遅いクエリとして次の警告を出しました。 rows_affected=0 rows_returned=0 elapsed=2.980339958s 更新した行は 0 件。そう読んで同じ SQL を送り直す前に、もう 1 行ログを読みます。 first=6117 elapsed_ms=2980 err=error communicating with database: expected to read 4 bytes, got 0 bytes at EOF expected to rea…]]></content:encoded>
             <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[YubiKey で 1Password、Google、Apple のアカウントを守る]]></title>
-            <link>https://blog.1q77.com/2026/12/yubikey-account-protection/</link>
-            <guid isPermaLink="false">https://blog.1q77.com/2026/12/yubikey-account-protection/</guid>
-            <pubDate>Wed, 23 Dec 2026 13:30:00 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 25 日目の記事です。AI を使った攻撃で、多くのサイトが被害を受けています。このブログのセキュリティ週間まとめでも、侵害や情報漏えいの話題が続いています。]]></content:encoded>
-            <author>yteraoka</author>
         </item>
         <item>
             <title><![CDATA[AI エージェントの身分証明 WAG は既存の仕組みと何が違うのか]]></title>
@@ -205,70 +269,6 @@
             <pubDate>Sat, 19 Dec 2026 12:00:05 GMT</pubDate>
             <content:encoded><![CDATA[皆さんは普段、ストレージを使っているでしょうか。AWS なら、サーバにディスクを付けるなら EBS、複数のサーバでファイルを共有するなら EFS、ファイルを置いておくなら S3。どれも作ればすぐ使えて、ディスクが壊れたときや容量が足りなくなったときのことを、ほとんど気にせずに済みます。 その裏では、データを複製したり、壊れたところから復旧したり、データの配置を決めたりする仕事が動いています。今回は、クラウドが隠してくれているその中身を、もう少し詳しく見ていこうかなと思います。 題材には Ceph を使ってみましょう。クラウドでは見えない複製や復旧、容量の管理が、全部自分のクラスタの中で起...]]></content:encoded>
             <author>Reito Koike</author>
-        </item>
-        <item>
-            <title><![CDATA[PowerShell のキーバインドを Bash (Emacs) 風にする]]></title>
-            <link>https://blog.1q77.com/2026/12/powershell-emacs-keybinding/</link>
-            <guid isPermaLink="false">https://blog.1q77.com/2026/12/powershell-emacs-keybinding/</guid>
-            <pubDate>Sat, 19 Dec 2026 11:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 20 日目の記事です。普段は mac や Linux の Bash / Zsh を使っていて、たまに Windows の PowerShell を触るとCtrl-A で行頭に行けない、Ctrl-K で行末まで消せない、Ctrl-W で単語を消せない、と指が混乱します。]]></content:encoded>
-            <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[SwitchBot の一部デバイスは BLE で認証なしに操作できた]]></title>
-            <link>https://blog.1q77.com/2026/12/sbot-ble/</link>
-            <guid isPermaLink="false">https://blog.1q77.com/2026/12/sbot-ble/</guid>
-            <pubDate>Sat, 19 Dec 2026 03:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 19 日目の記事です。X でこのポストを見て驚きました。外では書いてなかったんだけど、SwitchBotは電波届けば認証なしでデータとれるしオンオフもできるような作りの機種があるのでこのような利用は全くもっておすすめできません。いますぐ外そう。なお、家が燃えても私を疑わないでください https://t.co/0aUkS5Iu5q pic.twitter.com/CYkSmCVuDh— もつなべおじさん (@hasegaw) December 13, 2026SwitchBot のデバイスの一部は Bluetooth (BLE) 経由だと認証なしで操作できてしまうらしい。本当なのか自分の家にあるデバイスで試してみたくなったので、Claude (Claude Code) にお願いして確認用のツールを作ってもらいました。]]></content:encoded>
-            <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[Kubernetes 1.38のDynamic Podsを試す：実行中のPodにコンテナを出し入れする]]></title>
-            <link>https://zenn.dev/hyeonjae/articles/k8s-dynamic-pods-hands-on-ja</link>
-            <guid isPermaLink="false">https://zenn.dev/hyeonjae/articles/k8s-dynamic-pods-hands-on-ja</guid>
-            <pubDate>Fri, 18 Dec 2026 14:08:55 GMT</pubDate>
-            <content:encoded><![CDATA[Kubernetes 1.38で、実行中のPodにコンテナを追加したり削除したりする機能がアルファとして入りました。この記事はkubeadmで構築したクラスタでその機能を有効にし、コマンドを1つずつ実行して、できることとできないことを確かめた記録です。 先に結果をまとめます。 フィーチャーゲートDynamicContainersをkube-apiserverとすべてのkubeletで有効にすると、Podにpods/dynamicサブリソースが現れます。 このサブリソースにpatchを送ると、Podを作り直さずにコンテナが追加されます。追加のリクエストからRunningになるまでは、中央値...]]></content:encoded>
-            <author>lee</author>
-        </item>
-        <item>
-            <title><![CDATA[SQLx がアイドル接続を閉じるタイミング]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/18/115733</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/18/115733</guid>
-            <pubDate>Fri, 18 Dec 2026 02:57:33 GMT</pubDate>
-            <content:encoded><![CDATA[MySQL が無通信の接続を切るまでの時間を 60 秒にしました。Rust の SQLx で idle_timeout を 55 秒にすれば、プールのほうが先に接続を閉じると思っていました。 github.com 接続をプールに返し、62 秒待ってから借り直すと、次のクエリは成功しました。ところが、クエリを送る前に「無通信のため切断した」という MySQL のエラー 4031 が出ています。なぜ先に MySQL が切ったのでしょうか。 プールに残った接続は使えるか MySQL はクライアントから次の通信が来るのを wait_timeout の間だけ待ちます。SQLx の idle_timeou…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[mysql_async が接続を再利用する仕組み]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/17/132146</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/17/132146</guid>
-            <pubDate>Thu, 17 Dec 2026 04:21:46 GMT</pubDate>
-            <content:encoded><![CDATA[MySQL の接続をプールに返すと、次も同じ接続を借りられるのでしょうか。 Rust の mysql_async を既定の設定で使うと、返した接続の一部はすぐに閉じられました。ところが、使っていない接続をプールに残す時間（TTL）を延ばすと、同じ実験ですべて再利用できました。 返した接続を ID で追う コネクションプールは使い終えた接続を取っておき、次の処理に貸し出します。接続を使い回せば、毎回 MySQL につなぎ直して認証を受ける手間が省けます。 試しに 16 本借りてまとめて返すと、プールに残ったのは 10 本でした。次に同じ本数を借りるときは、足りない分だけ新しく接続します。 MyS…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[オンプレKubernetesのPodからキーなしでGemini Enterpriseのエージェントを呼び出す]]></title>
-            <link>https://zenn.dev/hyeonjae/articles/gemini-enterprise-onprem-k8s-wif-ja</link>
-            <guid isPermaLink="false">https://zenn.dev/hyeonjae/articles/gemini-enterprise-onprem-k8s-wif-ja</guid>
-            <pubDate>Wed, 16 Dec 2026 14:15:27 GMT</pubDate>
-            <content:encoded><![CDATA[オンプレミスのKubernetesクラスタにあるPodから、サービスアカウントキー（JSON）を使わずにWorkload Identity Federation（WIF）でGemini Enterpriseのエージェントを呼び出します。Googleの公式ブログでは、エンタープライズ連携の権限を2つの層に分けて検査する構成が紹介されています（Securing machine-to-machine access to Gemini Enterprise agents）。この記事では、オンプレミスのクラスタとGemini EnterpriseアプリをWIFでつなぎ、2層のIAMがどう動くかを確...]]></content:encoded>
-            <author>lee</author>
-        </item>
-        <item>
-            <title><![CDATA[Kargo で段階的なリリースを組む 前編：Kargo の基本と組み方の考え方]]></title>
-            <link>https://sreake.com/blog/kargo-progressive-release-concepts-part1/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/kargo-progressive-release-concepts-part1/</guid>
-            <pubDate>Wed, 16 Dec 2026 03:45:10 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに こんにちは、Sreake事業部ソリューション1部の深澤です。 Argo CD で GitOps をしていると、「Git に書いたものがクラスタに入る」ことは保証されます。一方で、「stg で確かめたものを、その […]The post Kargo で段階的なリリースを組む 前編：Kargo の基本と組み方の考え方 first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[S3にアップロードされたデータをFeature Storeに自動で反映してみる]]></title>
-            <link>https://sreake.com/blog/automate-feature-store-sync-from-s3/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/automate-feature-store-sync-from-s3/</guid>
-            <pubDate>Wed, 16 Dec 2026 02:20:58 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 今回はSageMakerを利用してMLOpsを組むことを想定し、S3にアップロードされたデータがFeature Storeに登録されるまでの流れを自動化してみました。MLOpsにてCT（Continuous T […]The post S3にアップロードされたデータをFeature Storeに自動で反映してみる first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
         </item>
     </channel>
 </rss>
