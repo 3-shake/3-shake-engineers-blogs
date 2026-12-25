@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Thu, 24 Dec 2026 22:31:03 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 11:34:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -15,12 +15,28 @@
         </image>
         <copyright>3-shake Inc.</copyright>
         <item>
+            <title><![CDATA[コンテナイメージの仕組み]]></title>
+            <link>https://zenn.dev/toshikish/articles/a7ad44ab3b5401</link>
+            <guid isPermaLink="false">https://zenn.dev/toshikish/articles/a7ad44ab3b5401</guid>
+            <pubDate>Fri, 25 Dec 2026 10:19:44 GMT</pubDate>
+            <content:encoded><![CDATA[今まで業務で日常的に扱ってきたコンテナイメージについて，理解を深める目的で調査してまとめた記事です。 コンテナイメージの形式は OCI Image Format Specification で定義されています。 イメージは 1つのファイルではなく，次の 3種類の要素（blob）の集合です。 manifest：config 1つとレイヤーの一覧を持つ JSON です。 config：環境変数や起動コマンドなどの設定と，各レイヤーの digest，命令ごとの履歴（history）を持つ JSON です。 layer：ファイルシステムの変更分を tar にまとめたものです。 要素同士は des...]]></content:encoded>
+            <author>toshikish</author>
+        </item>
+        <item>
             <title><![CDATA[Claude CodeとCodex、同じ「ルール」でも意味が違う]]></title>
             <link>https://qiita.com/aminevg/items/f58fb4b65415ec2d16fb</link>
             <guid isPermaLink="false">https://qiita.com/aminevg/items/f58fb4b65415ec2d16fb</guid>
             <pubDate>Thu, 24 Dec 2026 22:04:55 GMT</pubDate>
             <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026（25日目）の投稿です。こんにちは！ スリーシェイクのイリドリシ愛民 (@realaminevg) です。社内のAI駆動開発検証チームでは、新しいAIツールを検証したり、AIモデルに関する知見をPlay...]]></content:encoded>
             <author>Amine Ilidrissi</author>
+        </item>
+        <item>
+            <title><![CDATA[gh secure で GitHub リポジトリのセキュリティ設定をまとめて有効にする]]></title>
+            <link>https://blog.1q77.com/2026/12/gh-secure-introduction/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/gh-secure-introduction/</guid>
+            <pubDate>Thu, 24 Dec 2026 12:30:00 GMT</pubDate>
+            <content:encoded><![CDATA[GitHub Security Lab が、リポジトリのセキュリティ設定をまとめて有効にする gh secure を公開しました。公式ブログの記事 (12 月 8 日) では「2 分でリポジトリを安全に」と紹介されています。]]></content:encoded>
+            <author>yteraoka</author>
         </item>
         <item>
             <title><![CDATA[vLLM の構造化出力で JSON が閉じずに空白が続く原因と対策]]></title>
@@ -253,22 +269,6 @@
             <pubDate>Sat, 19 Dec 2026 15:16:28 GMT</pubDate>
             <content:encoded><![CDATA[この記事はDevHR Advent Calendar 2026　19日目の記事です。おはこんばんちは。もっさん(@_mossann_t)です。続きをみる]]></content:encoded>
             <author>もっさん</author>
-        </item>
-        <item>
-            <title><![CDATA[SQLx の接続待ちとタイムアウト]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/19/221416</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/19/221416</guid>
-            <pubDate>Sat, 19 Dec 2026 13:14:16 GMT</pubDate>
-            <content:encoded><![CDATA[Rust で接続を借りる処理に 150 ミリ秒の期限を設けました。 let deadline = Duration::from_millis(150); assert!(timeout(deadline, pool.acquire()).await.is_err()); 接続をすべて貸し出した状態と、空きがある状態で試しました。どちらも期限切れです。ところが、空きがあったときだけ、プールから接続が消えました。 pool.acquire() はプールから接続を借りる処理です。これを囲む Tokio の timeout は、期限までに処理が終わったかを返します。外側の is_err() が tru…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[Ceph から学ぶストレージ入門]]></title>
-            <link>https://zenn.dev/r4ynode/articles/ceph-storage-intro</link>
-            <guid isPermaLink="false">https://zenn.dev/r4ynode/articles/ceph-storage-intro</guid>
-            <pubDate>Sat, 19 Dec 2026 12:00:05 GMT</pubDate>
-            <content:encoded><![CDATA[皆さんは普段、ストレージを使っているでしょうか。AWS なら、サーバにディスクを付けるなら EBS、複数のサーバでファイルを共有するなら EFS、ファイルを置いておくなら S3。どれも作ればすぐ使えて、ディスクが壊れたときや容量が足りなくなったときのことを、ほとんど気にせずに済みます。 その裏では、データを複製したり、壊れたところから復旧したり、データの配置を決めたりする仕事が動いています。今回は、クラウドが隠してくれているその中身を、もう少し詳しく見ていこうかなと思います。 題材には Ceph を使ってみましょう。クラウドでは見えない複製や復旧、容量の管理が、全部自分のクラスタの中で起...]]></content:encoded>
-            <author>Reito Koike</author>
         </item>
     </channel>
 </rss>
