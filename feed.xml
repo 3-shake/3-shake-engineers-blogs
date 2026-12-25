@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Fri, 25 Dec 2026 11:34:06 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 22:31:17 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[Lambda MicroVMs と AgentCore Runtime は何が違い、どう使い分けるのか]]></title>
+            <link>https://blog.1q77.com/2026/12/lambda-microvms-vs-agentcore-runtime/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/lambda-microvms-vs-agentcore-runtime/</guid>
+            <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[AWS には、セッションごとに専用の microVM を用意してくれるサービスが 2 つあります。AWS Lambda MicroVMs と Amazon Bedrock AgentCore Runtime です。どちらも 1 台の microVM を最長 8 時間動かせて、AI エージェントの話題でよく名前が挙がります。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
         <item>
             <title><![CDATA[コンテナイメージの仕組み]]></title>
             <link>https://zenn.dev/toshikish/articles/a7ad44ab3b5401</link>
@@ -261,14 +269,6 @@
             <pubDate>Sun, 20 Dec 2026 00:10:00 GMT</pubDate>
             <content:encoded><![CDATA[対象期間: 2026-12-13 〜 2026-12-19（日本時間。リリースノート上の日付では 12/12〜12/18）Google Cloud のリリースノートをもとにまとめています。今週のアップデートの特徴AI の目玉は Gemini Helium。 Google の新しいフロンティアモデル Gemini Helium（gemini-helium）が、Agent Platform（旧 Vertex AI）と Gemini Enterprise で GA になりました（12/18）。BigQuery の生成 AI 関数や CodeMender（プレビュー）でも使えるようになっています。Agent Platform では、出力トークンなしで分類やルーティングを行う Decisions API（プレビュー）も登場しました。年明けに期限がある移行が複数。 Cloud Scheduler の Pub/Sub ジョブの認証方式（2027-01-19 から）、Model Armor のフィルターバージョンの切り替え（2027-01-15 まで）、Google SecOps の旧 SOAR API の廃止（2027-03-31）などが予告されました。権限チェックの強化が目立つ。 Cloud SQL for SQL Server の CMAD 操作で Secret Manager の権限が必須になり、App Engine フレキシブル環境の SSH で iam.serviceAccounts.actAs が必要になりました。Dialogflow でもセキュリティ強化に伴う挙動の変更が多数入っています。データベースは次のメジャーバージョンの準備。 Cloud SQL for PostgreSQL 19 と AlloyDB の PostgreSQL 19 互換がプレビューになりました。Spanner ではデータベース全体のデフォルトの分離レベル設定や、グラフアルゴリズムの GA がありました。GKE は今週は新しいセキュリティ情報なし。 2026-R54 のバージョン更新、GKE 向け Agent Identity の GA、既知の問題（TCP パケットの破棄、CSI ドライバの OOM）の案内が中心です。既存のセキュリティ情報 GCP-2026-071 / 037 には Ubuntu ノード向けの修正バージョンが追記されています。⚠️ 既存リソースへの影響・注意点⚠️ Cloud Scheduler: Pub/Sub ターゲットのジョブの旧認証方式を非推奨化（12/15 発表、2027-01-19 から適用）一部の Pub/Sub ターゲットのジョブが使っている旧来の認証方式が非推奨になりました。2027-01-19 から、リージョンごとに順次、Cloud Scheduler は Cloud Scheduler サービスエージェント だけを使って Pub/Sub に認証するようになります。サービスエージェントに roles/cloudscheduler.serviceAgent が付与されていれば対応は不要です。ロールを外している、あるいは組織ポリシーなどで付与されていない可能性があるプロジェクトは、期限前に確認しておきましょう。（非推奨のお知らせ）⚠️ Model Armor: フィルターバージョン v1 / v2 を廃止、2027-01-15 までに v4 が Stable に（12/17）v1 と v2 は Retired になり（asia-northeast3 のみ v1 が Stable のまま）、これらを指定していたテンプレートはそのリージョンの Stable にフォールバックします。2027-01-15 までに、asia-northeast3 以外では v4 が Stable のエイリアスになり、v3 は Legacy になります。Stable を指定している、またはバージョン未指定のテンプレートとフロア設定は自動で v4 に上がるので、検出結果の傾向が変わる可能性があります。 v3 に固定したテンプレートは 90 日間は動き続けますが、移行が必要です。あわせて ExternalProcessor のデフォルトクォータが、プロジェクトあたり 600 QPM から 3,000 QPM に引き上げられました。（リリースタイムライン / クォータ）⚠️ Cloud SQL for SQL Server: CMAD の操作に Secret Manager の権限が必須に（12/16、Breaking）顧客管理の Active Directory（CMAD）を使うインスタンスやリードレプリカの作成、クローン（PITR を含む）、新しいインスタンスへのバックアップ復元、CMAD の有効化や設定変更を行う際、AD 管理者の認証情報を保存したシークレットに対する secretmanager.secrets.get 権限が必要になりました。権限がないとリクエストは notAuthorized で失敗します。シークレットに roles/secretmanager.viewer（またはこの権限を含むカスタムロール）を付与しておきましょう。IaC や自動化で使っているサービスアカウントも対象です。（ドキュメント）⚠️ App Engine フレキシブル環境: OS Login 経由の SSH に iam.serviceAccounts.actAs が必要に（12/14）権限がないと「Permission denied (publickey)」で SSH に失敗します。インスタンスに紐づくサービスアカウントに対して roles/iam.serviceAccountUser を付与してください。Go、Java、Node.js、PHP、Python、Ruby、カスタムランタイムのすべてが対象です。（ドキュメント）⚠️ GKE: 既存のセキュリティ情報に Ubuntu ノード向けの修正版を追記GCP-2026-071（High、12/15 更新）: eMudhra emSign の下位 CA の秘密鍵が漏えいした件（CVE-2026-111943）で、Ubuntu の 1.33 / 1.36 / 1.37 の修正版が追加され、1.35 の修正版が 1.35.9-gke.1505000 に訂正されました。自動アップグレードが有効でもノードプールのアップグレードが必要で、外部の Webhook に明示的な caBundle を設定することと、アプリケーションのコンテナを再ビルドすることも求められています。GCP-2026-037（High、12/17 更新）: containerd の脆弱性について、Ubuntu の修正版（1.32.13-gke.2231000、1.33.13-gke.1414000、1.34.10-gke.1079000、1.35.7-gke.1027000、1.36.3-gke.1244000）が追加されました。Ubuntu ノードを使っている場合は、ノードプールのバージョンを確認しておきましょう。（セキュリティ情報）⚠️ GKE: 1.37 の一部バージョンで TCP パケットが破棄される既知の問題（12/15）1.37.1-gke.3011000〜1.37.3-gke.1214000 では、gVNIC を使う一部のマシンファミリーの COS ノードで、複数パケットにまたがる TCP 通信がチェックサム不正で黙って破棄されることがあります。1.37.3-gke.1303000 以降で修正されています。Standard の対象ノードでは、ethtool -K eth0 rx-gro-hw off で回避できます。⚠️ Dialogflow: セキュリティ強化に伴う変更（12/14）CX のエクスポートに生の認証情報が含まれなくなり、ImportPlaybook でも生の認証情報が消去されます（12/14 以前にエクスポートしたプレイブックを含む）。OAuth の client_id は再入力が必要です。Secret Manager への移行と、露出した可能性のある認証情報のローテーションが推奨されています。CX の Webhook、環境、mTLS の変更では secretmanager.versions.access がチェックされ、OpenAPI の非 HTTP(S) や相対パスの $ref は拒否されます。Messenger 連携でも、不正なリクエストは HTTP 400 になります。ES の旧「Test In Slack」ボットはイベントを処理しなくなりました（自前の Slack アプリは影響なし）。（ドキュメント）⚠️ Google SecOps: 旧 SOAR API を 2027-03-31 に廃止（12/13）カスタムの API 呼び出しを Chronicle API に移行するためのセルフサービスの手順が公開されました。（移行ガイド）⚠️ Cloud Shell / Cloud Workstations: minikube が既定で含まれなくなった（12/14）gcloud のコンポーネントとしての minikube の非推奨化に伴うものです。必要な場合は自分でインストールするか、カスタムイメージに含めましょう。（Cloud Shell / Workstations）⚠️ Google Distributed Cloud（ソフトウェアのみ）1.37.0: 暗号スイートの削除と etcd 3.6（12/17）kube-apiserver と kubelet から TLS_RSA_WITH_AES_*_GCM_SHA* が削除され、再有効化はできません。etcd が 3.5 から 3.6 に上がり、バイナリを戻すだけではロールバックできないので、アップグレード前のバックアップが必須です。ベアメタルでは SELinux 有効の RHEL で SELinuxMount がデフォルトで有効になります。（バックアップ手順 / SELinux）⚠️ その他のデフォルト変更・料金・名称変更BigQuery / Dataform のパイプラインとワークフローで、データリネージがデフォルトで無効になりました。使う場合は workflow_settings.yaml で lineage.enabled: true を設定します（12/18、ドキュメント）。Apigee X で、プロキシや共有フローのアップロード時に OpenAPI 3.1 の検証が行われ、エラーや警告があると HTTP 400 で拒否されるようになりました。treatResourceFileValidationErrorsAsWarnings=true で警告扱いにできます（12/18、ドキュメント）。API Gateway のバックエンドへの TLS 1.3 接続で、ハイブリッド耐量子鍵交換（X25519MLKEM768）が自動で順次有効になります。大きくなったハンドシェイクを扱えないバックエンドは注意が必要です（12/14、トラブルシューティング）。Security Command Center の検出結果の更新が、検出結果 ID ごとに 15 秒に 1 回に制限されました（12/12、ドキュメント）。2027-01-12 から、Gemini Helium を使う CodeMender のセッションではキャッシュの書き込みも課金対象になります（12/18、料金）。Gemini Enterprise の Team や対象の Workspace プランで、Google Antigravity へのアクセスが管理者がオフにしない限りデフォルトで有効になりました（12/15）。Team プランではスキルの共有もデフォルトで有効です（12/17）。Apigee API hub の「API insights」が「Insights」に名前を変え、API error analysis と Latency analysis のダッシュボードは API performance に統合されました（12/15、ドキュメント）。Managed Service for Apache Spark（旧 Dataproc）のイメージ 2.2.91 / 2.2.92 / 2.3.40 / 2.3.41 がロールバックされ、2.2 / 2.3 のエイリアスは 2.2.90 / 2.3.39 を指すようになりました（12/13）。Container-Optimized OS の dev 版（cos-dev-139）でカーネルの AF_ALG が無効になりました。AF_ALG を使うプログラムはユーザー空間の暗号ライブラリへの移行が必要です（12/17）。Looker 26.24 / 26.18 ESR に必須のメンテナンス更新が出ており、セルフホストの場合はできるだけ早い更新が推奨されています（12/16、ドキュメント）。]]></content:encoded>
             <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[新入社員HRBPが最初の3ヶ月を「地固め」に使った話]]></title>
-            <link>https://note.com/_mossann_t/n/n87f17ba684a2</link>
-            <guid isPermaLink="false">https://note.com/_mossann_t/n/n87f17ba684a2</guid>
-            <pubDate>Sat, 19 Dec 2026 15:16:28 GMT</pubDate>
-            <content:encoded><![CDATA[この記事はDevHR Advent Calendar 2026　19日目の記事です。おはこんばんちは。もっさん(@_mossann_t)です。続きをみる]]></content:encoded>
-            <author>もっさん</author>
         </item>
     </channel>
 </rss>
