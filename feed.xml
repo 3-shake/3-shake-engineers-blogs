@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Sat, 26 Dec 2026 11:34:19 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 22:30:56 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[Fleet で PC もスマートフォンもまとめて管理する。無料版と有償版の違い]]></title>
+            <link>https://blog.1q77.com/2026/12/fleet-device-management/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/fleet-device-management/</guid>
+            <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[Platform SSO の記事で、Jamf Pro 以外の MDM の候補として Fleet を挙げました。今回は Fleet について、できること、使い始める方法、無料版と有償版の違いを調べました。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
         <item>
             <title><![CDATA[MySQL で再送による二重加算を防ぐ]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/26/180803</link>
@@ -260,14 +268,6 @@
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/21/103048</guid>
             <pubDate>Mon, 21 Dec 2026 01:30:48 GMT</pubDate>
             <content:encoded><![CDATA[まとめて更新したい行が 2 つあります。最初の行は更新できましたが、次の行は別の処理が使っていて、MySQL からロック待ちのタイムアウトが返りました。最初の更新も取り消されたでしょうか。 Rust の SQLx で試すと、エラーのあとに commit().await を呼べば最初の行だけが更新され、rollback().await を呼べば両方とも元の値に戻りました。違いが生まれるのは、MySQL がどこまで取り消したかです。 github.com 2 行目だけをロックする MySQL 8.4.13 の InnoDB に、カウンターが 0 の行 A と行 B を用意しました。InnoDB は…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[2026年版 私がAIエージェントと協働しながら集中する方法]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/20/142543</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/20/142543</guid>
-            <pubDate>Sun, 20 Dec 2026 05:25:43 GMT</pubDate>
-            <content:encoded><![CDATA[慣れた 一年前、2025年版をこう書き出した。 AIエージェントを使い始めてから、30分も集中が持たない。いや、10分だろうか。 syu-m-5151.hatenablog.com この記事は集中を取り戻すまでの話だった。作業しながら自分を観察し、気が逸れた瞬間に「あ、今逸れた」と気づいて戻る。これをひたすら続けて、「ポモドーロの25分間、集中が途切れることはほとんどない」と書けるところまで来たのである。 それから一年たった。人間とは慣れるものである。これまでとどれだけ違っていようとも、一年ぐらいすれば平然と適応して、疑問も持たなくなる。いまや複数のエージェントを同時に動かすのが当たり前になっ…]]></content:encoded>
             <author>nwiizo</author>
         </item>
     </channel>
