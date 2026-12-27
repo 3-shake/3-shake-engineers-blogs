@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Sat, 26 Dec 2026 22:30:56 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 11:34:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,46 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[MySQL の複合外部キーで加算先を確かめる]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/27/165254</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/27/165254</guid>
+            <pubDate>Sun, 27 Dec 2026 07:52:54 GMT</pubDate>
+            <content:encoded><![CDATA[複数の会社が同じサービスを使い、会社ごとにカウンターを管理しているとします。ここでは 1 社を 1 テナントと呼びます。 テナント 7 から「カウンター 3 に 1 加算する」という依頼が届きました。テナント 7 は存在します。カウンター 3 もあります。ただし、持ち主はテナント 8 です。 加算先を間違えないためには、カウンターの表に (7, 3) という組があるかを確かめる必要があります。この検査を MySQL に任せてみます。 dev.mysql.com 依頼の重複と、加算先の取り違え テナントごとにカウンターをいくつも作れるようにします。依頼 ID は同じテナントの中で一意とし、再送に…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
+        <item>
+            <title><![CDATA[Docker Sandboxes の Claude Code を LiteLLM Proxy 経由で使う]]></title>
+            <link>https://blog.1q77.com/2026/12/docker-sandboxes-litellm/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/docker-sandboxes-litellm/</guid>
+            <pubDate>Sun, 27 Dec 2026 04:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[これまで、AI エージェントを microVM の中で動かす Docker Sandboxes (sbx) について、特徴と始め方と中で Docker を使う方法を書きました。今回は、サンドボックスの中の Claude Code を LiteLLM Proxy 経由で使う方法です。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[AWS 週間アップデートまとめ (2026-12-20〜12-26): Claude Opus 5.6 / Sonnet 5.6 が Bedrock に、セキュリティグループごとのルール上限設定ほか]]></title>
+            <link>https://blog.1q77.com/2026/12/aws-weekly-2026-12-26/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/aws-weekly-2026-12-26/</guid>
+            <pubDate>Sat, 26 Dec 2026 23:57:00 GMT</pubDate>
+            <content:encoded><![CDATA[対象期間: 2026-12-20 〜 2026-12-26（日本時間）AWS の What’s New に掲載された発表をもとにまとめています。日付は日本時間に換算したものです。今週のアップデートの特徴発表は 37 件で、12/21（月）夕方〜12/25（金）未明に集中しています。クリスマス休暇に入ったため、12/25 以降の発表はほとんどありません。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[Google Cloud 週間アップデートまとめ (2026-12-20〜12-26): Claude Opus 5.6 が GA、GKE に High の脆弱性 GCP-2026-102 ほか]]></title>
+            <link>https://blog.1q77.com/2026/12/gcp-weekly-2026-12-26/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/gcp-weekly-2026-12-26/</guid>
+            <pubDate>Sat, 26 Dec 2026 23:57:00 GMT</pubDate>
+            <content:encoded><![CDATA[対象期間: 2026-12-20 〜 2026-12-26（日本時間。リリースノート上の日付では 12/19〜12/25）Google Cloud のリリースノートをもとにまとめています。今週のアップデートの特徴年末休暇に入り、リリースノートが出たのは 12/19・21・22・23 の 4 日分だけで、12/24・25 はありませんでした。件数は少ないものの、セキュリティ関連の対応が必要なものが目立ちます。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[AI エージェントの ID 管理で避けたい 6 つのアンチパターンと AgentCore での対策]]></title>
+            <link>https://blog.1q77.com/2026/12/agentcore-identity-anti-patterns/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/agentcore-identity-anti-patterns/</guid>
+            <pubDate>Sat, 26 Dec 2026 13:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[AWS Builder Center に、AI エージェントの ID 管理の失敗例をまとめた記事がありました。Agentic AI Identity anti-patterns and how Amazon Bedrock AgentCore solves them (2026 年 8 月 25 日公開、27 日更新) です。AWS の社員である Talha 氏が、本番環境で見てきたという 6 つのアンチパターンと、Amazon Bedrock AgentCore での対策を説明しています。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
         <item>
             <title><![CDATA[Fleet で PC もスマートフォンもまとめて管理する。無料版と有償版の違い]]></title>
             <link>https://blog.1q77.com/2026/12/fleet-device-management/</link>
@@ -228,46 +268,6 @@
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/22/113707</guid>
             <pubDate>Tue, 22 Dec 2026 02:37:07 GMT</pubDate>
             <content:encoded><![CDATA[初期値が 0 のカウンターを 1 増やします。Rust 側ではタイムアウトしました。ロックが外れるのを待ち、同じ SQL をもう一度送ります。今度は成功です。 成功の応答を受け取ったのは 1 回ですが、MySQL に残った値は 2 でした。 最初の更新はどこまで進んでいたのでしょうか。再送する直前に、別の接続からカウンターを読んでみました。 MySQL が UPDATE を受け取るまで待つ MySQL 8.4.13 に直接つなぎ、SQLx 0.9.1 のプールを 1 本に絞りました。 github.com プールの外に観測用の接続を 1 本用意し、SELECT ... FOR UPDATE で…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[セキュリティ週間まとめ (2026-12-21〜12-27)]]></title>
-            <link>https://blog.1q77.com/2026/12/security-weekly-2026-12-27/</link>
-            <guid isPermaLink="false">https://blog.1q77.com/2026/12/security-weekly-2026-12-27/</guid>
-            <pubDate>Mon, 21 Dec 2026 19:31:00 GMT</pubDate>
-            <content:encoded><![CDATA[対象期間: 2026-12-21（月）〜 2026-12-27（日）（日本時間）この記事は週の間、毎日追記しています。12/28（月）に 1 週間分をまとめ直して完成版にします。]]></content:encoded>
-            <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[Ray Tune と GKE で「並列ハイパーパラメータチューニング」をやってみよう]]></title>
-            <link>https://sreake.com/blog/ray-tune-gke-hyperparameter-tuning/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/ray-tune-gke-hyperparameter-tuning/</guid>
-            <pubDate>Mon, 21 Dec 2026 03:04:46 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに 機械学習モデルの精度は、学習率や木の深さといったハイパーパラメータで大きく変わります。よい組み合わせを見つけるには、いくつもの組み合わせを実際に学習させて比べる必要があります。 ただ、1 回の学習に 1 分かか […]The post Ray Tune と GKE で「並列ハイパーパラメータチューニング」をやってみよう first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[Kargo で段階的なリリースを組む 後編：止まった Promotion とロールバックを見える化する]]></title>
-            <link>https://sreake.com/blog/kargo-progressive-release-concepts-part2/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/kargo-progressive-release-concepts-part2/</guid>
-            <pubDate>Mon, 21 Dec 2026 03:04:29 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに こんにちは、Sreake事業部ソリューション1部の深澤です。 前編では、Kargo の基本の部品と、「同じ Freight を、決めた順番で送り、反映を確かめてから次へ進む」という組み方を書きました。 後編では […]The post Kargo で段階的なリリースを組む 後編：止まった Promotion とロールバックを見える化する first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[Google Cloud の Harbor 評価でエージェントを採点し、手元の Docker Sandboxes との違いを見る]]></title>
-            <link>https://zenn.dev/satohjohn/articles/harbor-eval-cloud-vs-local-sbx</link>
-            <guid isPermaLink="false">https://zenn.dev/satohjohn/articles/harbor-eval-cloud-vs-local-sbx</guid>
-            <pubDate>Mon, 21 Dec 2026 03:04:14 GMT</pubDate>
-            <content:encoded><![CDATA[Gemini Enterprise Agent Platform に、Harbor のタスクでコーディングエージェントを評価する機能が Preview で入りました。ドキュメントは Evaluate agents in Harbor sandboxes です。この記事では、この機能を「Google Cloud の Harbor 評価」と呼びます。 Harbor は、エージェントをコンテナの中で動かして採点する OSS のフレームワークです。コンテナイメージのレジストリの Harbor と同じ名前ですが、別のものです。この記事で Harbor と書くときは、前者の評価のフレームワークを指し...]]></content:encoded>
-            <author>SatohJohn</author>
-        </item>
-        <item>
-            <title><![CDATA[MySQL のロック待ちとロールバック]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/21/103048</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/21/103048</guid>
-            <pubDate>Mon, 21 Dec 2026 01:30:48 GMT</pubDate>
-            <content:encoded><![CDATA[まとめて更新したい行が 2 つあります。最初の行は更新できましたが、次の行は別の処理が使っていて、MySQL からロック待ちのタイムアウトが返りました。最初の更新も取り消されたでしょうか。 Rust の SQLx で試すと、エラーのあとに commit().await を呼べば最初の行だけが更新され、rollback().await を呼べば両方とも元の値に戻りました。違いが生まれるのは、MySQL がどこまで取り消したかです。 github.com 2 行目だけをロックする MySQL 8.4.13 の InnoDB に、カウンターが 0 の行 A と行 B を用意しました。InnoDB は…]]></content:encoded>
             <author>nwiizo</author>
         </item>
     </channel>
