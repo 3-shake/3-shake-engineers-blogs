@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Mon, 28 Dec 2026 11:34:41 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 22:31:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[セキュリティ週間まとめ (2026-12-28〜2027-01-03)]]></title>
+            <link>https://blog.1q77.com/2026/12/security-weekly-2027-01-03/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/security-weekly-2027-01-03/</guid>
+            <pubDate>Mon, 28 Dec 2026 19:31:00 GMT</pubDate>
+            <content:encoded><![CDATA[対象期間: 2026-12-28（月）〜 2027-01-03（日）（日本時間）この記事は週の間、毎日追記しています。1/4（月）に 1 週間分をまとめ直して完成版にします。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
         <item>
             <title><![CDATA[GitLab で tagpr の代わりに使えるツールを比較する]]></title>
             <link>https://blog.1q77.com/2026/12/tagpr-alternatives-for-gitlab/</link>
@@ -261,14 +269,6 @@
             <pubDate>Tue, 22 Dec 2026 04:00:05 GMT</pubDate>
             <content:encoded><![CDATA[この記事は、3-shake Advent Calendar 2026 シリーズ2の22日目の記事です。 おはこんばんちは(挨拶) もっさん(@_mossann_t)です。 技術ブログを書いてみたい。でも、「こんなことを書いてもいいのかな」「すでに誰かが書いているしな」と考えて、手が止まってしまうことはありませんか？ 私はめっちゃあります。 そんなとき、私が「やっぱり書いてみようかな」と思うために、普段から意識していることがあります。この記事では、その考え方をいくつか紹介します。 私は自分が書いたブログを、自分の業務を助ける手順書として活用しています。 日々の業務の中には、調べてやってみた...]]></content:encoded>
             <author>もっさん</author>
-        </item>
-        <item>
-            <title><![CDATA[AWS Credential Daemon は何を守り、どう使うのか]]></title>
-            <link>https://blog.1q77.com/2026/12/aws-credential-daemon/</link>
-            <guid isPermaLink="false">https://blog.1q77.com/2026/12/aws-credential-daemon/</guid>
-            <pubDate>Tue, 22 Dec 2026 03:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 23 日目の記事です。AWS Credential Daemon (credsd) は、開発者のマシンで動き、AWS などの認証情報を預かる常駐プロセスです。2026 年 12 月にプレビューとして発表されました。]]></content:encoded>
-            <author>yteraoka</author>
         </item>
     </channel>
 </rss>
