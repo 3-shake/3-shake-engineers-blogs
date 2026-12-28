@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Sun, 27 Dec 2026 22:31:24 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 11:34:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[GitLab で tagpr の代わりに使えるツールを比較する]]></title>
+            <link>https://blog.1q77.com/2026/12/tagpr-alternatives-for-gitlab/</link>
+            <guid isPermaLink="false">https://blog.1q77.com/2026/12/tagpr-alternatives-for-gitlab/</guid>
+            <pubDate>Mon, 28 Dec 2026 01:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[GitHub では tagpr を便利に使っています (以前の記事)。リリース用の Pull Request を自動で作り、マージするとタグを打ってくれるツールです。しかし、tagpr は GitHub 専用で、GitLab では使えません。そこで、GoReleaser、JReleaser、release-please の 3 つを比べて、self-hosted の GitLab (無償版) で代わりになるものを探しました。]]></content:encoded>
+            <author>yteraoka</author>
+        </item>
         <item>
             <title><![CDATA[MySQL の複合外部キーで加算先を確かめる]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/27/165254</link>
@@ -261,14 +269,6 @@
             <pubDate>Tue, 22 Dec 2026 03:00:00 GMT</pubDate>
             <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 23 日目の記事です。AWS Credential Daemon (credsd) は、開発者のマシンで動き、AWS などの認証情報を預かる常駐プロセスです。2026 年 12 月にプレビューとして発表されました。]]></content:encoded>
             <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[UPDATE の再送で二重に加算される理由]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/22/113707</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/22/113707</guid>
-            <pubDate>Tue, 22 Dec 2026 02:37:07 GMT</pubDate>
-            <content:encoded><![CDATA[初期値が 0 のカウンターを 1 増やします。Rust 側ではタイムアウトしました。ロックが外れるのを待ち、同じ SQL をもう一度送ります。今度は成功です。 成功の応答を受け取ったのは 1 回ですが、MySQL に残った値は 2 でした。 最初の更新はどこまで進んでいたのでしょうか。再送する直前に、別の接続からカウンターを読んでみました。 MySQL が UPDATE を受け取るまで待つ MySQL 8.4.13 に直接つなぎ、SQLx 0.9.1 のプールを 1 本に絞りました。 github.com プールの外に観測用の接続を 1 本用意し、SELECT ... FOR UPDATE で…]]></content:encoded>
-            <author>nwiizo</author>
         </item>
     </channel>
 </rss>
