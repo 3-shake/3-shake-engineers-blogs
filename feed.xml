@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Tue, 29 Dec 2026 11:34:17 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 22:31:02 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[MySQL の行ロックが接続待ちを引き起こすまで]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/29/213823</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/29/213823</guid>
+            <pubDate>Tue, 29 Dec 2026 12:38:23 GMT</pubDate>
+            <content:encoded><![CDATA[MySQL で 128 番の商品の在庫を 1 増やしました。まだコミットしていません。別の接続で 1 番の商品を更新すると、ロック待ちでタイムアウトしました。 dev.mysql.com 2 つの SQL が指定した商品は別々です。しかも、1 番の更新より先にタイムアウトしたのは、Rust から接続を借りようとした処理でした。まだ SQL を 1 文も送っていません。 プールの接続を誰が使っているか 複数の店舗が同じ在庫表を使うとします。tenant_id は店舗の番号、sku は店内で使う商品番号、id は表全体で一意な行の番号です。 MySQL 8.4.13 の InnoDB に次の表を作…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[セキュリティ週間まとめ (2026-12-28〜2027-01-03)]]></title>
             <link>https://blog.1q77.com/2026/12/security-weekly-2027-01-03/</link>
@@ -261,14 +269,6 @@
             <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
             <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 17 日目の記事です。Docker Sandboxes は、Claude Code や Codex などの AI コーディングエージェントを、専用の microVM の中で動かすためのツールです。sbx というコマンドで操作します。]]></content:encoded>
             <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[技術ブログを「書いてみようかな」と思うために、私が意識していること]]></title>
-            <link>https://zenn.dev/mossan06/articles/mossann-blog-motivate</link>
-            <guid isPermaLink="false">https://zenn.dev/mossan06/articles/mossann-blog-motivate</guid>
-            <pubDate>Tue, 22 Dec 2026 04:00:05 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は、3-shake Advent Calendar 2026 シリーズ2の22日目の記事です。 おはこんばんちは(挨拶) もっさん(@_mossann_t)です。 技術ブログを書いてみたい。でも、「こんなことを書いてもいいのかな」「すでに誰かが書いているしな」と考えて、手が止まってしまうことはありませんか？ 私はめっちゃあります。 そんなとき、私が「やっぱり書いてみようかな」と思うために、普段から意識していることがあります。この記事では、その考え方をいくつか紹介します。 私は自分が書いたブログを、自分の業務を助ける手順書として活用しています。 日々の業務の中には、調べてやってみた...]]></content:encoded>
-            <author>もっさん</author>
         </item>
     </channel>
 </rss>
