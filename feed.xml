@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Tue, 29 Dec 2026 22:31:02 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 11:34:13 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[Rex Terminalでmulti-agent-shogunを再現してみた！]]></title>
+            <link>https://rin2yh.com/post/rex-multi-agent-shogun-uby4z4x21oqlxc/</link>
+            <guid isPermaLink="false">https://rin2yh.com/post/rex-multi-agent-shogun-uby4z4x21oqlxc/</guid>
+            <pubDate>Wed, 30 Dec 2026 02:24:21 GMT</pubDate>
+            <content:encoded><![CDATA[はじめにrex-shogunというClaude Codeのプラグインをつくりました。     claude-code-plugins/plugins/rex-shogun at main · rin2yh/claude-code-pluginsrin2yh の汎用 Claude Code プラグイン marketplace. Contribute to rin2yh/claude-code-plugins development by creating an account on GitHub.   GitHub]]></content:encoded>
+            <author>Rinrin</author>
+        </item>
         <item>
             <title><![CDATA[MySQL の行ロックが接続待ちを引き起こすまで]]></title>
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/29/213823</link>
@@ -261,14 +269,6 @@
             <pubDate>Wed, 23 Dec 2026 02:24:56 GMT</pubDate>
             <content:encoded><![CDATA[はじめに Sreake 事業部の岸 (@cl1f4l) です。 この記事は、入社後のオンボーディング研修で遭遇した問題をローカル環境で再現しながら振り返る試みです。 研修では、Terraform で構築した Amazon […]The post Node は Ready, Pod は Pending. WordPress が動かなかった理由を時刻で追う first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
             <author>Sreake</author>
-        </item>
-        <item>
-            <title><![CDATA[Docker Sandboxes はこれまでの Docker と何が違うのか]]></title>
-            <link>https://blog.1q77.com/2026/12/docker-sandboxes/</link>
-            <guid isPermaLink="false">https://blog.1q77.com/2026/12/docker-sandboxes/</guid>
-            <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 17 日目の記事です。Docker Sandboxes は、Claude Code や Codex などの AI コーディングエージェントを、専用の microVM の中で動かすためのツールです。sbx というコマンドで操作します。]]></content:encoded>
-            <author>yteraoka</author>
         </item>
     </channel>
 </rss>
