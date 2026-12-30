@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Wed, 30 Dec 2026 11:34:13 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 22:31:06 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -37,6 +37,14 @@
             <pubDate>Mon, 28 Dec 2026 19:31:00 GMT</pubDate>
             <content:encoded><![CDATA[対象期間: 2026-12-28（月）〜 2027-01-03（日）（日本時間）この記事は週の間、毎日追記しています。1/4（月）に 1 週間分をまとめ直して完成版にします。]]></content:encoded>
             <author>yteraoka</author>
+        </item>
+        <item>
+            <title><![CDATA[クリスマスにはシャケを食え！〜YOLOで実現するシャケハラスメント〜]]></title>
+            <link>https://speakerdeck.com/_mossann_t/kurisumasu-niha-shake-o-kue-yolo-de-jitsugen-suru-shake-harasumento-pptx</link>
+            <guid isPermaLink="false">https://speakerdeck.com/_mossann_t/kurisumasu-niha-shake-o-kue-yolo-de-jitsugen-suru-shake-harasumento-pptx</guid>
+            <pubDate>Mon, 28 Dec 2026 05:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[にんにんLT 2026(https://connpass.com/event/414936/) の登壇資料です。某シャケ怪人の野望を2026年の世界でも叶えるべく、リモートでも実現可能なシャケハラスメントの手法について説明・デモを実施しています。本発表および資料・デモアプリはテレビドラマのとあるキャラクターをリスペクトして作成した、非公式ファンメイド作品です。版元の各企業や団体・出演者・制作関係者とは一切関係ございません。]]></content:encoded>
+            <author>もっさん</author>
         </item>
         <item>
             <title><![CDATA[GitLab で tagpr の代わりに使えるツールを比較する]]></title>
@@ -261,14 +269,6 @@
             <pubDate>Wed, 23 Dec 2026 04:00:00 GMT</pubDate>
             <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 18 日目の記事です。前回の記事では、AI エージェントを microVM の中で動かす Docker Sandboxes (sbx) の特徴と始め方を書きました。今回は、サンドボックスの中で docker build を行う方法と、Docker Compose を利用する方法です。]]></content:encoded>
             <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[Node は Ready, Pod は Pending. WordPress が動かなかった理由を時刻で追う]]></title>
-            <link>https://sreake.com/blog/investigate-why-wordpress-is-down-by-time-series/</link>
-            <guid isPermaLink="false">https://sreake.com/blog/investigate-why-wordpress-is-down-by-time-series/</guid>
-            <pubDate>Wed, 23 Dec 2026 02:24:56 GMT</pubDate>
-            <content:encoded><![CDATA[はじめに Sreake 事業部の岸 (@cl1f4l) です。 この記事は、入社後のオンボーディング研修で遭遇した問題をローカル環境で再現しながら振り返る試みです。 研修では、Terraform で構築した Amazon […]The post Node は Ready, Pod は Pending. WordPress が動かなかった理由を時刻で追う first appeared on sreake.com | 株式会社スリーシェイク.]]></content:encoded>
-            <author>Sreake</author>
         </item>
     </channel>
 </rss>
