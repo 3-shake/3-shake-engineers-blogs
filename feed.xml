@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Thu, 31 Dec 2026 11:34:41 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 22:31:04 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[2026年の振り返りをする]]></title>
+            <link>https://nnaka2992.hatenablog.com/entry/2026/12/31/225905</link>
+            <guid isPermaLink="false">https://nnaka2992.hatenablog.com/entry/2026/12/31/225905</guid>
+            <pubDate>Thu, 31 Dec 2026 13:59:05 GMT</pubDate>
+            <content:encoded><![CDATA[みんな振り返りしてる。振り返りしてないのはお前だけ。なので振り返りします。AI が本格的に開発の現場で使われ始めたのは今年からだったでしょうか？去年までは一部の動きの速い企業で手探りだったのが、大きな会社でも本格的に使われ始めた拡大期というにふさわしいでしょう。去年までは以下に人の手で AI をよくするのか？ と話されていたのが、今年には人間がレビューがボトルネックと言われ、Human out of the loop ともいわれるようになりました。もちろんその波は本業にも登壇活動にも大きな影響を与えました。一方で変わらないところ、変えたくないところもありました。アウトプット登壇・ブログ今年は簡潔に手短にします。ブログのは合計で2,3本ほどでしたでしょうか？登壇は8本で最も大きかったのは自鯖缶でした。 speakerdeck.com自鯖缶はスポンサー枠など以外で始めてプロポーザルを通した>200人規模のカンファレンスでした。世間的には登壇資料もブログも AI でという人が多かった中で、なかなか AI でのアウトプット作成には移行できませんでした。登壇・ブログのアウトプットでの AI 利用は調査や構成の壁打ちなどが多く、このブログも手で書いています。AI の書く文章は自分の好みに合わず、特にブログのような長文は全文書き直しています。一方で登壇資料などはようやく今年最後にあったクローズドなイベントの登壇資料でようやく AI を使い始めました。(資料非公開)資料作成では peithoというツールを使い始めて、手動の資料変更が楽になったことで何とか使えたという感じでした。今年は全体的に登壇・ブログでのアウトプットは控えめな年となりました。AI によるアウトプットのモチベーションが減ったというわけではなく、アウトプットの可処分時間が他にとられたことがメインの理由でしょう。そのほかのアウトプット今年の後半はホームラボの Kubernetes クラスタで Agent Platform を作ることに時間を割くことが増えました。リポジトリは非公開ですがざっくり説明すると、Claude Projects と Claude Duet を処理毎に独立した計算リソースで動かすというプロジェクトです。Agent Substrate や CloudNativePG にハードに働いてもらっています。その中で karukan という AI が使うことにフォーカスした拡張性の高いカンバンエンジンのようなものを作ったりしました。お仕事などそのほか昨年から引き続きピープルマネジメント的とプロジェクトリード的なことをさせていただき、どちらもなんとなくこんなものかというものが分かってきました。日々悩みながらチームや部といった単位での貢献ができるようになってきたかなという感じです。一方エンジニアとしては少し停滞気味か？ という印象です。データベース移行や移行アセスメントなど、いろいろ経験させていただいたものの、なんというか出し切れなかったというような感じが強いです。お仕事の中での AI の利用は正直イマイチでした。既存かついろいろ自由にできないプロジェクトで AI を使うのは難しさを感じさせられます。何より技術中心のロール3割と顧客調整なロール6割、ピープルマネジメント1割で、人とかかわる仕事が全体の7割近かったため AI に任せられない部分が多かったというのもあります。しばらく文章作成は渡せないという感覚があるため、来年はそれ以外をもっとうまく任せたいというお気持ちです。あと去年と一昨年に引き続き、Google Cloud Partner Top Engineer 2027に選出されました。データベース領域の選出者も今年は私だけになってしまい、非常に残念です。まとめと来年の抱負今年は去年までにチャレンジしたことに慣れる、より高度な状態に仕上げるという面が強かったように感じます。AI や Kubernetes やデータベースをよりうまく使えるようになった・した。ピープルマネジメントやプロジェクトリード的なことを上手くできるようになった。一方、新しいことへの挑戦は少し控えめだったなと反省しています。来年は OSS のコントリビューションだったり、データベースと全く関係ないことだったり何か新しいことに挑戦します。]]></content:encoded>
+            <author>NAKADATE Naoki</author>
+        </item>
         <item>
             <title><![CDATA[2026年振り返り]]></title>
             <link>https://rin2yh.com/post/reflect-2026-nllfp5t6q86n0y/</link>
@@ -27,7 +35,7 @@
             <link>https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145</link>
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145</guid>
             <pubDate>Thu, 31 Dec 2026 04:21:45 GMT</pubDate>
-            <content:encoded><![CDATA[私の優柔不断さと記憶力の無さから選書できずにたくさんの本を紹介することになって申し訳ないです。 「この本は外そう」と決めた途端に、どうしても人に話したかったところを思い出すんですよ。 忘れないうちに、そこだけ書いておく。 もう書いたんだから、載せればいいか。 たとえば、物語の作り方を知りたい人に一冊だけ薦めるなら、『ストーリーテリングの科学』です。 あ、そうだ。これを読んだ人には『ストーリーが世界を滅ぼす』も読んでほしい。 この順に並べると、物語の作り方を勉強しようとした男が、その危険性に気づく。 逆にすると、物語で世界を滅ぼせると知った男が、さっそく作り方を勉強し始める。 こっちのほうが面白…]]></content:encoded>
+            <content:encoded><![CDATA[私の優柔不断さと記憶力の無さから選書できずにたくさんの本を紹介することになって申し訳ないです。 「この本は外そう」と決めた途端に、どうしても人に話したかったところを思い出すんですよ。 忘れないうちに、そこだけ書いておく。 もう書いたんだから、載せればいいか。 物語の作り方を知りたい人に一冊だけ薦めるなら、『ストーリーテリングの科学』です。 あ、そうだ。これを読んだ人には『ストーリーが世界を滅ぼす』も読んでほしい。 この順に読むと、物語の作り方を学んだ男が、その危うさに気づく。 逆にすると、物語で世界を滅ぼせると知った男が、さっそく作り方を勉強し始める。 一冊に絞るはずが、もう二冊の並べ方で悩ん…]]></content:encoded>
             <author>nwiizo</author>
         </item>
         <item>
@@ -260,14 +268,6 @@
             <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/24/133745</guid>
             <pubDate>Thu, 24 Dec 2026 04:37:45 GMT</pubDate>
             <content:encoded><![CDATA[AIエージェントに問題を解いてもらう。解き方も説明してもらう。わからないところを質問すると、私がわかるまで付き合ってくれる。 「わかりました」と返事をして、次の仕事を頼む。 これで次からは自分で解けるか。 その前に、次からは自分で解けるようになる必要があるんでしょうか。私は次もAIエージェントに頼むつもりです。 任せた仕事を、あとでひとりでもできるように復習する。これをまじめにやると、仕事が早く片づくほど宿題が増えます。 不具合の修正なら、頼む前に手元で再現させます。起きるときと起きないときで何が違うか調べる。これ以上削ると再現しなくなるところまでコードを短くして、AIエージェントに渡す。 そ…]]></content:encoded>
-            <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[SQLx のログに残った rows_affected=0 の意味]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/24/091942</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/24/091942</guid>
-            <pubDate>Thu, 24 Dec 2026 00:19:42 GMT</pubDate>
-            <content:encoded><![CDATA[カウンターを 1 増やす UPDATE を MySQL に送りました。約 3 秒後、Rust の SQLx が遅いクエリとして次の警告を出しました。 rows_affected=0 rows_returned=0 elapsed=2.980339958s 更新した行は 0 件。そう読んで同じ SQL を送り直す前に、もう 1 行ログを読みます。 first=6117 elapsed_ms=2980 err=error communicating with database: expected to read 4 bytes, got 0 bytes at EOF expected to rea…]]></content:encoded>
             <author>nwiizo</author>
         </item>
     </channel>
