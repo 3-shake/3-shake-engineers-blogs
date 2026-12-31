@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Wed, 30 Dec 2026 22:31:06 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 11:34:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,22 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[2026年振り返り]]></title>
+            <link>https://rin2yh.com/post/reflect-2026-nllfp5t6q86n0y/</link>
+            <guid isPermaLink="false">https://rin2yh.com/post/reflect-2026-nllfp5t6q86n0y/</guid>
+            <pubDate>Thu, 31 Dec 2026 10:51:49 GMT</pubDate>
+            <content:encoded><![CDATA[はじめに書き始めたのは12/31 18時頃。X上でいろんな方が振り返りをしていたので、私もやってみようかなと、筆を執ってみます。2026年、一言で言うなら、超楽しかったです！！]]></content:encoded>
+            <author>Rinrin</author>
+        </item>
+        <item>
+            <title><![CDATA[2026年 俺が愛した本たち 非技術書編]]></title>
+            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145</link>
+            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145</guid>
+            <pubDate>Thu, 31 Dec 2026 04:21:45 GMT</pubDate>
+            <content:encoded><![CDATA[私の優柔不断さと記憶力の無さから選書できずにたくさんの本を紹介することになって申し訳ないです。 「この本は外そう」と決めた途端に、どうしても人に話したかったところを思い出すんですよ。 忘れないうちに、そこだけ書いておく。 もう書いたんだから、載せればいいか。 たとえば、物語の作り方を知りたい人に一冊だけ薦めるなら、『ストーリーテリングの科学』です。 あ、そうだ。これを読んだ人には『ストーリーが世界を滅ぼす』も読んでほしい。 この順に並べると、物語の作り方を勉強しようとした男が、その危険性に気づく。 逆にすると、物語で世界を滅ぼせると知った男が、さっそく作り方を勉強し始める。 こっちのほうが面白…]]></content:encoded>
+            <author>nwiizo</author>
+        </item>
         <item>
             <title><![CDATA[Rex Terminalでmulti-agent-shogunを再現してみた！]]></title>
             <link>https://rin2yh.com/post/rex-multi-agent-shogun-uby4z4x21oqlxc/</link>
@@ -253,22 +269,6 @@
             <pubDate>Thu, 24 Dec 2026 00:19:42 GMT</pubDate>
             <content:encoded><![CDATA[カウンターを 1 増やす UPDATE を MySQL に送りました。約 3 秒後、Rust の SQLx が遅いクエリとして次の警告を出しました。 rows_affected=0 rows_returned=0 elapsed=2.980339958s 更新した行は 0 件。そう読んで同じ SQL を送り直す前に、もう 1 行ログを読みます。 first=6117 elapsed_ms=2980 err=error communicating with database: expected to read 4 bytes, got 0 bytes at EOF expected to rea…]]></content:encoded>
             <author>nwiizo</author>
-        </item>
-        <item>
-            <title><![CDATA[AI エージェントの身分証明 WAG は既存の仕組みと何が違うのか]]></title>
-            <link>https://blog.1q77.com/2026/12/workload-authorization-grant/</link>
-            <guid isPermaLink="false">https://blog.1q77.com/2026/12/workload-authorization-grant/</guid>
-            <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 24 日目の記事です。2026 年 12 月 8 日、Anthropic が Workload Authorization Grant (WAG) への対応を発表しました。AI エージェントが外部のサービスを使うときに、「自分は誰か」を証明するための仕組みです。]]></content:encoded>
-            <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[Docker Sandboxes の中で docker build と Docker Compose を使う]]></title>
-            <link>https://blog.1q77.com/2026/12/docker-sandboxes-build-compose/</link>
-            <guid isPermaLink="false">https://blog.1q77.com/2026/12/docker-sandboxes-build-compose/</guid>
-            <pubDate>Wed, 23 Dec 2026 04:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[この記事は 3-shake Advent Calendar 2026 シリーズ 3 の 18 日目の記事です。前回の記事では、AI エージェントを microVM の中で動かす Docker Sandboxes (sbx) の特徴と始め方を書きました。今回は、サンドボックスの中で docker build を行う方法と、Docker Compose を利用する方法です。]]></content:encoded>
-            <author>yteraoka</author>
         </item>
     </channel>
 </rss>
