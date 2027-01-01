@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Fri, 01 Jan 2027 11:34:08 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 22:31:32 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[2027年からエンジニアは不要になるって本当ですか？]]></title>
+            <link>https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/</link>
+            <guid isPermaLink="false">https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/</guid>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <content:encoded><![CDATA[昨今のエンジニア不要論に対して思うこと．]]></content:encoded>
+            <author>Masaki Haga</author>
+        </item>
         <item>
             <title><![CDATA[2026年の振り返りをする]]></title>
             <link>https://nnaka2992.hatenablog.com/entry/2026/12/31/225905</link>
@@ -261,14 +269,6 @@
             <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
             <content:encoded><![CDATA[2026 年 5 月、Cilium プロジェクトが、自分たちの CI/CD をどう守っているかを詳しく書いた記事を公開しました。Securing CI/CD for an open source project: lessons from CiliumCilium は Kubernetes のネットワークを担うソフトウェアで、カーネルに近いところで動きます。配布物に不正なコードが混ざれば、影響は広い範囲に及びます。そのプロジェクトが、設定ファイルの中身だけでなく、まだできていないこと まで公開しているのが、この記事の面白いところです。]]></content:encoded>
             <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[2026年版 私がAIエージェントと協働しながら学習する方法]]></title>
-            <link>https://syu-m-5151.hatenablog.com/entry/2026/12/24/133745</link>
-            <guid isPermaLink="false">https://syu-m-5151.hatenablog.com/entry/2026/12/24/133745</guid>
-            <pubDate>Thu, 24 Dec 2026 04:37:45 GMT</pubDate>
-            <content:encoded><![CDATA[AIエージェントに問題を解いてもらう。解き方も説明してもらう。わからないところを質問すると、私がわかるまで付き合ってくれる。 「わかりました」と返事をして、次の仕事を頼む。 これで次からは自分で解けるか。 その前に、次からは自分で解けるようになる必要があるんでしょうか。私は次もAIエージェントに頼むつもりです。 任せた仕事を、あとでひとりでもできるように復習する。これをまじめにやると、仕事が早く片づくほど宿題が増えます。 不具合の修正なら、頼む前に手元で再現させます。起きるときと起きないときで何が違うか調べる。これ以上削ると再現しなくなるところまでコードを短くして、AIエージェントに渡す。 そ…]]></content:encoded>
-            <author>nwiizo</author>
         </item>
     </channel>
 </rss>
