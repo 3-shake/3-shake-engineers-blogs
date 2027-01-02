@@ -4,7 +4,7 @@
         <title>3-shake Engineers' Blogs</title>
         <link>https://blog.3-shake.com/</link>
         <description>3-shake に所属するエンジニアのブログ記事をまとめています。</description>
-        <lastBuildDate>Fri, 01 Jan 2027 22:31:32 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 02 Jan 2027 11:33:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>ja</language>
@@ -14,6 +14,14 @@
             <link>https://blog.3-shake.com/</link>
         </image>
         <copyright>3-shake Inc.</copyright>
+        <item>
+            <title><![CDATA[簡単！これであなたも VTuber? 3D モデルを動かしてみよう（Blender × MediaPipe）]]></title>
+            <link>https://zenn.dev/r4ynode/articles/blender-mediapipe-realtime-mocap</link>
+            <guid isPermaLink="false">https://zenn.dev/r4ynode/articles/blender-mediapipe-realtime-mocap</guid>
+            <pubDate>Sat, 02 Jan 2027 03:00:05 GMT</pubDate>
+            <content:encoded><![CDATA[年末年始の遊びで、カメラの前で動くと 3D のキャラクターも一緒に動く、というのを作ってみました。こんな感じです。 ※ 動画は原神の二次創作で、公式とは関係ありません。モデルは、原神の公式が配布しているフリーナの MMD モデルです（モデル提供: miHoYo、モデル改造: 观海）。 信頼性向上委員会という YouTube チャンネルを運営していて、ここで VTuber っぽいことができたら面白いかも、と思ったのがきっかけです。 本当は、自分で考えたオリジナルのキャラクターを動かしたかったのですが、キャラクターを作るほうが思った以上に難しかったので、今回は配布されている 3D モデルを借...]]></content:encoded>
+            <author>Reito Koike</author>
+        </item>
         <item>
             <title><![CDATA[2027年からエンジニアは不要になるって本当ですか？]]></title>
             <link>https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/</link>
@@ -260,14 +268,6 @@
             <guid isPermaLink="false">https://blog.1q77.com/2026/12/aws-console-private-access/</guid>
             <pubDate>Thu, 24 Dec 2026 10:00:00 GMT</pubDate>
             <content:encoded><![CDATA[AWS マネジメントコンソールを VPC エンドポイント経由で使えるようにする AWS Management Console Private Access について、何ができて、どうセットアップするのかを調べました。先に結論を書いておきます。]]></content:encoded>
-            <author>yteraoka</author>
-        </item>
-        <item>
-            <title><![CDATA[Cilium に学ぶ GitHub Actions のサプライチェーン対策]]></title>
-            <link>https://blog.1q77.com/2026/12/cilium-cicd-security-lessons/</link>
-            <guid isPermaLink="false">https://blog.1q77.com/2026/12/cilium-cicd-security-lessons/</guid>
-            <pubDate>Thu, 24 Dec 2026 08:00:00 GMT</pubDate>
-            <content:encoded><![CDATA[2026 年 5 月、Cilium プロジェクトが、自分たちの CI/CD をどう守っているかを詳しく書いた記事を公開しました。Securing CI/CD for an open source project: lessons from CiliumCilium は Kubernetes のネットワークを担うソフトウェアで、カーネルに近いところで動きます。配布物に不正なコードが混ざれば、影響は広い範囲に及びます。そのプロジェクトが、設定ファイルの中身だけでなく、まだできていないこと まで公開しているのが、この記事の面白いところです。]]></content:encoded>
             <author>yteraoka</author>
         </item>
     </channel>
